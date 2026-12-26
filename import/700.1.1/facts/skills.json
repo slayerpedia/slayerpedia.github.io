@@ -1,0 +1,207 @@
+{
+ "summon": {
+  "level": 20,
+  "ticket": 150,
+  "modes": [
+   [
+    1,
+    300,
+    1
+   ],
+   [
+    11,
+    3000,
+    10
+   ],
+   [
+    33,
+    9000,
+    30
+   ]
+  ],
+  "adsPerDay": 3
+ },
+ "gradeProb": [
+  40,
+  30,
+  20,
+  8,
+  1,
+  1
+ ],
+ "levelUpPrice": [
+  15,
+  30,
+  50,
+  70,
+  100,
+  150
+ ],
+ "proficiency": {
+  "per": 20,
+  "base": 1.07,
+  "every": 5,
+  "mult": 5
+ },
+ "slots": {
+  "level": [
+   3,
+   5,
+   12,
+   45,
+   140,
+   300,
+   500,
+   700,
+   1000
+  ],
+  "price": [
+   20,
+   100,
+   400,
+   2000,
+   10000,
+   30000,
+   50000,
+   70000,
+   100000
+  ],
+  "start": 1
+ },
+ "presets": {
+  "level": 55,
+  "count": 3,
+  "extra": 2
+ },
+ "fusion": {
+  "level": 300,
+  "count": 5
+ },
+ "treeMax": 500,
+ "making": {
+  "3": 100,
+  "4": 101,
+  "5": 1,
+  "6": 7,
+  "7": 5,
+  "8": 11,
+  "9": 12,
+  "10": 3,
+  "11": 4,
+  "12": 6,
+  "17": 103
+ },
+ "grind": {
+  "scale": 10,
+  "mythicFrom": 5,
+  "lines": [
+   3,
+   4,
+   5
+  ],
+  "options": {
+   "1": "SKILL_GRINDING_OPTION_COOLTIME_INFO",
+   "2": "SKILL_GRINDING_OPTION_ATTACKCOUNT_INFO",
+   "3": "SKILL_GRINDING_OPTION_DMG_INFO",
+   "4": "SKILL_GRINDING_OPTION_MANAREDUCE_INFO",
+   "5": "SKILL_GRINDING_OPTION_DMG_DMGTYPE_INFO",
+   "6": "SKILL_GRINDING_OPTION_RESISTANCE_INFO",
+   "7": "SKILL_GRINDING_OPTION_ACCURACY_INFO"
+  },
+  "passive": {
+   "2": "FRIEND_PASSIVE_DES_101",
+   "8": "FRIEND_PASSIVE_DES_000",
+   "9": "FRIEND_PASSIVE_DES_201",
+   "14": "OPTION_CHARACTER_ATK",
+   "15": "OPTION_CHARACTER_HP"
+  }
+ },
+ "stones": {
+  "1": "SKILLSTONE_COOLTIME_DECREASE_COLOR",
+  "2": "SKILLSTONE_BUFFTIME_INCREASE_COLOR",
+  "3": "SKILLSTONE_ATTACKCOUNT_DECREASE_COLOR"
+ },
+ "icons": {
+  "Fire00": "datapack/skillicon/skill_fire/00_FlameSlash.png",
+  "Fire01": "datapack/skillicon/skill_fire/01_BlazeSlash.png",
+  "Fire02": "datapack/skillicon/skill_fire/02_ExplosionSlash.png",
+  "Fire03": "datapack/skillicon/skill_fire/03_FireWind.png",
+  "Fire04": "datapack/skillicon/skill_fire/04_FireWind_Expert.png",
+  "Fire05": "datapack/skillicon/skill_fire/05_BlazeWave.png",
+  "Fire06": "datapack/skillicon/skill_fire/06_ProminenceBurn.png",
+  "Fire07": "datapack/skillicon/skill_fire/07_BurningWeapon_1.png",
+  "Fire08": "datapack/skillicon/skill_fire/08_BurningWeapon_2.png",
+  "Fire09": "datapack/skillicon/skill_fire/09_Rage.png",
+  "Fire10": "datapack/skillicon/skill_fire/10_WarriorBurn.png",
+  "Water00": "datapack/skillicon/skill_water/00_IceStone.png",
+  "Water01": "datapack/skillicon/skill_water/01_IceShower.png",
+  "Water02": "datapack/skillicon/skill_water/02_IceMeteor.png",
+  "Water03": "datapack/skillicon/skill_water/03_IceLancer.png",
+  "Water04": "datapack/skillicon/skill_water/04_ManaRecovery_1.png",
+  "Water05": "datapack/skillicon/skill_water/05_Meditation.png",
+  "Water06": "datapack/skillicon/skill_water/06_Blizard.png",
+  "Water07": "datapack/skillicon/skill_water/07_SlayerImapact 1.png",
+  "Water08": "datapack/skillicon/skill_water/08_IceAge.png",
+  "Water09": "datapack/skillicon/skill_water/09_IceAge 1.png",
+  "Water10": "datapack/skillicon/skill_water/10_ManaRecovery_2.png",
+  "Wind00": "datapack/skillicon/skill_wind/00_LightningSlash 1.png",
+  "Wind01": "datapack/skillicon/skill_wind/01_LightningSlash 2.png",
+  "Wind02": "datapack/skillicon/skill_wind/02_LightningSlash.png",
+  "Wind03": "datapack/skillicon/skill_wind/03_LightningSlash 2.png",
+  "Wind04": "datapack/skillicon/skill_wind/04_LightningSwing.png",
+  "Wind05": "datapack/skillicon/skill_wind/05_Swiftness.png",
+  "Wind06": "datapack/skillicon/skill_wind/06_BloodyTornado.png",
+  "Wind07": "datapack/skillicon/skill_wind/07_StormBlade.png",
+  "Wind08": "datapack/skillicon/skill_wind/08_HasteBlade.png",
+  "Wind09": "datapack/skillicon/skill_wind/09_Tornado.png",
+  "Wind10": "datapack/skillicon/skill_wind/10_WhiteLightning.png",
+  "Earth00": "datapack/skillicon/skill_earth/00_StoneStrike.png",
+  "Earth01": "datapack/skillicon/skill_earth/01_PowerStrike.png",
+  "Earth02": "datapack/skillicon/skill_earth/02_GigaStrike.png",
+  "Earth03": "datapack/skillicon/skill_earth/03_PowerWave.png",
+  "Earth04": "datapack/skillicon/skill_earth/04_GigaWave.png",
+  "Earth05": "datapack/skillicon/skill_earth/05_Earthquake.png",
+  "Earth06": "datapack/skillicon/skill_earth/06_Supernatural.png",
+  "Earth07": "datapack/skillicon/skill_earth/07_IronWill.png",
+  "Earth08": "datapack/skillicon/skill_earth/08_EarthWill.png",
+  "Earth09": "datapack/skillicon/skill_earth/09_SlayerImapact 2.png",
+  "Earth10": "datapack/skillicon/skill_earth/10_LifeStock.png",
+  "None00": "datapack/skillicon/skill_none/00_sss.png",
+  "None01": "datapack/skillicon/skill_none/01_BlazeDance.png",
+  "None10": "datapack/skillicon/skill_none/10_rave_Karma.png",
+  "None11": "datapack/skillicon/skill_none/11_Mantra_Karma.png",
+  "Water1001": "datapack/skillicon/skill_water/1001_SeasonSkill.png",
+  "Fire1002": "datapack/skillicon/skill_fire/1002_SeasonSKill2.png",
+  "Wind1003": "datapack/skillicon/skill_wind/1003_SeasonSkill.png",
+  "Earth1004": "datapack/skillicon/skill_earth/1004_SeasonSkill.png",
+  "Wind1005": "datapack/skillicon/skill_wind/1005_SeasonSkill.png",
+  "Water1006": "datapack/skillicon/skill_water/1006_SeasonSkill.png",
+  "Fire1007": "datapack/skillicon/skill_fire/1007_SeasonSKill4.png",
+  "Earth1008": "datapack/skillicon/skill_earth/1008_SeasonSkill4.png",
+  "Water1009": "datapack/skillicon/skill_water/1009_SeasonSkill.png",
+  "Earth1010": "datapack/skillicon/skill_earth/1010_SeasonSkill.png",
+  "Wind1011": "datapack/skillicon/skill_wind/1011_SeasonSkill.png",
+  "Fire1012": "datapack/skillicon/skill_fire/1012_SeasonSkill.png",
+  "Fire1013": "datapack/skillicon/skill_fire/1013_SeasonSkill.png",
+  "Water1014": "datapack/skillicon/skill_water/1014_SeasonSkill.png",
+  "Earth1015": "datapack/skillicon/skill_earth/1015_SeasonSkill.png",
+  "Wind1016": "datapack/skillicon/skill_wind/1016_SeasonSkill.png",
+  "Wind1017": "datapack/skillicon/skill_wind/1017_SeasonSkill.png",
+  "Fire1018": "datapack/skillicon/skill_fire/1018_SeasonSkill.png",
+  "Earth1019": "datapack/skillicon/skill_earth/1019_SeasonSkill.png",
+  "Water1020": "datapack/skillicon/skill_water/1020_SeasonSkill.png"
+ },
+ "stonePics": {
+  "stone": "data/icon/item_icon/Slot_SkillStone {0}.png",
+  "first": [
+   12,
+   8,
+   16
+  ],
+  "symbols": {
+   "1": "datapack/icon/item_icon/Slot_SkillStoneStyle 0.png",
+   "2": "goods/Slot_SkillStoneStyle 1.png",
+   "3": "goods/Slot_SkillStoneStyle 2.png"
+  }
+ }
+}

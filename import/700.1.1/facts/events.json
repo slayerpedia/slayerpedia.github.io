@@ -1,0 +1,1336 @@
+{
+ "gameResults": {
+  "FRUIT": {
+   "by": "the points you score",
+   "table": "MinigameFruitBaseData",
+   "scores": [
+    "ScoreTree",
+    "ScoreIron",
+    "ScoreBronze",
+    "ScoreSilver"
+   ]
+  },
+  "MOLE": {
+   "by": "the points you score",
+   "table": "MinigameMoleBaseData",
+   "scores": [
+    "ScoreTree",
+    "ScoreIron",
+    "ScoreBronze",
+    "ScoreSilver"
+   ]
+  },
+  "SHOOTING": {
+   "by": "the points you score",
+   "from": [
+    200,
+    300,
+    400,
+    500
+   ],
+   "note": "500 is the most you can score."
+  },
+  "FISHING": {
+   "by": "the fish you catch",
+   "from": [
+    10,
+    20
+   ],
+   "note": "A golden fish counts as 10."
+  },
+  "CARD": {
+   "by": "the share of the pairs you find",
+   "from": [
+    25,
+    50,
+    75,
+    100
+   ],
+   "percents": true
+  },
+  "STACKING": {
+   "by": "the orders you serve",
+   "from": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "note": "Serving the special customer gives the best result at once."
+  },
+  "RHYTHM": {
+   "by": "the HP you have left",
+   "from": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "note": "You start with 5 and can have 10 at most: a Perfect gives 2, a Great gives 1 and a Miss takes 1."
+  }
+ },
+ "reusedCurrencies": [
+  "STACKING"
+ ],
+ "playedAgain": {
+  "39": "RPS"
+ },
+ "invasionTime": 10,
+ "firstBingoEvent": 506,
+ "eventTypes": {
+  "0": "None",
+  "1": "HotTime",
+  "2": "Halloween",
+  "3": "Christmas",
+  "4": "WorldCup",
+  "5": "Lunar",
+  "6": "Valentine",
+  "7": "Spring",
+  "8": "Picnic",
+  "9": "SecondAnniversary",
+  "10": "Summer2023",
+  "11": "Firefly2023",
+  "12": "Moonlight2023",
+  "13": "Halloween2023",
+  "14": "Winter2023",
+  "15": "Christmas2023",
+  "16": "Newyear2024",
+  "17": "Romantic2024",
+  "18": "Spring2024",
+  "19": "Frog2024",
+  "20": "ThirdAnniversary",
+  "21": "Treasure2024",
+  "22": "Summer2024",
+  "23": "BlueOcean2024",
+  "24": "Camping2024",
+  "25": "Halloween2024",
+  "26": "Winter2024",
+  "27": "Download5M",
+  "28": "Christmas2024",
+  "29": "Newyear2025",
+  "30": "Romantic2025",
+  "31": "Spring2025",
+  "32": "Easter2025",
+  "33": "FourthAnniversary",
+  "34": "Space2025",
+  "35": "Tropical2025",
+  "36": "RockFestival2025",
+  "37": "Fall2025",
+  "38": "Halloween2025",
+  "39": "Winter2025",
+  "40": "Christmas2025",
+  "41": "Newyear2026",
+  "42": "Romantic2026",
+  "43": "Spring2026",
+  "44": "FifthAnniversary",
+  "45": "Sea2026",
+  "46": "Fish2026",
+  "47": "Fall2026",
+  "48": "Halloween2026",
+  "49": "Christmas2026",
+  "499": "SeasonSkillWait",
+  "500": "SeasonSkill1",
+  "501": "SeasonSkill2",
+  "502": "SeasonSkill3",
+  "503": "SeasonSkill4",
+  "504": "SeasonSkill5",
+  "505": "SeasonSkill6",
+  "506": "SeasonSkill7",
+  "507": "SeasonSkill8",
+  "508": "SeasonSkill9",
+  "509": "SeasonSkill10",
+  "510": "SeasonSkill11",
+  "511": "SeasonSkill12",
+  "512": "SeasonSkill13",
+  "513": "SeasonSkill14",
+  "514": "SeasonSkill15",
+  "515": "SeasonSkill16",
+  "516": "SeasonSkill17",
+  "517": "SeasonSkill18",
+  "518": "SeasonSkill19",
+  "519": "SeasonSkill20",
+  "600": "SlayerPassNew",
+  "601": "SlayerPassMiddle",
+  "602": "SlayerPassHigh",
+  "1000": "SpringBuff",
+  "1001": "SummerBuff",
+  "1002": "AutumnBuff",
+  "1003": "WinterBuff",
+  "2000": "ThemeDungeonWait",
+  "2001": "ThemeDungeonBee2026",
+  "2002": "ThemeDungeonSoccer2026",
+  "2003": "ThemeDungeonDetective2026",
+  "2004": "ThemeDungeonDream2026",
+  "3000": "WorldBoss1",
+  "3001": "WorldBoss2",
+  "3002": "WorldBoss3"
+ },
+ "seasonSkillTitleFirst": "SEASONSKILL_TITLE",
+ "earlyNames": {
+  "2": [
+   "KEY_1501",
+   ""
+  ],
+  "3": [
+   "EVENT_CHRISTMAS_TITLE",
+   "2022"
+  ],
+  "4": [
+   "WORLDCUP_EVENT_TITLE",
+   "2022"
+  ],
+  "5": [
+   "EVENT_LUNAR_TITLE",
+   "2023"
+  ],
+  "6": [
+   "MINIGAME_VALENTINE_001",
+   "2023"
+  ],
+  "7": [
+   "EVENT_SPRING_001",
+   "2023"
+  ],
+  "8": [
+   "EVENT_PICNIC_TITLE",
+   "2023"
+  ],
+  "9": [
+   "EVENT_SECOND_ANNIVERSARY",
+   ""
+  ]
+ },
+ "earlyPasses": {
+  "9": 102
+ },
+ "newbiesListed": 5,
+ "hotTime": {
+  "currency": 114,
+  "multiply": {
+   "Hot": 2,
+   "Super": 4,
+   "Hyper": 5
+  },
+  "weekend": true,
+  "hours": 2,
+  "mailExpiresBeforeReset": 4,
+  "runsOffline": true
+ },
+ "oneOff": [
+  {
+   "type": 27,
+   "title": "DOWNLOAD_5M_TITLE",
+   "gift": "DOWNLOAD_5M_REWARD",
+   "giftTitle": "DOWNLOAD_5M_REWARD_TITLE",
+   "products": [
+    5000
+   ],
+   "when": "November 2024"
+  }
+ ],
+ "early": {
+  "EventBaseData": [
+   {
+    "Id": 3,
+    "EventType": 3,
+    "Active": false,
+    "DisplayCurrency": [
+     202,
+     203
+    ],
+    "ShopCurrency": 202,
+    "Main": false,
+    "StepUpPackageEventType": 0,
+    "EventPassProductType": 0
+   },
+   {
+    "Id": 4,
+    "EventType": 4,
+    "Active": false,
+    "DisplayCurrency": [
+     200
+    ],
+    "ShopCurrency": 200,
+    "Main": false,
+    "StepUpPackageEventType": 0,
+    "EventPassProductType": 0
+   },
+   {
+    "Id": 5,
+    "EventType": 5,
+    "Active": false,
+    "DisplayCurrency": [
+     205,
+     206
+    ],
+    "ShopCurrency": 205,
+    "Main": false,
+    "StepUpPackageEventType": 0,
+    "EventPassProductType": 0
+   },
+   {
+    "Id": 6,
+    "EventType": 6,
+    "Active": false,
+    "DisplayCurrency": [
+     207
+    ],
+    "ShopCurrency": 0,
+    "Main": false,
+    "StepUpPackageEventType": 0,
+    "EventPassProductType": 0
+   },
+   {
+    "Id": 7,
+    "EventType": 7,
+    "Active": false,
+    "DisplayCurrency": [
+     208,
+     209
+    ],
+    "ShopCurrency": 208,
+    "Main": false,
+    "StepUpPackageEventType": 0,
+    "EventPassProductType": 0
+   },
+   {
+    "Id": 8,
+    "EventType": 8,
+    "Active": false,
+    "DisplayCurrency": [
+     210
+    ],
+    "ShopCurrency": 0,
+    "Main": false,
+    "StepUpPackageEventType": 0,
+    "EventPassProductType": 0
+   },
+   {
+    "Id": 9,
+    "EventType": 9,
+    "Active": false,
+    "DisplayCurrency": [
+     211,
+     213,
+     214
+    ],
+    "ShopCurrency": 213,
+    "Main": false,
+    "StepUpPackageEventType": 0,
+    "EventPassProductType": 102
+   }
+  ],
+  "EventDailyMissionData": [
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 0,
+    "Title": "EVENT_CHRISTMAS_KEY_020",
+    "NeedCount": 7,
+    "RewardType": 202,
+    "RewardAmount": 1500
+   },
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 1,
+    "Title": "EVENT_MISSION_DAILY_000",
+    "NeedCount": 1,
+    "RewardType": 203,
+    "RewardAmount": 20
+   },
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 2,
+    "Title": "EVENT_MISSION_DAILY_001",
+    "NeedCount": 3600,
+    "RewardType": 202,
+    "RewardAmount": 600
+   },
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 3,
+    "Title": "EVENT_MISSION_DAILY_002",
+    "NeedCount": 10,
+    "RewardType": 203,
+    "RewardAmount": 10
+   },
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 4,
+    "Title": "EVENT_MISSION_DAILY_003",
+    "NeedCount": 10,
+    "RewardType": 203,
+    "RewardAmount": 10
+   },
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 5,
+    "Title": "EVENT_MISSION_DAILY_006",
+    "NeedCount": 1000,
+    "RewardType": 202,
+    "RewardAmount": 150
+   },
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 6,
+    "Title": "EVENT_MISSION_DAILY_007",
+    "NeedCount": 5000,
+    "RewardType": 202,
+    "RewardAmount": 500
+   },
+   {
+    "EventType": 3,
+    "EventDailyMissionType": 7,
+    "Title": "EVENT_MISSION_DAILY_008",
+    "NeedCount": 20000,
+    "RewardType": 202,
+    "RewardAmount": 1000
+   },
+   {
+    "EventType": 4,
+    "EventDailyMissionType": 1,
+    "Title": "EVENT_MISSION_DAILY_000",
+    "NeedCount": 1,
+    "RewardType": 200,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 4,
+    "EventDailyMissionType": 2,
+    "Title": "EVENT_MISSION_DAILY_001",
+    "NeedCount": 3600,
+    "RewardType": 200,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 4,
+    "EventDailyMissionType": 3,
+    "Title": "EVENT_MISSION_DAILY_002",
+    "NeedCount": 10,
+    "RewardType": 200,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 4,
+    "EventDailyMissionType": 4,
+    "Title": "EVENT_MISSION_DAILY_003",
+    "NeedCount": 10,
+    "RewardType": 200,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 4,
+    "EventDailyMissionType": 5,
+    "Title": "EVENT_MISSION_DAILY_006",
+    "NeedCount": 1000,
+    "RewardType": 200,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 4,
+    "EventDailyMissionType": 6,
+    "Title": "EVENT_MISSION_DAILY_007",
+    "NeedCount": 5000,
+    "RewardType": 200,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 4,
+    "EventDailyMissionType": 7,
+    "Title": "EVENT_MISSION_DAILY_008",
+    "NeedCount": 20000,
+    "RewardType": 200,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 5,
+    "EventDailyMissionType": 0,
+    "Title": "EVENT_CHRISTMAS_KEY_020",
+    "NeedCount": 5,
+    "RewardType": 205,
+    "RewardAmount": 3000
+   },
+   {
+    "EventType": 5,
+    "EventDailyMissionType": 1,
+    "Title": "EVENT_MISSION_DAILY_000",
+    "NeedCount": 1,
+    "RewardType": 206,
+    "RewardAmount": 2
+   },
+   {
+    "EventType": 5,
+    "EventDailyMissionType": 3,
+    "Title": "EVENT_MISSION_DAILY_002",
+    "NeedCount": 10,
+    "RewardType": 205,
+    "RewardAmount": 850
+   },
+   {
+    "EventType": 5,
+    "EventDailyMissionType": 4,
+    "Title": "EVENT_MISSION_DAILY_003",
+    "NeedCount": 10,
+    "RewardType": 205,
+    "RewardAmount": 1100
+   },
+   {
+    "EventType": 5,
+    "EventDailyMissionType": 5,
+    "Title": "EVENT_MISSION_DAILY_006",
+    "NeedCount": 1000,
+    "RewardType": 206,
+    "RewardAmount": 3
+   },
+   {
+    "EventType": 5,
+    "EventDailyMissionType": 6,
+    "Title": "EVENT_MISSION_DAILY_007",
+    "NeedCount": 5000,
+    "RewardType": 205,
+    "RewardAmount": 1500
+   },
+   {
+    "EventType": 6,
+    "EventDailyMissionType": 0,
+    "Title": "EVENT_CHRISTMAS_KEY_020",
+    "NeedCount": 5,
+    "RewardType": 207,
+    "RewardAmount": 10
+   },
+   {
+    "EventType": 6,
+    "EventDailyMissionType": 1,
+    "Title": "EVENT_MISSION_DAILY_000",
+    "NeedCount": 1,
+    "RewardType": 207,
+    "RewardAmount": 3
+   },
+   {
+    "EventType": 6,
+    "EventDailyMissionType": 3,
+    "Title": "EVENT_MISSION_DAILY_002",
+    "NeedCount": 10,
+    "RewardType": 207,
+    "RewardAmount": 5
+   },
+   {
+    "EventType": 6,
+    "EventDailyMissionType": 4,
+    "Title": "EVENT_MISSION_DAILY_003",
+    "NeedCount": 10,
+    "RewardType": 207,
+    "RewardAmount": 5
+   },
+   {
+    "EventType": 6,
+    "EventDailyMissionType": 5,
+    "Title": "EVENT_MISSION_DAILY_006",
+    "NeedCount": 1000,
+    "RewardType": 207,
+    "RewardAmount": 5
+   },
+   {
+    "EventType": 6,
+    "EventDailyMissionType": 6,
+    "Title": "EVENT_MISSION_DAILY_007",
+    "NeedCount": 5000,
+    "RewardType": 207,
+    "RewardAmount": 7
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 0,
+    "Title": "EVENT_CHRISTMAS_KEY_020",
+    "NeedCount": 6,
+    "RewardType": 208,
+    "RewardAmount": 5000
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 1,
+    "Title": "EVENT_MISSION_DAILY_000",
+    "NeedCount": 1,
+    "RewardType": 209,
+    "RewardAmount": 10
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 2,
+    "Title": "EVENT_MISSION_DAILY_001",
+    "NeedCount": 1800,
+    "RewardType": 209,
+    "RewardAmount": 5
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 9,
+    "Title": "EVENT_DAILY_MISSION_WEAPON",
+    "NeedCount": 10,
+    "RewardType": 208,
+    "RewardAmount": 2500
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 8,
+    "Title": "EVENT_DAILY_MISSION_ACCESSORY",
+    "NeedCount": 10,
+    "RewardType": 208,
+    "RewardAmount": 2500
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 4,
+    "Title": "EVENT_MISSION_DAILY_003",
+    "NeedCount": 10,
+    "RewardType": 208,
+    "RewardAmount": 3000
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 5,
+    "Title": "EVENT_MISSION_DAILY_006",
+    "NeedCount": 1000,
+    "RewardType": 208,
+    "RewardAmount": 2000
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 6,
+    "Title": "EVENT_MISSION_DAILY_007",
+    "NeedCount": 5000,
+    "RewardType": 209,
+    "RewardAmount": 5
+   },
+   {
+    "EventType": 7,
+    "EventDailyMissionType": 10,
+    "Title": "EVENT_DAILY_MISSION_MINIGAME",
+    "NeedCount": 1,
+    "RewardType": 208,
+    "RewardAmount": 5000
+   },
+   {
+    "EventType": 8,
+    "EventDailyMissionType": 0,
+    "Title": "EVENT_CHRISTMAS_KEY_020",
+    "NeedCount": 6,
+    "RewardType": 210,
+    "RewardAmount": 5
+   },
+   {
+    "EventType": 8,
+    "EventDailyMissionType": 1,
+    "Title": "EVENT_MISSION_DAILY_000",
+    "NeedCount": 1,
+    "RewardType": 210,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 8,
+    "EventDailyMissionType": 2,
+    "Title": "EVENT_MISSION_DAILY_001",
+    "NeedCount": 1800,
+    "RewardType": 210,
+    "RewardAmount": 3
+   },
+   {
+    "EventType": 8,
+    "EventDailyMissionType": 3,
+    "Title": "REQUEST_TITLE_006",
+    "NeedCount": 10,
+    "RewardType": 210,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 8,
+    "EventDailyMissionType": 4,
+    "Title": "EVENT_MISSION_DAILY_003",
+    "NeedCount": 10,
+    "RewardType": 210,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 8,
+    "EventDailyMissionType": 5,
+    "Title": "EVENT_MISSION_DAILY_006",
+    "NeedCount": 1000,
+    "RewardType": 210,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 8,
+    "EventDailyMissionType": 6,
+    "Title": "EVENT_MISSION_DAILY_007",
+    "NeedCount": 5000,
+    "RewardType": 210,
+    "RewardAmount": 3
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 0,
+    "Title": "EVENT_DAILY_MISSION_COMPLETE",
+    "NeedCount": 7,
+    "RewardType": 213,
+    "RewardAmount": 3000
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 1,
+    "Title": "EVENT_MISSION_DAILY_000",
+    "NeedCount": 1,
+    "RewardType": 214,
+    "RewardAmount": 1
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 2,
+    "Title": "EVENT_MISSION_DAILY_001",
+    "NeedCount": 1800,
+    "RewardType": 213,
+    "RewardAmount": 2000
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 9,
+    "Title": "EVENT_DAILY_MISSION_WEAPON",
+    "NeedCount": 10,
+    "RewardType": 213,
+    "RewardAmount": 1500
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 8,
+    "Title": "EVENT_DAILY_MISSION_ACCESSORY",
+    "NeedCount": 10,
+    "RewardType": 213,
+    "RewardAmount": 1500
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 4,
+    "Title": "EVENT_MISSION_DAILY_003",
+    "NeedCount": 10,
+    "RewardType": 211,
+    "RewardAmount": 20
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 5,
+    "Title": "EVENT_MISSION_DAILY_006",
+    "NeedCount": 1000,
+    "RewardType": 211,
+    "RewardAmount": 20
+   },
+   {
+    "EventType": 9,
+    "EventDailyMissionType": 6,
+    "Title": "EVENT_MISSION_DAILY_007",
+    "NeedCount": 5000,
+    "RewardType": 213,
+    "RewardAmount": 2000
+   }
+  ],
+  "EventShopData": [
+   {
+    "OrderNumber": 1,
+    "CurrencyType": 1,
+    "CurrencyIndex": 0,
+    "Id": 1,
+    "EventType": 3,
+    "EventShopProductType": 1,
+    "Name": "GOODS_NAME_001",
+    "Des": "GOODS_NAME_001",
+    "CostCurrency": 202,
+    "Price": 1000,
+    "ProductAmount": [
+     4000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 2,
+    "CurrencyType": 7,
+    "CurrencyIndex": 0,
+    "Id": 2,
+    "EventType": 3,
+    "EventShopProductType": 2,
+    "Name": "GOODS_NAME_002",
+    "Des": "GOODS_NAME_002",
+    "CostCurrency": 202,
+    "Price": 1000,
+    "ProductAmount": [
+     1000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 3,
+    "CurrencyType": 5,
+    "CurrencyIndex": 0,
+    "Id": 3,
+    "EventType": 3,
+    "EventShopProductType": 3,
+    "Name": "GOODS_NAME_006",
+    "Des": "GOODS_NAME_006",
+    "CostCurrency": 202,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 4,
+    "CurrencyType": 11,
+    "CurrencyIndex": 0,
+    "Id": 4,
+    "EventType": 3,
+    "EventShopProductType": 4,
+    "Name": "GOODS_NAME_007",
+    "Des": "GOODS_NAME_007",
+    "CostCurrency": 202,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 5,
+    "CurrencyType": 12,
+    "CurrencyIndex": 0,
+    "Id": 5,
+    "EventType": 3,
+    "EventShopProductType": 5,
+    "Name": "GOODS_NAME_004",
+    "Des": "GOODS_NAME_004",
+    "CostCurrency": 202,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 6,
+    "CurrencyType": 3,
+    "CurrencyIndex": 0,
+    "Id": 6,
+    "EventType": 3,
+    "EventShopProductType": 6,
+    "Name": "GOODS_NAME_005",
+    "Des": "GOODS_NAME_005",
+    "CostCurrency": 202,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 7,
+    "CurrencyType": 108,
+    "CurrencyIndex": 0,
+    "Id": 7,
+    "EventType": 3,
+    "EventShopProductType": 7,
+    "Name": "SKILL_GRADE_0",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 202,
+    "Price": 25,
+    "ProductAmount": [
+     10,
+     20,
+     30
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 8,
+    "CurrencyType": 109,
+    "CurrencyIndex": 0,
+    "Id": 8,
+    "EventType": 3,
+    "EventShopProductType": 8,
+    "Name": "SKILL_GRADE_1",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 202,
+    "Price": 40,
+    "ProductAmount": [
+     10,
+     20,
+     30
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 9,
+    "CurrencyType": 110,
+    "CurrencyIndex": 0,
+    "Id": 9,
+    "EventType": 3,
+    "EventShopProductType": 9,
+    "Name": "SKILL_GRADE_2",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 202,
+    "Price": 70,
+    "ProductAmount": [
+     5,
+     10,
+     25
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 10,
+    "CurrencyType": 111,
+    "CurrencyIndex": 0,
+    "Id": 10,
+    "EventType": 3,
+    "EventShopProductType": 10,
+    "Name": "SKILL_GRADE_3",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 202,
+    "Price": 400,
+    "ProductAmount": [
+     5,
+     15,
+     25
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 11,
+    "CurrencyType": 112,
+    "CurrencyIndex": 0,
+    "Id": 11,
+    "EventType": 3,
+    "EventShopProductType": 11,
+    "Name": "SKILL_GRADE_4",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 202,
+    "Price": 3000,
+    "ProductAmount": [
+     1,
+     3,
+     5
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 12,
+    "CurrencyType": 113,
+    "CurrencyIndex": 0,
+    "Id": 12,
+    "EventType": 3,
+    "EventShopProductType": 12,
+    "Name": "SKILL_GRADE_5",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 202,
+    "Price": 4500,
+    "ProductAmount": [
+     1,
+     3,
+     5
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 13,
+    "CurrencyType": 10,
+    "CurrencyIndex": 0,
+    "Id": 13,
+    "EventType": 3,
+    "EventShopProductType": 13,
+    "Name": "GOODS_NAME_009",
+    "Des": "GOODS_NAME_009",
+    "CostCurrency": 202,
+    "Price": 1000,
+    "ProductAmount": [
+     10
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 14,
+    "CurrencyType": 19,
+    "CurrencyIndex": 0,
+    "Id": 14,
+    "EventType": 3,
+    "EventShopProductType": 14,
+    "Name": "GOODS_NAME_024",
+    "Des": "GOODS_DES_024",
+    "CostCurrency": 202,
+    "Price": 1500,
+    "ProductAmount": [
+     3
+    ],
+    "Select": false,
+    "PeriodLimitType": 1,
+    "MaxBuyCount": 1
+   },
+   {
+    "OrderNumber": 15,
+    "CurrencyType": 18,
+    "CurrencyIndex": 0,
+    "Id": 15,
+    "EventType": 3,
+    "EventShopProductType": 15,
+    "Name": "GOODS_NAME_025",
+    "Des": "GOODS_DES_025",
+    "CostCurrency": 202,
+    "Price": 1500,
+    "ProductAmount": [
+     3
+    ],
+    "Select": false,
+    "PeriodLimitType": 1,
+    "MaxBuyCount": 1
+   },
+   {
+    "OrderNumber": 16,
+    "CurrencyType": 1,
+    "CurrencyIndex": 0,
+    "Id": 16,
+    "EventType": 3,
+    "EventShopProductType": 16,
+    "Name": "GOODS_NAME_001",
+    "Des": "GOODS_NAME_001",
+    "CostCurrency": 202,
+    "Price": 25,
+    "ProductAmount": [
+     100
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 17,
+    "CurrencyType": 1,
+    "CurrencyIndex": 0,
+    "Id": 17,
+    "EventType": 4,
+    "EventShopProductType": 1,
+    "Name": "GOODS_NAME_001",
+    "Des": "GOODS_NAME_001",
+    "CostCurrency": 200,
+    "Price": 1000,
+    "ProductAmount": [
+     4000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 18,
+    "CurrencyType": 7,
+    "CurrencyIndex": 0,
+    "Id": 18,
+    "EventType": 4,
+    "EventShopProductType": 2,
+    "Name": "GOODS_NAME_002",
+    "Des": "GOODS_NAME_002",
+    "CostCurrency": 200,
+    "Price": 1000,
+    "ProductAmount": [
+     1000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 19,
+    "CurrencyType": 5,
+    "CurrencyIndex": 0,
+    "Id": 19,
+    "EventType": 4,
+    "EventShopProductType": 3,
+    "Name": "GOODS_NAME_006",
+    "Des": "GOODS_NAME_006",
+    "CostCurrency": 200,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 20,
+    "CurrencyType": 11,
+    "CurrencyIndex": 0,
+    "Id": 20,
+    "EventType": 4,
+    "EventShopProductType": 4,
+    "Name": "GOODS_NAME_007",
+    "Des": "GOODS_NAME_007",
+    "CostCurrency": 200,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 21,
+    "CurrencyType": 12,
+    "CurrencyIndex": 0,
+    "Id": 21,
+    "EventType": 4,
+    "EventShopProductType": 5,
+    "Name": "GOODS_NAME_004",
+    "Des": "GOODS_NAME_004",
+    "CostCurrency": 200,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 22,
+    "CurrencyType": 3,
+    "CurrencyIndex": 0,
+    "Id": 22,
+    "EventType": 4,
+    "EventShopProductType": 6,
+    "Name": "GOODS_NAME_005",
+    "Des": "GOODS_NAME_005",
+    "CostCurrency": 200,
+    "Price": 750,
+    "ProductAmount": [
+     6000
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 23,
+    "CurrencyType": 108,
+    "CurrencyIndex": 0,
+    "Id": 23,
+    "EventType": 4,
+    "EventShopProductType": 7,
+    "Name": "SKILL_GRADE_0",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 200,
+    "Price": 25,
+    "ProductAmount": [
+     10,
+     20,
+     30
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 24,
+    "CurrencyType": 109,
+    "CurrencyIndex": 0,
+    "Id": 24,
+    "EventType": 4,
+    "EventShopProductType": 8,
+    "Name": "SKILL_GRADE_1",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 200,
+    "Price": 40,
+    "ProductAmount": [
+     10,
+     20,
+     30
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 25,
+    "CurrencyType": 110,
+    "CurrencyIndex": 0,
+    "Id": 25,
+    "EventType": 4,
+    "EventShopProductType": 9,
+    "Name": "SKILL_GRADE_2",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 200,
+    "Price": 70,
+    "ProductAmount": [
+     5,
+     10,
+     25
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 26,
+    "CurrencyType": 111,
+    "CurrencyIndex": 0,
+    "Id": 26,
+    "EventType": 4,
+    "EventShopProductType": 10,
+    "Name": "SKILL_GRADE_3",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 200,
+    "Price": 400,
+    "ProductAmount": [
+     5,
+     15,
+     25
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 27,
+    "CurrencyType": 112,
+    "CurrencyIndex": 0,
+    "Id": 27,
+    "EventType": 4,
+    "EventShopProductType": 11,
+    "Name": "SKILL_GRADE_4",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 200,
+    "Price": 3000,
+    "ProductAmount": [
+     1,
+     3,
+     5
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 28,
+    "CurrencyType": 113,
+    "CurrencyIndex": 0,
+    "Id": 28,
+    "EventType": 4,
+    "EventShopProductType": 12,
+    "Name": "SKILL_GRADE_5",
+    "Des": "SKILL_SELECT_COUNT",
+    "CostCurrency": 200,
+    "Price": 4500,
+    "ProductAmount": [
+     1,
+     3,
+     5
+    ],
+    "Select": true,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 29,
+    "CurrencyType": 10,
+    "CurrencyIndex": 0,
+    "Id": 29,
+    "EventType": 4,
+    "EventShopProductType": 13,
+    "Name": "GOODS_NAME_009",
+    "Des": "GOODS_NAME_009",
+    "CostCurrency": 200,
+    "Price": 1000,
+    "ProductAmount": [
+     10
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   },
+   {
+    "OrderNumber": 30,
+    "CurrencyType": 19,
+    "CurrencyIndex": 0,
+    "Id": 30,
+    "EventType": 4,
+    "EventShopProductType": 14,
+    "Name": "GOODS_NAME_024",
+    "Des": "GOODS_DES_024",
+    "CostCurrency": 200,
+    "Price": 1500,
+    "ProductAmount": [
+     3
+    ],
+    "Select": false,
+    "PeriodLimitType": 1,
+    "MaxBuyCount": 1
+   },
+   {
+    "OrderNumber": 31,
+    "CurrencyType": 18,
+    "CurrencyIndex": 0,
+    "Id": 31,
+    "EventType": 4,
+    "EventShopProductType": 15,
+    "Name": "GOODS_NAME_025",
+    "Des": "GOODS_DES_025",
+    "CostCurrency": 200,
+    "Price": 1500,
+    "ProductAmount": [
+     3
+    ],
+    "Select": false,
+    "PeriodLimitType": 1,
+    "MaxBuyCount": 1
+   },
+   {
+    "OrderNumber": 32,
+    "CurrencyType": 1,
+    "CurrencyIndex": 0,
+    "Id": 32,
+    "EventType": 4,
+    "EventShopProductType": 16,
+    "Name": "GOODS_NAME_001",
+    "Des": "GOODS_NAME_001",
+    "CostCurrency": 200,
+    "Price": 25,
+    "ProductAmount": [
+     100
+    ],
+    "Select": false,
+    "PeriodLimitType": 0,
+    "MaxBuyCount": 0
+   }
+  ]
+ }
+}

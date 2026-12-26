@@ -1,0 +1,30 @@
+{
+ "page": {
+  "boss": "Sola and Lua",
+  "look": [
+   [
+    "_anims/datapack/_resources.assets/25_FireWaterBoss 25_FireWaterBoss_Fire_Idle.webp"
+   ],
+   [
+    "_anims/datapack/_resources.assets/25_FireWaterBoss 25_FireWaterBoss_Water_Idle.webp"
+   ]
+  ]
+ },
+ "seconds": {
+  "finalTime": 7.75,
+  "finalLeft": 6
+ },
+ "percents": {
+  "atkBuff": 20,
+  "cooldownBuff": 20,
+  "stackDamage": 10,
+  "stackShield": 5
+ },
+ "numbers": {
+  "firstTimes": 2,
+  "charges": 30,
+  "lastUse": 5,
+  "maxStacks": 10,
+  "secondShots": 5
+ }
+}

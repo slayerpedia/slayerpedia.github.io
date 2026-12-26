@@ -1,0 +1,88 @@
+{
+ "loneLinks": {
+  "Stage": "stage-farm"
+ },
+ "currencyIcon": {
+  "21": 1,
+  "22": 2
+ },
+ "progress": {
+  "promotionStage": {
+   "1": 40,
+   "2": 65,
+   "3": 95,
+   "4": 120,
+   "5": 150,
+   "6": 160,
+   "7": 205,
+   "8": 245,
+   "9": 340,
+   "10": 460,
+   "11": 550,
+   "12": 610,
+   "13": 700,
+   "14": 770,
+   "15": 850,
+   "16": 955,
+   "17": 1020,
+   "18": 1120,
+   "19": 1210,
+   "20": 1300,
+   "21": 1400,
+   "22": 1490,
+   "23": 1590,
+   "24": 1680,
+   "25": 1785,
+   "26": 1905
+  },
+  "names": {
+   "1": "Bronze",
+   "2": "Iron",
+   "3": "Silver",
+   "4": "Gold",
+   "5": "Mithril",
+   "6": "Orichalcum",
+   "7": "Arcanite",
+   "8": "Adamant",
+   "9": "Ether",
+   "10": "Black Mythril",
+   "11": "Demon Metal",
+   "12": "Dragonos",
+   "13": "Ragnablood",
+   "14": "Warfrost",
+   "15": "Dark Nox",
+   "16": "Blue Abyss",
+   "17": "Infinaut",
+   "18": "Cyclos",
+   "19": "Ancient Canine",
+   "20": "Gigarock",
+   "21": "Eisenhart",
+   "22": "Diadust",
+   "23": "Eldenwood",
+   "24": "Blitz Gold",
+   "25": "Aurorite",
+   "26": "Crimson Knight"
+  },
+  "lateLevel": [
+   4000,
+   3000
+  ]
+ },
+ "stillMonsters": [
+  102,
+  107,
+  108,
+  406,
+  407,
+  511,
+  512,
+  513,
+  514,
+  896,
+  897,
+  898,
+  899,
+  900,
+  945
+ ]
+}

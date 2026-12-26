@@ -1,0 +1,31 @@
+{
+ "enhance": {
+  "start": 100,
+  "first": 0.6,
+  "step": 1.7,
+  "floorFrom": 54,
+  "floor": 10,
+  "copies": 1
+ },
+ "refund": 450,
+ "band": 10,
+ "tryCost": 1,
+ "summon": {
+  "one": 500,
+  "oneTickets": 1,
+  "big": 5000,
+  "bigTickets": 10,
+  "bigCount": 11
+ },
+ "flat": [
+  6,
+  7
+ ],
+ "elements": {
+  "8": 1,
+  "9": 2,
+  "10": 4,
+  "11": 3
+ },
+ "heroIcon": "datapack/_sharedassets1.assets/icon_artifactHero_{0}.png"
+}

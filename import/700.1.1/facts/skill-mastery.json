@@ -1,0 +1,181 @@
+{
+ "stats": {
+  "1": [
+   "OPTION_TYPE_ATK",
+   "add"
+  ],
+  "2": [
+   "OPTION_TYPE_HP",
+   "add"
+  ],
+  "3": [
+   "OPTION_TYPE_HEAL",
+   "add"
+  ],
+  "4": [
+   "OPTION_TYPE_GOLD",
+   "add"
+  ],
+  "5": [
+   "OPTION_TYPE_EXP",
+   "add"
+  ],
+  "8": [
+   "OPTION_TYPE_HP_MUL",
+   "mul"
+  ],
+  "9": [
+   "OPTION_TYPE_HEAL_MUL",
+   "mul"
+  ],
+  "10": [
+   "OPTION_TYPE_HP_AMP",
+   "amp"
+  ],
+  "11": [
+   "OPTION_TYPE_HEAL_AMP",
+   "amp"
+  ]
+ },
+ "awakenTypes": [
+  6,
+  7
+ ],
+ "battleType": 7,
+ "presetGrades": [
+  11,
+  15
+ ],
+ "bandSize": 5,
+ "extra": {
+  "1": {
+   "1": {
+    "note": "a 2nd slash 0.2 s after the first"
+   },
+   "2": {
+    "note": "a 2nd wind 0.2 s after the first"
+   },
+   "3": {
+    "note": "a bigger wave: 1.6 times as wide and as tall"
+   },
+   "4": {
+    "note": "a 2nd volley 0.1 s after the first, its spots rolled anew"
+   },
+   "6": {
+    "note": "each bolt's hit circle 1.5 times as wide"
+   },
+   "7": {
+    "note": "a 2nd burst of strikes 0.1 s after the first, rolled anew"
+   }
+  },
+  "2": {
+   "1": {
+    "key": "SKILL_AWAKEN_OPTION_2",
+    "col": "ActiveNeedValue",
+    "add": -1,
+    "unit": "strikes"
+   },
+   "2": {
+    "key": "SKILL_AWAKEN_OPTION_1",
+    "note": "the game stands still from the slash until the wind hits: 0.86 s at the starting attack speed (0.36 s of swing, which gets shorter as you attack faster, then 0.5 s)"
+   },
+   "3": {
+    "key": "SKILL_AWAKEN_OPTION_9",
+    "note": "the wave flies 25 a second instead of 15, for 1.2 s instead of 1.5 s: it reaches 32.2 ahead instead of 24.7"
+   },
+   "4": {
+    "key": "SKILL_AWAKEN_OPTION_7",
+    "pct": 50
+   },
+   "5": {
+    "key": "SKILL_AWAKEN_OPTION_3",
+    "note": "the cast plays 5 times as fast: 0.133 s instead of 0.667 s"
+   },
+   "6": {
+    "key": "SKILL_AWAKEN_OPTION_4",
+    "col": "Range",
+    "add": 2,
+    "reach": 1.5
+   },
+   "7": {
+    "key": "SKILL_AWAKEN_OPTION_8",
+    "note": "each strike's hit circle: radius 0.5 instead of 0.3"
+   },
+   "8": {
+    "key": "SKILL_AWAKEN_OPTION_5",
+    "col": "MpCost",
+    "add": -5,
+    "unit": "MP"
+   },
+   "9": {
+    "key": "SKILL_AWAKEN_OPTION_10",
+    "pct": 20
+   },
+   "10": {
+    "key": "SKILL_AWAKEN_OPTION_4",
+    "col": "Range",
+    "add": 2,
+    "reach": 1.5
+   },
+   "11": {
+    "key": "SKILL_AWAKEN_OPTION_6",
+    "col": "ActiveNeedValue",
+    "add": -2,
+    "unit": "s"
+   },
+   "12": {
+    "key": "SKILL_AWAKEN_OPTION_12",
+    "arg": "ATTRIBUTE_FIRE",
+    "pct": 50
+   },
+   "13": {
+    "key": "SKILL_AWAKEN_OPTION_11",
+    "pct": 20
+   },
+   "14": {
+    "key": "SKILL_AWAKEN_OPTION_13",
+    "note": "the damage you take is halved while it is in a skill slot"
+   }
+  },
+  "3": {
+   "1": {
+    "key": "SKILL_AWAKEN_OPTION_15",
+    "pct": 30,
+    "note": "an enemy is burning while a familiar's burn, or the burn of Skill Awakening 3 in the next row, is on it"
+   },
+   "2": {
+    "key": "SKILL_AWAKEN_OPTION_14",
+    "note": "each enemy hit burns for 10 % of the skill's damage every 0.5 s for 3 s (6 times, 60 % in all); a new hit starts the 3 s again"
+   },
+   "3": {
+    "key": "SKILL_AWAKEN_OPTION_16",
+    "note": "a 2nd wave 0.2 s after the first"
+   }
+  }
+ },
+ "icons": {
+  "1": "popup/Prefabs/Popup/PopupPlaza/PopupPlaza/MasteryIcon_Atk.png",
+  "2": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_HP.png",
+  "3": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_Heal.png",
+  "4": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_Gold.png",
+  "5": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_Exp.png",
+  "6": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_SkillEnforce.png",
+  "7": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_SkillEnforce.png",
+  "8": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_HP.png",
+  "9": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_Heal.png",
+  "10": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_HP.png",
+  "11": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/MasteryIcon_Heal.png"
+ },
+ "frames": {
+  "main": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/SkillMasterySlot_MainNode_Complete.png",
+  "hex": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/SkillMasterySlot_MainNode_Complete1.png",
+  "sub": "popup/Prefabs/Popup/PopupSkillMastery/PopupSkillMastery/SkillMasterySlot_SubNode_Complete.png"
+ },
+ "demonStarFrom": 5,
+ "demonKinds": {
+  "1": "AttackRange",
+  "2": "Attribute",
+  "3": "AttackStyle"
+ },
+ "spiritAwakenFromGrade": 4
+}

@@ -1,0 +1,28 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/611/16_BlueBoss 16_BlueBoss_Idle.webp",
+   [
+    511,
+    512
+   ],
+   [
+    205,
+    182,
+    315,
+    318
+   ]
+  ]
+ },
+ "seconds": {
+  "every": 8,
+  "curse": 3,
+  "perSkill": 2,
+  "charge": 1
+ },
+ "numbers": {
+  "waveTimes": 3,
+  "tornadoKnock": 3,
+  "knock": 10
+ }
+}

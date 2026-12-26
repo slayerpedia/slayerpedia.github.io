@@ -1,0 +1,80 @@
+{
+ "pics": {
+  "button": "datapack/_sharedassets1.assets/Star_Icon_Galaxy.png",
+  "nebula": "popup/Prefabs/Popup/PopupStar/PopupStar/Star_UI_Galaxy_{0}.png",
+  "star": "popup/Prefabs/Popup/PopupStar/PopupStar/Star_Icon_Star_{0}.png",
+  "constellation": "popup/Prefabs/Popup/PopupStar/PopupStarConstellation/Star_UI_CIllust_{0}.png",
+  "icon": "popup/Prefabs/Popup/PopupStar/PopupStar/Star_Constellation_Icon_{0}.png"
+ },
+ "modes": {
+  "0": [
+   "KEY_0667",
+   ""
+  ],
+  "1": [
+   "GAME_MODE_CAVE",
+   "training-cave"
+  ],
+  "3": [
+   "KEY_0408",
+   "closed-mine"
+  ],
+  "4": [
+   "GAME_MODE_RANKING_BATTLE",
+   "dimensional-rift"
+  ],
+  "5": [
+   "IMMORTAL_TREE_STAGE",
+   ""
+  ],
+  "8": [
+   "GAME_MODE_TITLE_FOREST",
+   "forest-of-circulation"
+  ],
+  "9": [
+   "GAME_MODE_PUNCH",
+   "shelter-of-sleeping-flame"
+  ],
+  "12": [
+   "GAME_MODE_TITLE_DRAGONVALLEY_HUNT",
+   ""
+  ]
+ },
+ "buffs": {
+  "1": "OPTION_TYPE_ATK",
+  "2": "OPTION_TYPE_HP",
+  "3": "OPTION_TYPE_HEAL",
+  "4": "IMMORTAL_TREE_UPGRADETYPE_GOLDADD",
+  "5": "IMMORTAL_TREE_UPGRADETYPE_EXPADD",
+  "6": "IMMORTAL_TREE_UPGRADETYPE_DRAGONFORCE",
+  "7": "IMMORTAL_TREE_UPGRADETYPE_CUBE",
+  "8": "IMMORTAL_TREE_UPGRADETYPE_MANACRYSTAL",
+  "9": "IMMORTAL_TREE_TOTAL_DICE",
+  "10": "STAR_NODE_TYPE_AWAKENDRAGONFORCE"
+ },
+ "totals": {
+  "4": "IMMORTAL_TREE_TOTAL_GOLD",
+  "5": "IMMORTAL_TREE_TOTAL_EXP",
+  "7": "IMMORTAL_TREE_TOTAL_CUBEADD",
+  "11": "STAR_NODE_TYPE_CHAOSSOUL"
+ },
+ "links": {
+  "8": "forest-of-circulation",
+  "10": "latent-power",
+  "11": "soul-weapon"
+ },
+ "complete": {
+  "1": "STAR_COMPLETE_BUFF_CLASS_ATK_HP",
+  "2": "ATTRIBUE_DMG_AMPLIFY_FIRE",
+  "3": "ATTRIBUE_DMG_AMPLIFY_WATER",
+  "4": "ATTRIBUE_DMG_AMPLIFY_WIND",
+  "5": "ATTRIBUE_DMG_AMPLIFY_EARTH",
+  "6": "STAR_COMPLETE_BUFF_STAR_BONUS"
+ },
+ "element": {
+  "1": "ATTRIBUTE_FIRE",
+  "2": "ATTRIBUTE_WATER",
+  "3": "ATTRIBUTE_WIND",
+  "4": "ATTRIBUTE_EARTH"
+ }
+}

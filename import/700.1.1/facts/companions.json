@@ -1,0 +1,142 @@
+{
+ "meet": {
+  "20": 0,
+  "30": 1,
+  "40": 2,
+  "50": 3
+ },
+ "elements": {
+  "1": "ATTRIBUTE_FIRE",
+  "2": "ATTRIBUTE_WATER",
+  "3": "ATTRIBUTE_WIND",
+  "4": "ATTRIBUTE_EARTH"
+ },
+ "battle": {
+  "skillsFrom": 15,
+  "shortTime": 25,
+  "time": 60,
+  "hpPerSkill": 10,
+  "timeFrom": 29,
+  "timePerSkill": 3,
+  "mpFrom": 43,
+  "mpPerSkill": 10,
+  "mpMaxSkills": 5,
+  "skillUpFrom": 20,
+  "tricks": {
+   "ellieBelow": 50,
+   "ellieFaster": 30,
+   "zekeEvery": 5,
+   "zekeTimes": 3,
+   "mihoBelow": 70,
+   "mihoDamage": 10,
+   "mihoTick": 2,
+   "lunaBalls": 5,
+   "lunaBefore": 3,
+   "lunaDamage": 10
+  },
+  "tab": 7
+ },
+ "passive": {
+  "points": 5,
+  "pointsLate": 10,
+  "lateFrom": 60,
+  "costCap": 50,
+  "stoneUncapped": 3,
+  "curveSlot": 5,
+  "hymn": [
+   0,
+   4
+  ],
+  "icon": "datapack/friendsskillicon/{f}_{s}.png"
+ },
+ "options": {
+  "slots": 7,
+  "gradeProbs": [
+   23,
+   20,
+   30,
+   20,
+   5,
+   2
+  ],
+  "types": {
+   "1": [
+    "OPTION_TYPE_ATK",
+    "%"
+   ],
+   "2": [
+    "OPTION_TYPE_CRIT",
+    "%"
+   ],
+   "3": [
+    "OPTION_TYPE_HP",
+    "%"
+   ],
+   "4": [
+    "OPTION_TYPE_HEAL",
+    "%"
+   ],
+   "5": [
+    "OPTION_TYPE_MP",
+    "%"
+   ],
+   "6": [
+    "OPTION_TYPE_MP_CHARGE",
+    "%"
+   ],
+   "7": [
+    "OPTION_TYPE_GOLD",
+    "%"
+   ],
+   "8": [
+    "OPTION_TYPE_ACCURACY",
+    ""
+   ],
+   "9": [
+    "OPTION_TYPE_MISS",
+    ""
+   ],
+   "10": [
+    "OPTION_TYPE_EXP",
+    "%"
+   ],
+   "11": [
+    "OPTION_TYPE_RESISTANCE",
+    ""
+   ]
+  },
+  "factors": [
+   1.5,
+   2,
+   2.5,
+   3,
+   3.5,
+   4,
+   4.5
+  ],
+  "resetBase": 5,
+  "resetPerProtect": 5,
+  "dice": 4,
+  "perfect": 40000,
+  "perfectTypes": [
+   1,
+   7,
+   10
+  ],
+  "perfectRank": 5
+ },
+ "bond": {
+  "slayer": 1,
+  "weaponPer": 6,
+  "maxTier": 5,
+  "classOwned": [
+   18,
+   19
+  ],
+  "classAwaken": [
+   6,
+   12,
+   18
+  ]
+ }
+}

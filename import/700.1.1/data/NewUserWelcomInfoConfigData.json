@@ -1,0 +1,1 @@
+{"cols":["Id","CheerUpCurrency","Cost","EventType"],"types":["int","int","int","int"],"key":0,"rows":[[0,239,1,20]],"art":{"refs":[["Goods_EventMoney239","goods/Goods_EventMoney239.png","goods/Goods_EventMoney239.png","goods/Goods_EventMoney239.png",64,64,null]],"cols":{"CheerUpCurrency":{"239":0}},"via":{"CheerUpCurrency":"CurrencyBaseData"}}}

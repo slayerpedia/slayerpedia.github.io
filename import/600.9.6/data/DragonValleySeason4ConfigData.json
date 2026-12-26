@@ -1,0 +1,71 @@
+{
+ "cols": [
+  "Id",
+  "PlayerPerParty",
+  "FireCurrencies",
+  "FireAmounts",
+  "FireTimes",
+  "FireScoreFactor",
+  "SearchPointFactor",
+  "HuntPointFactor",
+  "GoldFactor",
+  "CookPoint",
+  "WyvernTracePoint",
+  "WyvernInitialPoint",
+  "NeedGuildMember",
+  "SearchSettlementTime",
+  "EtherobotUpgradePoint",
+  "EtherobotWyvernAttackAdd",
+  "EtherobotSkillInterval",
+  "EtherobotSkillDuration"
+ ],
+ "types": [
+  "int",
+  "int",
+  "list",
+  "list",
+  "list",
+  "int",
+  "float",
+  "float",
+  "float",
+  "int",
+  "int",
+  "int",
+  "int",
+  "int",
+  "int",
+  "float",
+  "float",
+  "float"
+ ],
+ "key": 0,
+ "rows": [
+  [
+   0,
+   5,
+   [
+    6000
+   ],
+   [
+    10
+   ],
+   [
+    30
+   ],
+   0,
+   40.0,
+   2.9721,
+   0.1,
+   1000,
+   10000,
+   3000,
+   8,
+   600,
+   500,
+   1.0,
+   10.0,
+   3.0
+  ]
+ ]
+}

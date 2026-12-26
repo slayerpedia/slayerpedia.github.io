@@ -1,0 +1,23 @@
+{
+ "page": {
+  "look": [
+   "_anims/datapack/monsters/monstercut/614/20_GigaRockBoss 20_GigaRockBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "stun": 2,
+  "knockedOut": 3,
+  "slamCharge": 1,
+  "specialCharge": 3
+ },
+ "percents": {
+  "soldierEnd": 65,
+  "onePercent": 1,
+  "throwDamage": 20,
+  "smashDamage": 20
+ },
+ "numbers": {
+  "bossTimes": 5.75,
+  "slamKnock": 13
+ }
+}

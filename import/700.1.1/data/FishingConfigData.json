@@ -1,0 +1,1 @@
+{"cols":["Id","FishUIScale","TutorialFishIndex","SpecialFishPriceMul","RodHPDecreaseValue","CatchStartProgress","CatchGainValue","CatchLossValue","MaxBaitCount","TutorialBaitCount"],"types":["int","int","int","int","int","int","int","int","int","int"],"key":0,"rows":[[0,10,1,3,1,30,15,7,30,1]]}

@@ -1,0 +1,62 @@
+{
+ "cols": [
+  "Id",
+  "PlayerPerParty",
+  "FireCurrencies",
+  "FireAmounts",
+  "FireTimes",
+  "FireScoreFactor",
+  "SearchPointFactor",
+  "HuntPointFactor",
+  "GoldFactor",
+  "CookPoint",
+  "WyvernTracePoint",
+  "WyvernInitialPoint",
+  "NeedGuildMember",
+  "SearchSettlementTime"
+ ],
+ "types": [
+  "int",
+  "int",
+  "list",
+  "list",
+  "list",
+  "int",
+  "float",
+  "float",
+  "float",
+  "int",
+  "int",
+  "int",
+  "int",
+  "int"
+ ],
+ "key": 0,
+ "rows": [
+  [
+   0,
+   5,
+   [
+    6006,
+    6000
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    10,
+    120
+   ],
+   10,
+   50.0,
+   2.7318,
+   0.1,
+   1000,
+   10000,
+   3000,
+   8,
+   600
+  ]
+ ]
+}

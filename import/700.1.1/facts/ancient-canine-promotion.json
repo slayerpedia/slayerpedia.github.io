@@ -1,0 +1,34 @@
+{
+ "page": {
+  "look": [
+   "_anims/datapack/monsters/monstercut/613/19_AncientBoss 19_AncientBoss_Idle.webp",
+   [
+    511,
+    111
+   ],
+   [
+    343,
+    0,
+    511,
+    111
+   ]
+  ]
+ },
+ "seconds": {
+  "burn": 3,
+  "floor": 5,
+  "floorStep": 0.5,
+  "charge": 2
+ },
+ "percents": {
+  "floorDamage": 5
+ },
+ "numbers": {
+  "breathHits": 5,
+  "pillarHits": 2,
+  "meteors": 2,
+  "meteorKnock": 5.5,
+  "breathKnock": 42,
+  "pillarKnock": 3.5
+ }
+}

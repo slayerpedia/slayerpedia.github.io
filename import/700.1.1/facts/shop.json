@@ -1,0 +1,34 @@
+{
+ "eventKeys": [
+  "EVENT_",
+  "SEASONSKILL_",
+  "THEME_DUNGEON_"
+ ],
+ "names": {
+  "210": "Remove Ads Package (Brazil)",
+  "467": "Christmas Event Step-up Package I",
+  "468": "Christmas Event Step-up Package II",
+  "469": "Christmas Event Step-up Package III",
+  "2201": "Season Skill Package I",
+  "2202": "Season Skill Package II",
+  "2203": "Season Skill Package III",
+  "2204": "Season Skill Package IV",
+  "3000": "Theme Dungeon Standard Pass",
+  "3001": "Theme Dungeon Premium Pass",
+  "3002": "Theme Dungeon Pass Upgrade",
+  "3003": "Theme Dungeon Package I",
+  "3004": "Theme Dungeon Package II",
+  "3005": "Theme Dungeon Package III",
+  "3006": "Theme Dungeon Package IV",
+  "5000": "5 Million Downloads Package"
+ },
+ "passTables": {
+  "71": "NewUserAttendanceScoreData",
+  "999": "NewUserAttendanceScoreData",
+  "5002": "NewUserAttendanceMiddleSlayerScoreData",
+  "5003": "NewUserAttendanceHighSlayerScoreData"
+ },
+ "spiritGrade": {
+  "107": 4
+ }
+}

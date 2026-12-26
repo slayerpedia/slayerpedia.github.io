@@ -1,0 +1,18 @@
+{
+ "repeat": {
+  "305": "Raise or awaken Latent Power",
+  "101:8": "Claim the Spirit Forest reward",
+  "313:305": "Go hunting on Draco of Light",
+  "313:4": "Go hunting on Shadow Wolf",
+  "303:0": "Summon Black Orbs",
+  "205": "Harvest Chaos Soul"
+ },
+ "special": {
+  "502": "Constellation of Light reaches star level {0}",
+  "503": "Rave's Immortal upgrade reaches level {0}",
+  "307": "Claim the Mana Altar reward at {0} stars",
+  "303": "Black Orb Resonance reaches total level {0}"
+ },
+ "warriorBurn": 11,
+ "rave": 45
+}

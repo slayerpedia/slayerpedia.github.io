@@ -1,0 +1,12 @@
+{
+  "name": "slayerpedia",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Slayerpedia: a fan-made wiki of Slayer Legend",
+  "scripts": {
+    "build": "node builder/build.mjs",
+    "serve": "node builder/serve.mjs"
+  },
+  "engines": { "node": ">=16" }
+}

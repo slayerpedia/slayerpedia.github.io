@@ -1,0 +1,18 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/606/12_DragonosBoss Dragonos_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "every": 10,
+  "charge": 1,
+  "airborne": 1,
+  "firstWait": 1,
+  "secondWait": 0.6
+ },
+ "numbers": {
+  "entryKnock": 5,
+  "knock": 10
+ }
+}

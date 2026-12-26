@@ -1,0 +1,38 @@
+{
+ "entries": 3,
+ "time": 60,
+ "reach": 6,
+ "size": 5,
+ "bars": 10000,
+ "firstBar": "100000000000",
+ "growth": [
+  101000000,
+  100000000
+ ],
+ "atk": 2000000000,
+ "atkMult": 3,
+ "fire": 6,
+ "fireHits": 3,
+ "dodge": 100,
+ "accuracy": 2000,
+ "special": [
+  2,
+  25,
+  30
+ ],
+ "airTime": 1.5,
+ "fromStage": 100,
+ "share": 0.3,
+ "sparkBars": 1000,
+ "costume": 185,
+ "slotValue": 10,
+ "background": "map/Map_Preview/City.png",
+ "dragon": "datapack/monsters/monstercut/dragon",
+ "awaken": "datapack/monsters/monstercut/awakendragon",
+ "head": 0,
+ "wing": 24,
+ "npc": "_anims/datapack/_sharedassets1.assets/CampaignNpcDragon_Idle #1.webp",
+ "dead": [
+  "_anims/datapack/_sharedassets1.assets/Dragon_Dead #3.webp"
+ ]
+}

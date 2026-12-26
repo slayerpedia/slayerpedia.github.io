@@ -1,0 +1,91 @@
+{
+ "summon": {
+  "one": 500,
+  "eleven": 5000,
+  "elevenTickets": 10,
+  "gauge": 300
+ },
+ "evolveCopies": 3,
+ "ownedToAwaken": 12,
+ "awakenings": 6,
+ "scale": 0.05,
+ "skillFrom": 4,
+ "skillUp": [
+  [
+   1,
+   "same"
+  ],
+  [
+   2,
+   "element"
+  ],
+  [
+   1,
+   "same"
+  ],
+  [
+   2,
+   "element"
+  ]
+ ],
+ "karmaScale": {
+  "200": {
+   "at": "at full HP",
+   "times": 100
+  },
+  "201": {
+   "at": "at 5 stacks",
+   "times": 5
+  }
+ },
+ "motions": [
+  {
+   "name": "Idle",
+   "file": "",
+   "frames": 3,
+   "seconds": 0.5,
+   "loops": true
+  },
+  {
+   "name": "Walk",
+   "file": " move",
+   "frames": 6,
+   "seconds": 0.933,
+   "loops": true
+  },
+  {
+   "name": "Attack",
+   "file": " attack",
+   "frames": 6,
+   "seconds": 0.467,
+   "loops": false
+  }
+ ],
+ "grades": 8,
+ "attackFrom": 4,
+ "fountain": {
+  "higher": 6,
+  "mythic": 12,
+  "forest": {
+   "perStage": 30,
+   "perCrystal": 3
+  },
+  "pickLines": [
+   1,
+   2,
+   4
+  ],
+  "stageLevels": 10,
+  "lines": 4,
+  "pics": {
+   "fountain": "datapack/_sharedassets1.assets/ui_SpiritLevelSync.png",
+   "crystals": [
+    "popup/Prefabs/Popup/PopupFountainAwaken/ManaCrystalMonster_0.png",
+    "popup/Prefabs/Popup/PopupFountainAwaken/ManaCrystalMonster_4.png",
+    "popup/Prefabs/Popup/PopupFountainAwaken/ManaCrystalMonster_8.png",
+    "popup/Prefabs/Popup/PopupFountainAwaken/ManaCrystalMonster_12.png",
+    "popup/Prefabs/Popup/PopupFountainAwaken/Spirit_crystal_00.png"
+   ]
+  }
+ }
+}

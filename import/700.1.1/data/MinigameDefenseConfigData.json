@@ -1,0 +1,1 @@
+{"cols":["Id","PlayCurrency","PlayCost","RewardCount"],"types":["int","int","int","int"],"key":0,"rows":[[0,256,1,10]],"art":{"refs":[["Goods_EventMoney256","goods/Goods_EventMoney256.png","goods/Goods_EventMoney256.png","goods/Goods_EventMoney256.png",64,64,null]],"cols":{"PlayCurrency":{"256":0}},"via":{"PlayCurrency":"CurrencyBaseData"}}}

@@ -1,0 +1,68 @@
+{
+ "commanderAnim": {
+  "8002": [
+   "_anims/monster/PlayerClass/MonsterCut/605_wing/WorldBoss_DemonBoss DemonBoss_Idle.webp"
+  ],
+  "8004": [
+   "_anims/monster/PlayerClass/InfinentBoss/Boss_Infinent/WorldBoss_InfinentBoss 17_InfinentBoss_Idle.webp"
+  ],
+  "8008": [
+   "_anims/monster/PlayerClass/MonsterCut/606/WorldBoss_DragonosBoss Dragonos_Idle.webp"
+  ],
+  "8009": [
+   "_anims/datapack/monsters/monstercut/613/19_AncientBoss 19_AncientBoss_Idle.webp",
+   [
+    511,
+    111
+   ],
+   [
+    343,
+    0,
+    511,
+    111
+   ]
+  ]
+ },
+ "slayerLevel": 220,
+ "lordTries": 3,
+ "tally": 10,
+ "helpers": {
+  "commander": 2,
+  "left": 30,
+  "timeLeft": 40
+ },
+ "legionSkills": {
+  "10014": "drains 20 % of your max HP over 2 seconds, and heals itself",
+  "10015": "20 % of your max HP, and your next slot's cooldown starts over",
+  "10016": "10 % of your max HP, pushes you back and locks your next slot for 5 seconds",
+  "10017": "10 % of your max HP, and burns your next slot for 3 seconds"
+ },
+ "legionLine": 90,
+ "legionPerEnemy": 50,
+ "sparkFactor": 2.5,
+ "powerNotes": {
+  "8008": "20 seconds without it, then 5 seconds with it"
+ },
+ "curseTime": 20,
+ "cursePercent": 2,
+ "lord": {
+  "absorb": {
+   "stones": 10,
+   "least": 3,
+   "damage": 5,
+   "heal": 10,
+   "times": 4
+  },
+  "shot": {
+   "damage": 10
+  },
+  "prison": {
+   "time": 5,
+   "damage": 12,
+   "stones": 5
+  },
+  "growthStart": 6,
+  "maxControl": 0.5
+ },
+ "lordAnim": "_anims/monster/WorldBoss/BloodLord/WorldBoss_BloodLord WorldBoss_BloodLord_Idle.webp"
+}

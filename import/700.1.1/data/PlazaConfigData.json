@@ -1,0 +1,1 @@
+{"cols":["Id","MaxCount","ClientMaxCount","Moderate","Busy"],"types":["int","int","int","int","int"],"key":0,"rows":[[1,120,100,15,50]]}

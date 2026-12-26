@@ -1,0 +1,19 @@
+{
+ "promotion": 1,
+ "stageBossAtk": 4,
+ "nextLeft": 20,
+ "redSeconds": 600,
+ "kir": {
+  "anim": "_anims/popup/Prefabs/Popup/PopupGuild/PopupGuildQuest/PopupGuildQuestComplete/TimeAttackUI_OpenScroll.webp",
+  "sheet": "data/monsters/monstercut/TimeAttack.png"
+ },
+ "history": {
+  "before": "November 2024",
+  "first": "March 2025",
+  "firstCount": 20,
+  "firstLastStage": 420,
+  "lowered": "May 2025",
+  "lastOld": "October 2025",
+  "grown": "March 2026"
+ }
+}

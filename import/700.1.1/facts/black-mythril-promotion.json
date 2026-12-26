@@ -1,0 +1,20 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/602/10_BlackBoss BlackBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "charge": 2,
+  "rageCharge": 0.5,
+  "rageWait": 0.5
+ },
+ "numbers": {
+  "adds": 10,
+  "addHp": 10,
+  "rageBars": 200,
+  "normals": 3,
+  "callKnock": 35,
+  "knock": 20
+ }
+}

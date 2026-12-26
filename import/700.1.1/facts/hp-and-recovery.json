@@ -1,0 +1,30 @@
+{
+ "statHp": 30,
+ "statHeal": 5,
+ "statLatentLevel": 265,
+ "upHpTimes": 10,
+ "tick": 1,
+ "demonHunt": 50,
+ "ti": {
+  "cut": 50,
+  "seconds": 5
+ },
+ "nightmare": {
+  "taken": 50,
+  "heal": 50
+ },
+ "rekindleTaken": 11,
+ "mantraShield": {
+  "share": 30,
+  "seconds": 20,
+  "below": 50
+ },
+ "worldBossSave": 50,
+ "rekindleWait": 2,
+ "soulGems": 5,
+ "refinementTimes": [
+  1,
+  3
+ ],
+ "themeBoostHours": 72
+}

@@ -1,0 +1,1 @@
+{"cols":["Id","TotalTime","Life","ScoreGold","ScoreSilver","ScoreBronze","ScoreIron","ScoreTree"],"types":["int","float","int","int","int","int","int","int"],"key":0,"rows":[[0,45.0,3,100,80,60,40,20]]}

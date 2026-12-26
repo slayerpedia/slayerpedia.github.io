@@ -1,0 +1,43 @@
+{
+ "bossTime": 25,
+ "bossAtk": 4,
+ "bossSpecial": [
+  2,
+  25,
+  10
+ ],
+ "clearPanelBelow": 21,
+ "clearPanelMinutes": 10,
+ "autoNext": 5,
+ "runPromotion": 6,
+ "runDelay": 2,
+ "stage1000Boss": [
+  880,
+  3
+ ],
+ "nameTagBelow": 1000,
+ "sections": {
+  "200": [
+   "promotions",
+   "p-options",
+   "Promotion Options"
+  ],
+  "203": [
+   "skills",
+   "s-equip",
+   "Skill presets"
+  ],
+  "204": [
+   "skills",
+   "s-stones",
+   "Skill Stones"
+  ]
+ },
+ "companions": [
+  20,
+  30,
+  40,
+  50
+ ],
+ "sceneStage": 1000
+}

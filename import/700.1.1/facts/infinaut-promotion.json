@@ -1,0 +1,26 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/InfinentBoss/Boss_Infinent/WorldBoss_InfinentBoss 17_InfinentBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "strikeGap": 0.1,
+  "chain": 2.5,
+  "charge": 3
+ },
+ "percents": {
+  "blast": 125
+ },
+ "numbers": {
+  "seedGrowth": 1.4,
+  "seedKills": 5,
+  "healOne": 1000,
+  "healOneTo": 3000,
+  "healTwoTo": 2000,
+  "totalBars": 9000,
+  "strikes": 6,
+  "knock": 15,
+  "rushKnock": 10
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "seconds": {
+  "charge": 2,
+  "perKill": 1
+ },
+ "percents": {
+  "heavyChance": 25
+ },
+ "numbers": {
+  "knock": 10
+ }
+}

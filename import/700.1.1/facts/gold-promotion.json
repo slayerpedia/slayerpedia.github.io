@@ -1,0 +1,11 @@
+{
+ "seconds": {
+  "charge": 1
+ },
+ "percents": {
+  "heavyChance": 40
+ },
+ "numbers": {
+  "knock": 10
+ }
+}

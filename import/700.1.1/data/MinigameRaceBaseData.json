@@ -1,0 +1,1 @@
+{"cols":["Id","CostCurrencyTypes","Cost","DayLimitCount"],"types":["int","int","int","int"],"key":0,"rows":[[0,254,1,1]],"art":{"refs":[["Goods_EventMoney254","goods/Goods_EventMoney254.png","goods/Goods_EventMoney254.png","goods/Goods_EventMoney254.png",64,64,null]],"cols":{"CostCurrencyTypes":{"254":0}},"via":{"CostCurrencyTypes":"CurrencyBaseData"}}}

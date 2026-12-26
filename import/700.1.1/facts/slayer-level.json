@@ -1,0 +1,104 @@
+{
+ "pointsPerLevel": 3,
+ "start": 1,
+ "capRow": 5,
+ "goldCapRow": 2,
+ "stats": [
+  {
+   "name": "STAT_NAME_000",
+   "title": "STAT_TITLE_STR",
+   "per": 5,
+   "unit": ""
+  },
+  {
+   "name": "STAT_NAME_001",
+   "title": "STAT_TITLE_HP",
+   "per": 30,
+   "unit": ""
+  },
+  {
+   "name": "STAT_NAME_002",
+   "title": "STAT_TITLE_VIT",
+   "per": 5,
+   "unit": ""
+  },
+  {
+   "name": "STAT_NAME_003",
+   "title": "STAT_TITLE_CRI",
+   "per": 3,
+   "unit": "%"
+  },
+  {
+   "name": "STAT_NAME_004",
+   "title": "STAT_TITLE_LUK",
+   "per": 0.5,
+   "unit": "%"
+  },
+  {
+   "name": "STAT_NAME_005",
+   "title": "STAT_TITLE_ACC",
+   "per": 3,
+   "unit": ""
+  },
+  {
+   "name": "STAT_NAME_006",
+   "title": "STAT_TITLE_DODGE",
+   "per": 1,
+   "unit": ""
+  }
+ ],
+ "latentLevel": 265,
+ "resetDia": 3000,
+ "upgrades": [
+  {
+   "type": 0,
+   "name": "UPGRADE_NAME_ATK",
+   "mul": 1,
+   "capRow": 2
+  },
+  {
+   "type": 1,
+   "name": "UPGRADE_NAME_HP",
+   "mul": 10,
+   "capRow": 2
+  },
+  {
+   "type": 2,
+   "name": "UPGRADE_NAME_HEAL",
+   "mul": 1,
+   "capRow": 2
+  },
+  {
+   "type": 3,
+   "name": "UPGRADE_NAME_CRIT",
+   "per": 1,
+   "cap": 10000
+  },
+  {
+   "type": 4,
+   "name": "UPGRADE_NAME_CRIT_ROB",
+   "per": 0.1,
+   "cap": 1000
+  },
+  {
+   "type": 5,
+   "name": "UPGRADE_NAME_SUPERCRIT",
+   "per": 1,
+   "cap": 4000
+  },
+  {
+   "type": 6,
+   "name": "UPGRADE_NAME_SUPERCRIT_PROB",
+   "per": 0.1,
+   "cap": 1000
+  }
+ ],
+ "critUnlock": 1000,
+ "special": [
+  100,
+  1000,
+  10000,
+  100000,
+  1000000
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "battleGrowth": 10,
+ "battlePerKill": 1,
+ "options": {
+  "7": [
+   "OPTION_TYPE_GOLD",
+   "%"
+  ],
+  "8": [
+   "OPTION_TYPE_ACCURACY",
+   ""
+  ],
+  "9": [
+   "OPTION_TYPE_MISS",
+   ""
+  ],
+  "10": [
+   "OPTION_TYPE_EXP",
+   "%"
+  ],
+  "14": [
+   "OPTION_CHARACTER_ATK"
+  ],
+  "15": [
+   "OPTION_CHARACTER_HP"
+  ]
+ },
+ "optionFormat": "{0} +{1}{2}",
+ "counted": [
+  7,
+  8,
+  9,
+  10,
+  14,
+  15
+ ],
+ "grades": {
+  "1": "EVENT_COSTUME_GRADE_LIMITED",
+  "2": "EVENT_COSTUME_GRADE_SIGNATURE"
+ },
+ "rewardTypes": {
+  "SkinHatData": 60,
+  "SkinCostumeData": 61,
+  "SkinCloakData": 62,
+  "SkinWeaponData": 63,
+  "SkinFaceDecoData": 64,
+  "SkinBodyData": 66,
+  "SkinFaceData": 67,
+  "SkinHairData": 68,
+  "SkinHairColorData": 69,
+  "SkinFriendData": 70,
+  "SkinMapData": 71
+ },
+ "productCurrency": {
+  "11": 25,
+  "other": 1
+ },
+ "rescueBattle": 222,
+ "dragonQuest": 2,
+ "elements": {
+  "1": "ATTRIBUTE_FIRE",
+  "2": "ATTRIBUTE_WATER",
+  "3": "ATTRIBUTE_WIND",
+  "4": "ATTRIBUTE_EARTH"
+ },
+ "skillTypes": {
+  "0": "SKILL_TYPE_001",
+  "1": "SKILL_TYPE_002",
+  "2": "SKILL_TYPE_003"
+ },
+ "activeTypes": {
+  "2": "SKILL_NEED_TYPE_001",
+  "3": "SKILL_NEED_TYPE_002",
+  "4": "SKILL_NEED_TYPE_003",
+  "5": "SKILL_NEED_TYPE_004",
+  "6": "SKILL_NEED_TYPE_005",
+  "10": "SKILL_NEED_TYPE_006"
+ },
+ "promoLine": 7
+}

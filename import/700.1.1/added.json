@@ -1,0 +1,398 @@
+{
+ "adventure": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "closed-mine": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "dimensional-rift": {
+  "date": "2021-09-19",
+  "exact": true
+ },
+ "dimensional-rift-destructionist": {
+  "date": "2021-09-19",
+  "exact": true
+ },
+ "dimensional-rift-devouritionist": {
+  "date": "2024-11-14",
+  "exact": true
+ },
+ "dimensional-rift-origin-of-chaos": {
+  "version": "600.1.6",
+  "date": "2025-02-13",
+  "exact": true
+ },
+ "dragon-valley": {
+  "version": "600.1.8",
+  "date": "2025-03-10",
+  "exact": true
+ },
+ "forest-of-circulation": {
+  "date": "2022-05-05",
+  "exact": true
+ },
+ "gift-codes": {
+  "version": "600.3.9",
+  "date": "2025-06-19",
+  "exact": true
+ },
+ "growth-knowledge": {
+  "date": "2022-01-26",
+  "exact": true
+ },
+ "shelter-of-sleeping-flame": {
+  "version": "60",
+  "date": "2021-07-01",
+  "exact": true
+ },
+ "stage-boss": {
+  "date": "2021-07-01",
+  "exact": false
+ },
+ "stage-farm": {
+  "date": "2021-07-01",
+  "exact": false
+ },
+ "story": {
+  "date": "2021-12-02",
+  "exact": true
+ },
+ "training-cave": {
+  "version": "75",
+  "date": "2021-07-25",
+  "exact": true
+ },
+ "training-diary": {
+  "date": "2022-02-19",
+  "exact": true
+ },
+ "urgent-requests": {
+  "version": "600.0.2",
+  "date": "2024-12-03",
+  "exact": true
+ },
+ "bingo-events": {
+  "date": "2025-07-10",
+  "exact": true
+ },
+ "dungeon-events": {
+  "version": "600.7.1",
+  "date": "2026-03-05",
+  "exact": true
+ },
+ "events": {
+  "date": "2021-11-06",
+  "exact": true
+ },
+ "seasonal-events": {
+  "date": "2021-11-06",
+  "exact": true
+ },
+ "skill-events": {
+  "version": "500.8.3",
+  "date": "2024-08-22",
+  "exact": true
+ },
+ "spacetime-fracture": {
+  "version": "600.8.0",
+  "date": "2026-05-07",
+  "exact": true
+ },
+ "fishing": {
+  "version": "700.1.1",
+  "date": "2026-12-17",
+  "exact": true
+ },
+ "guild": {
+  "version": "600.3.1",
+  "date": "2025-05-08",
+  "exact": true
+ },
+ "quests": {
+  "date": "2021-09-19",
+  "exact": false
+ },
+ "shop": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "skins": {
+  "date": "2021-08-31",
+  "exact": true
+ },
+ "square": {
+  "version": "600.8.0",
+  "date": "2026-05-07",
+  "exact": true
+ },
+ "accessories": {
+  "date": "2021-07-25",
+  "exact": false
+ },
+ "beast": {
+  "version": "600.6.3",
+  "date": "2025-12-18",
+  "exact": true
+ },
+ "black-orb": {
+  "version": "500.3.2",
+  "date": "2024-02-21",
+  "exact": true
+ },
+ "class": {
+  "version": "75",
+  "date": "2021-07-25",
+  "exact": true
+ },
+ "companions": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "ellie": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "zeke": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "miho": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "luna": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "constellation-of-light": {
+  "version": "600.5.8",
+  "date": "2025-10-23",
+  "exact": true
+ },
+ "familiars": {
+  "version": "500.8.9",
+  "date": "2024-10-24",
+  "exact": true
+ },
+ "karma": {
+  "version": "700.1.1",
+  "date": "2026-12-17",
+  "exact": true
+ },
+ "latent-power": {
+  "version": "60",
+  "date": "2021-07-01",
+  "exact": true
+ },
+ "memory-tree": {
+  "date": "2024-06-20",
+  "exact": true
+ },
+ "promotions": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "relics": {
+  "date": "2021-07-26",
+  "exact": false
+ },
+ "sealed-shrine": {
+  "version": "600.4.9",
+  "date": "2025-08-21",
+  "exact": true
+ },
+ "skill-mastery": {
+  "version": "420.5.7",
+  "date": "2023-06-05",
+  "exact": true
+ },
+ "skill-refinement": {
+  "date": "2025-07-10",
+  "exact": true
+ },
+ "skill-stones": {
+  "date": "2023-01-13",
+  "exact": true
+ },
+ "skills": {
+  "date": "2021-07-11",
+  "exact": false
+ },
+ "slayer-level": {
+  "date": "2021-07-01",
+  "exact": false
+ },
+ "soul-weapon": {
+  "date": "2022-03-11",
+  "exact": true
+ },
+ "soul-weapon-engraving": {
+  "version": "600.2.3",
+  "date": "2025-04-17",
+  "exact": true
+ },
+ "spirits": {
+  "date": "2022-05-05",
+  "exact": true
+ },
+ "weapons": {
+  "date": "2021-07-25",
+  "exact": false
+ },
+ "bronze-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "iron-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "silver-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "gold-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "mithril-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "orichalcum-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "arcanite-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "adamant-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "ether-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "black-mythril-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "demon-metal-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "dragonos-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "ragnablood-promotion": {
+  "version": "350",
+  "date": "2022-11-29",
+  "exact": false
+ },
+ "warfrost-promotion": {
+  "version": "382",
+  "date": "2023-01-13",
+  "exact": false
+ },
+ "dark-nox-promotion": {
+  "version": "420.3.9",
+  "date": "2023-05-03",
+  "exact": false
+ },
+ "blue-abyss-promotion": {
+  "version": "420.6.7",
+  "date": "2023-09-06",
+  "exact": false
+ },
+ "infinaut-promotion": {
+  "version": "420.7.9",
+  "date": "2023-10-19",
+  "exact": true
+ },
+ "cyclos-promotion": {
+  "version": "500.3.2",
+  "date": "2024-02-21",
+  "exact": true
+ },
+ "ancient-canine-promotion": {
+  "version": "500.6.1",
+  "date": "2024-06-21",
+  "exact": false
+ },
+ "gigarock-promotion": {
+  "version": "500.8.6",
+  "date": "2024-09-12",
+  "exact": false
+ },
+ "eisenhart-promotion": {
+  "version": "600.1.1",
+  "date": "2025-01-07",
+  "exact": false
+ },
+ "diadust-promotion": {
+  "version": "600.2.3",
+  "date": "2025-04-17",
+  "exact": true
+ },
+ "eldenwood-promotion": {
+  "version": "600.5.7",
+  "date": "2025-09-30",
+  "exact": false
+ },
+ "blitz-gold-promotion": {
+  "version": "600.6.6",
+  "date": "2026-01-27",
+  "exact": false
+ },
+ "aurorite-promotion": {
+  "version": "600.8.9",
+  "date": "2026-06-27",
+  "exact": false
+ },
+ "crimson-knight-promotion": {
+  "version": "700.1.0",
+  "date": "2026-11-26",
+  "exact": false
+ },
+ "dragon-valley-season-5": {
+  "version": "600.9.9",
+  "date": "2026-09-03",
+  "exact": true
+ },
+ "dragon-valley-season-4": {
+  "version": "600.8.4",
+  "date": "2026-05-28",
+  "exact": true
+ },
+ "dragon-valley-season-3": {
+  "version": "600.6.8",
+  "date": "2026-02-12",
+  "exact": true
+ },
+ "dragon-valley-season-2": {
+  "date": "2025-11-13",
+  "exact": true
+ },
+ "dragon-valley-season-1": {
+  "version": "600.1.8",
+  "date": "2025-03-10",
+  "exact": true
+ }
+}

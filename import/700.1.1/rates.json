@@ -1,0 +1,4080 @@
+{
+ "source": "https://pages.gear-2.io/gsl/",
+ "lang": "en",
+ "fetched": "2026-12-18",
+ "pages": {
+  "mv6kog1f": {
+   "title": "Random Reward Chest Rates",
+   "url": "https://pages.gear-2.io/gsl/page-mv6kog1f/en/",
+   "intro": [
+    "Use Ctrl+F to search for the data you need.",
+    "Probabilities are rounded at the Nth decimal place.",
+    "Due to rounding, the probabilities may not add up to 100%."
+   ],
+   "cols": [
+    "Chest",
+    "Reward",
+    "Quantity",
+    "Probability"
+   ],
+   "rows": [
+    [
+     "Diamond Box",
+     "Diamond",
+     "500",
+     "66.90%"
+    ],
+    [
+     "Diamond Box",
+     "Diamond",
+     "1000",
+     "26.00%"
+    ],
+    [
+     "Diamond Box",
+     "Diamond",
+     "2000",
+     "5.00%"
+    ],
+    [
+     "Diamond Box",
+     "Diamond",
+     "5000",
+     "1.00%"
+    ],
+    [
+     "Diamond Box",
+     "Diamond",
+     "10000",
+     "0.50%"
+    ],
+    [
+     "Diamond Box",
+     "Diamond",
+     "20000",
+     "0.30%"
+    ],
+    [
+     "Diamond Box",
+     "Diamond",
+     "30000",
+     "0.20%"
+    ],
+    [
+     "Diamond Box",
+     "Diamond",
+     "50000",
+     "0.10%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Fire Stone",
+     "1000",
+     "14.50%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Water Stone",
+     "1000",
+     "14.50%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Wind Stone",
+     "1000",
+     "14.50%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Earth Stone",
+     "1000",
+     "14.50%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Fire Stone",
+     "2000",
+     "5.10%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Water Stone",
+     "2000",
+     "5.10%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Wind Stone",
+     "2000",
+     "5.10%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Earth Stone",
+     "2000",
+     "5.10%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Fire Stone",
+     "10000",
+     "1.89%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Water Stone",
+     "10000",
+     "1.89%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Wind Stone",
+     "10000",
+     "1.89%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Earth Stone",
+     "10000",
+     "1.89%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Fire Stone",
+     "50000",
+     "0.33%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Water Stone",
+     "50000",
+     "0.33%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Wind Stone",
+     "50000",
+     "0.33%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Earth Stone",
+     "50000",
+     "0.33%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Attribute Stone Package",
+     "1000",
+     "9.60%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Attribute Stone Package",
+     "2000",
+     "2.67%"
+    ],
+    [
+     "Elemental Stone Box",
+     "Attribute Stone Package",
+     "10000",
+     "0.45%"
+    ],
+    [
+     "Guild Appearance Coin Box",
+     "Guild Appearance Coin",
+     "5",
+     "59.17%"
+    ],
+    [
+     "Guild Appearance Coin Box",
+     "Guild Appearance Coin",
+     "10",
+     "20.23%"
+    ],
+    [
+     "Guild Appearance Coin Box",
+     "Guild Appearance Coin",
+     "20",
+     "13.12%"
+    ],
+    [
+     "Guild Appearance Coin Box",
+     "Guild Appearance Coin",
+     "30",
+     "7.48%"
+    ],
+    [
+     "Equipment Box",
+     "Cold Blade [Legendary Grade 4]",
+     "1",
+     "17.46%"
+    ],
+    [
+     "Equipment Box",
+     "Royal Sword - Excalibur [Legendary Grade 3]",
+     "1",
+     "12.47%"
+    ],
+    [
+     "Equipment Box",
+     "Sealed Demon - Xellos [Legendary Grade 2]",
+     "1",
+     "9.98%"
+    ],
+    [
+     "Equipment Box",
+     "Magic Sword - Styx [Legendary Grade 1]",
+     "1",
+     "7.49%"
+    ],
+    [
+     "Equipment Box",
+     "Sword of Destruction - Ruin [Mythic Grade 4]",
+     "1",
+     "1.06%"
+    ],
+    [
+     "Equipment Box",
+     "Ancient Dragon Sword - Freinture [Mythic Grade 3]",
+     "1",
+     "0.78%"
+    ],
+    [
+     "Equipment Box",
+     "Blade of Silence - Doom [Mythic Grade 2]",
+     "1",
+     "0.52%"
+    ],
+    [
+     "Equipment Box",
+     "Blade of Slaughter - Demon Slayer [Mythic Grade 1]",
+     "1",
+     "0.24%"
+    ],
+    [
+     "Equipment Box",
+     "Bracelet of Ambition [Legendary Grade 4]",
+     "1",
+     "17.46%"
+    ],
+    [
+     "Equipment Box",
+     "Cross earring [Legendary Grade 3]",
+     "1",
+     "12.47%"
+    ],
+    [
+     "Equipment Box",
+     "Demon King's Ring [Legendary Grade 2]",
+     "1",
+     "9.98%"
+    ],
+    [
+     "Equipment Box",
+     "Pendant of Courage [Legendary Grade 1]",
+     "1",
+     "7.49%"
+    ],
+    [
+     "Equipment Box",
+     "Warrior's Bracelet [Mythic Grade 4]",
+     "1",
+     "1.06%"
+    ],
+    [
+     "Equipment Box",
+     "Earring of Silence [Mythic Grade 3]",
+     "1",
+     "0.78%"
+    ],
+    [
+     "Equipment Box",
+     "Ring of Fantasy [Mythic Grade 2]",
+     "1",
+     "0.52%"
+    ],
+    [
+     "Equipment Box",
+     "Pendant of Chaos [Mythic Grade 1]",
+     "1",
+     "0.24%"
+    ],
+    [
+     "Emerald Box",
+     "Emerald",
+     "100",
+     "66.89%"
+    ],
+    [
+     "Emerald Box",
+     "Emerald",
+     "200",
+     "26.67%"
+    ],
+    [
+     "Emerald Box",
+     "Emerald",
+     "500",
+     "4.32%"
+    ],
+    [
+     "Emerald Box",
+     "Emerald",
+     "1000",
+     "1.07%"
+    ],
+    [
+     "Emerald Box",
+     "Emerald",
+     "2000",
+     "0.54%"
+    ],
+    [
+     "Emerald Box",
+     "Emerald",
+     "5000",
+     "0.32%"
+    ],
+    [
+     "Emerald Box",
+     "Emerald",
+     "10000",
+     "0.19%"
+    ],
+    [
+     "Feather Box",
+     "Glow Feather",
+     "3",
+     "43.14%"
+    ],
+    [
+     "Feather Box",
+     "Glow Feather",
+     "5",
+     "18.38%"
+    ],
+    [
+     "Feather Box",
+     "Glow Feather",
+     "10",
+     "4.81%"
+    ],
+    [
+     "Feather Box",
+     "Black Feather",
+     "2",
+     "5.00%"
+    ],
+    [
+     "Feather Box",
+     "Black Feather",
+     "5",
+     "1.00%"
+    ],
+    [
+     "Feather Box",
+     "Green Feather",
+     "1",
+     "9.25%"
+    ],
+    [
+     "Feather Box",
+     "Green Feather",
+     "2",
+     "2.83%"
+    ],
+    [
+     "Feather Box",
+     "Green Feather",
+     "5",
+     "0.51%"
+    ],
+    [
+     "Feather Box",
+     "Purple Feather",
+     "1",
+     "9.25%"
+    ],
+    [
+     "Feather Box",
+     "Purple Feather",
+     "2",
+     "2.83%"
+    ],
+    [
+     "Feather Box",
+     "Purple Feather",
+     "5",
+     "0.51%"
+    ],
+    [
+     "Feather Box",
+     "Feather Bundle",
+     "1",
+     "2.26%"
+    ],
+    [
+     "Feather Box",
+     "Feather Bundle",
+     "2",
+     "0.23%"
+    ],
+    [
+     "Guild Support Box",
+     "Diamond",
+     "500",
+     "22.45%"
+    ],
+    [
+     "Guild Support Box",
+     "Diamond",
+     "1000",
+     "9.15%"
+    ],
+    [
+     "Guild Support Box",
+     "Diamond",
+     "2000",
+     "3.67%"
+    ],
+    [
+     "Guild Support Box",
+     "Emerald",
+     "100",
+     "16.25%"
+    ],
+    [
+     "Guild Support Box",
+     "Emerald",
+     "200",
+     "7.13%"
+    ],
+    [
+     "Guild Support Box",
+     "Emerald",
+     "500",
+     "2.18%"
+    ],
+    [
+     "Guild Support Box",
+     "Fire Stone",
+     "1000",
+     "2.96%"
+    ],
+    [
+     "Guild Support Box",
+     "Water Stone",
+     "1000",
+     "2.96%"
+    ],
+    [
+     "Guild Support Box",
+     "Wind Stone",
+     "1000",
+     "2.96%"
+    ],
+    [
+     "Guild Support Box",
+     "Earth Stone",
+     "1000",
+     "2.96%"
+    ],
+    [
+     "Guild Support Box",
+     "Attribute Stone Package",
+     "1000",
+     "0.72%"
+    ],
+    [
+     "Guild Support Box",
+     "Glow Feather",
+     "1",
+     "11.00%"
+    ],
+    [
+     "Guild Support Box",
+     "Glow Feather",
+     "5",
+     "3.10%"
+    ],
+    [
+     "Guild Support Box",
+     "Green Feather",
+     "1",
+     "2.14%"
+    ],
+    [
+     "Guild Support Box",
+     "Purple Feather",
+     "1",
+     "2.14%"
+    ],
+    [
+     "Guild Support Box",
+     "Feather Bundle",
+     "1",
+     "0.89%"
+    ],
+    [
+     "Guild Support Box",
+     "Skill Summon Ticket",
+     "10",
+     "1.73%"
+    ],
+    [
+     "Guild Support Box",
+     "Class Summon Ticket",
+     "10",
+     "1.73%"
+    ],
+    [
+     "Guild Support Box",
+     "Magic Sword - Styx",
+     "1",
+     "1.32%"
+    ],
+    [
+     "Guild Support Box",
+     "Sword of Destruction - Ruin",
+     "1",
+     "0.47%"
+    ],
+    [
+     "Guild Support Box",
+     "Ancient Dragon Sword - Freinture",
+     "1",
+     "0.11%"
+    ],
+    [
+     "Guild Support Box",
+     "Blade of Silence - Doom",
+     "1",
+     "0.03%"
+    ],
+    [
+     "Guild Support Box",
+     "Blade of Slaughter - Demon Slayer",
+     "1",
+     "0.01%"
+    ],
+    [
+     "Guild Support Box",
+     "Pendant of Courage",
+     "1",
+     "1.32%"
+    ],
+    [
+     "Guild Support Box",
+     "Warrior's Bracelet",
+     "1",
+     "0.47%"
+    ],
+    [
+     "Guild Support Box",
+     "Earring of Silence",
+     "1",
+     "0.11%"
+    ],
+    [
+     "Guild Support Box",
+     "Ring of Fantasy",
+     "1",
+     "0.03%"
+    ],
+    [
+     "Guild Support Box",
+     "Pendant of Chaos",
+     "1",
+     "0.01%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "500",
+     "0.01%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "1000",
+     "0.02%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "2000",
+     "0.05%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "5000",
+     "0.08%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "10000",
+     "0.14%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "20000",
+     "1.52%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "25000",
+     "4.68%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "30000",
+     "13.82%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "35000",
+     "18.21%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "40000",
+     "25.04%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "45000",
+     "23.19%"
+    ],
+    [
+     "Radiant Golden Chest I",
+     "Diamond",
+     "50000",
+     "13.24%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Blade of Slaughter - Demon Slayer",
+     "1",
+     "6.97%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Pendant of Chaos",
+     "1",
+     "6.97%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Dark Rain",
+     "1",
+     "2.81%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Warlord",
+     "1",
+     "9.83%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Spirit Selection Scroll [Legendary]",
+     "2",
+     "5.00%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Diamond",
+     "100000",
+     "7.68%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Diamond",
+     "50000",
+     "16.21%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Emerald",
+     "25000",
+     "7.68%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Emerald",
+     "15000",
+     "16.21%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Attribute Stone Package",
+     "50000",
+     "8.72%"
+    ],
+    [
+     "Hunter Support Chest I",
+     "Attribute Stone Package",
+     "25000",
+     "11.92%"
+    ]
+   ]
+  },
+  "mv6kokrv": {
+   "title": "Whistle and Treat Rates",
+   "url": "https://pages.gear-2.io/gsl/page-mv6kokrv/en/",
+   "intro": [
+    "Use Ctrl+F to search for the data you need.",
+    "Probabilities are rounded at the Nth decimal place.",
+    "Due to rounding, the probabilities may not add up to 100%."
+   ],
+   "cols": [
+    "Table",
+    "Reward",
+    "Quantity",
+    "Probability (1 Call)",
+    "Adjusted Probability (10 Calls)"
+   ],
+   "rows": [
+    [
+     "Whistle",
+     "Beast Token",
+     "2",
+     "59.38%",
+     "56.87%"
+    ],
+    [
+     "Whistle",
+     "Beast Token",
+     "5",
+     "10.98%",
+     "10.52%"
+    ],
+    [
+     "Whistle",
+     "Gray Wolf",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Brown Wolf",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Blue Wolf",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Shadow Wolf",
+     "1",
+     "0.286%",
+     "0.2860%"
+    ],
+    [
+     "Whistle",
+     "Brown Boar",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Red Boar",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Black Boar",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "General Boar",
+     "1",
+     "0.286%",
+     "0.2860%"
+    ],
+    [
+     "Whistle",
+     "Purple Bat",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Gray Bat",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Orange Bat",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Golden Bat",
+     "1",
+     "0.286%",
+     "0.2860%"
+    ],
+    [
+     "Whistle",
+     "Stone Rune Golem",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Mud Rune Golem",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Ice Rune Golem",
+     "1",
+     "1.888%",
+     "2.0860%"
+    ],
+    [
+     "Whistle",
+     "Rift Rune Golem",
+     "1",
+     "0.286%",
+     "0.2860%"
+    ],
+    [
+     "Whistle",
+     "Draco of Wind",
+     "1",
+     "1.416%",
+     "1.5645%"
+    ],
+    [
+     "Whistle",
+     "Draco of Earth",
+     "1",
+     "1.416%",
+     "1.5645%"
+    ],
+    [
+     "Whistle",
+     "Draco of Water",
+     "1",
+     "1.416%",
+     "1.5645%"
+    ],
+    [
+     "Whistle",
+     "Draco of Fire",
+     "1",
+     "1.416%",
+     "1.5645%"
+    ],
+    [
+     "Whistle",
+     "Draco of Light",
+     "1",
+     "0.176%",
+     "0.1760%"
+    ],
+    [
+     "Wolf Snack",
+     "Gray Wolf",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Wolf Snack",
+     "Brown Wolf",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Wolf Snack",
+     "Blue Wolf",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Wolf Snack",
+     "Shadow Wolf",
+     "1",
+     "19.81%",
+     ""
+    ],
+    [
+     "Boar Snack",
+     "Brown Boar",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Boar Snack",
+     "Red Boar",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Boar Snack",
+     "Black Boar",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Boar Snack",
+     "General Boar",
+     "1",
+     "19.81%",
+     ""
+    ],
+    [
+     "Bat Snack",
+     "Purple Bat",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Bat Snack",
+     "Gray Bat",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Bat Snack",
+     "Orange Bat",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Bat Snack",
+     "Golden Bat",
+     "1",
+     "19.81%",
+     ""
+    ],
+    [
+     "Rune Golem Snack",
+     "Stone Rune Golem",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Rune Golem Snack",
+     "Mud Rune Golem",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Rune Golem Snack",
+     "Ice Rune Golem",
+     "1",
+     "26.73%",
+     ""
+    ],
+    [
+     "Rune Golem Snack",
+     "Rift Rune Golem",
+     "1",
+     "19.81%",
+     ""
+    ],
+    [
+     "Draco Snack",
+     "Draco of Wind",
+     "1",
+     "21.47%",
+     ""
+    ],
+    [
+     "Draco Snack",
+     "Draco of Earth",
+     "1",
+     "21.47%",
+     ""
+    ],
+    [
+     "Draco Snack",
+     "Draco of Water",
+     "1",
+     "21.47%",
+     ""
+    ],
+    [
+     "Draco Snack",
+     "Draco of Fire",
+     "1",
+     "21.47%",
+     ""
+    ],
+    [
+     "Draco Snack",
+     "Draco of Light",
+     "1",
+     "14.12%",
+     ""
+    ]
+   ]
+  },
+  "mv6korxr": {
+   "title": "Skill Card and Relic Rates",
+   "url": "https://pages.gear-2.io/gsl/page-mv6korxr/en/",
+   "intro": [
+    "Use Ctrl+F to search for the data you need.",
+    "Probabilities are rounded at the Nth decimal place.",
+    "Due to rounding, the probabilities may not add up to 100%."
+   ],
+   "cols": [
+    "Table",
+    "Grade",
+    "Name",
+    "Summon Probability",
+    "Summon Probability When Fusing to the Next Grade"
+   ],
+   "rows": [
+    [
+     "Shop Skill Card Summon Rates by Rarity",
+     "Common",
+     "",
+     "40%",
+     ""
+    ],
+    [
+     "Shop Skill Card Summon Rates by Rarity",
+     "Great",
+     "",
+     "30%",
+     ""
+    ],
+    [
+     "Shop Skill Card Summon Rates by Rarity",
+     "Rare",
+     "",
+     "20%",
+     ""
+    ],
+    [
+     "Shop Skill Card Summon Rates by Rarity",
+     "Epic",
+     "",
+     "8%",
+     ""
+    ],
+    [
+     "Shop Skill Card Summon Rates by Rarity",
+     "Legendary",
+     "",
+     "1%",
+     ""
+    ],
+    [
+     "Shop Skill Card Summon Rates by Rarity",
+     "Mythic",
+     "",
+     "1%",
+     ""
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Common",
+     "Fire Slash",
+     "5.71429%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Common",
+     "Ice Stone",
+     "5.71429%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Common",
+     "Lightning Slash",
+     "5.71429%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Common",
+     "Stone Strike",
+     "5.71429%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Common",
+     "Fire Sword",
+     "5.71429%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Common",
+     "Mana's Blessing",
+     "5.71429%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Common",
+     "Ground's Blessing",
+     "5.71429%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Great",
+     "Lightning Stroke",
+     "5.00000%",
+     "16.66667%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Great",
+     "Hot Blast",
+     "5.00000%",
+     "16.66667%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Great",
+     "Ice Shower",
+     "5.00000%",
+     "16.66667%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Great",
+     "Agile",
+     "5.00000%",
+     "16.66667%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Great",
+     "Power Strike",
+     "5.00000%",
+     "16.66667%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Great",
+     "Power Impact",
+     "5.00000%",
+     "16.66667%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Rare",
+     "Flame Slash",
+     "2.85714%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Rare",
+     "Water Slash",
+     "2.85714%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Rare",
+     "Thunder Slash",
+     "2.85714%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Rare",
+     "Burning Sword",
+     "2.85714%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Rare",
+     "Flowing Blade",
+     "2.85714%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Rare",
+     "Speed Sword",
+     "2.85714%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Rare",
+     "Earth's will",
+     "2.85714%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Epic",
+     "Flame Wave",
+     "1.14286%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Epic",
+     "Curved Blade",
+     "1.14286%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Epic",
+     "Fulgurous",
+     "1.14286%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Epic",
+     "Iron Will",
+     "1.14286%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Epic",
+     "Dancing Waves",
+     "1.14286%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Epic",
+     "Wind Sword",
+     "1.14286%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Epic",
+     "Life Mana",
+     "1.14286%",
+     "14.28571%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Hellfire Slash",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Fire Blast",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Ice Time",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Thunderbolt Slash",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Giga Strike",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Rage",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Meditation",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Red Lightning",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Legendary",
+     "Giga Impact",
+     "0.11111%",
+     "11.11111%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Pillar of Fire",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Blizzard",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Supersonic",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Demon Hunt",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Warrior Burn",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Strong Current",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Lightning Body",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Individual Skill Card Rates",
+     "Mythic",
+     "Wrath of Gods",
+     "0.12500%",
+     "12.50000%"
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Strength Gloves",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Hunter's Eye",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "HP Ring",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Recovery Totem",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Bracelet of Speed",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Lucky Pendant",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Focus Ring",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Invisible Cloak",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Silence Flame",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Abyss's Water Drop",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Emperor Ring",
+     "8.333%",
+     ""
+    ],
+    [
+     "Relic Summon Rates",
+     "",
+     "Eye of Typhoon",
+     "8.333%",
+     ""
+    ]
+   ]
+  },
+  "mv6kp1px": {
+   "title": "Equipment Summon Rates by Summon Level",
+   "url": "https://pages.gear-2.io/gsl/page-mv6kp1px/en/",
+   "intro": [
+    "Use Ctrl+F to search for the data you need.",
+    "Probabilities are rounded at the Nth decimal place.",
+    "Due to rounding, the probabilities may not add up to 100%."
+   ],
+   "cols": [
+    "Summon Level",
+    "Grade Range",
+    "Grade",
+    "Weapon Name",
+    "Accessory Name",
+    "Summon Probabilities by Stage"
+   ],
+   "rows": [
+    [
+     "1 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "27.43200%"
+    ],
+    [
+     "1 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "20.57400%"
+    ],
+    [
+     "1 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "13.71600%"
+    ],
+    [
+     "1 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "6.85800%"
+    ],
+    [
+     "1 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "10.20000%"
+    ],
+    [
+     "1 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "7.65000%"
+    ],
+    [
+     "1 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "5.10000%"
+    ],
+    [
+     "1 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "2.55000%"
+    ],
+    [
+     "1 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "2.16000%"
+    ],
+    [
+     "1 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "1.62000%"
+    ],
+    [
+     "1 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "1.08000%"
+    ],
+    [
+     "1 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "0.54000%"
+    ],
+    [
+     "1 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "0.20596%"
+    ],
+    [
+     "1 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "0.15447%"
+    ],
+    [
+     "1 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "0.10298%"
+    ],
+    [
+     "1 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "0.05149%"
+    ],
+    [
+     "1 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.00200%"
+    ],
+    [
+     "1 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.00150%"
+    ],
+    [
+     "1 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.00100%"
+    ],
+    [
+     "1 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.00050%"
+    ],
+    [
+     "1 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.00004%"
+    ],
+    [
+     "1 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.00003%"
+    ],
+    [
+     "1 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.00002%"
+    ],
+    [
+     "1 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00001%"
+    ],
+    [
+     "2 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "21.68000%"
+    ],
+    [
+     "2 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "16.26000%"
+    ],
+    [
+     "2 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "10.84000%"
+    ],
+    [
+     "2 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "5.42000%"
+    ],
+    [
+     "2 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "13.12000%"
+    ],
+    [
+     "2 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "9.84000%"
+    ],
+    [
+     "2 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "6.56000%"
+    ],
+    [
+     "2 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "3.28000%"
+    ],
+    [
+     "2 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "4.48000%"
+    ],
+    [
+     "2 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "3.36000%"
+    ],
+    [
+     "2 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "2.24000%"
+    ],
+    [
+     "2 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "1.12000%"
+    ],
+    [
+     "2 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "0.68788%"
+    ],
+    [
+     "2 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "0.51591%"
+    ],
+    [
+     "2 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "0.34394%"
+    ],
+    [
+     "2 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "0.17197%"
+    ],
+    [
+     "2 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.03200%"
+    ],
+    [
+     "2 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.02400%"
+    ],
+    [
+     "2 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.01600%"
+    ],
+    [
+     "2 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.00800%"
+    ],
+    [
+     "2 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.00012%"
+    ],
+    [
+     "2 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.00009%"
+    ],
+    [
+     "2 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.00006%"
+    ],
+    [
+     "2 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00003%"
+    ],
+    [
+     "3 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "13.24000%"
+    ],
+    [
+     "3 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "9.93000%"
+    ],
+    [
+     "3 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "6.62000%"
+    ],
+    [
+     "3 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "3.31000%"
+    ],
+    [
+     "3 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "17.40000%"
+    ],
+    [
+     "3 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "13.05000%"
+    ],
+    [
+     "3 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "8.70000%"
+    ],
+    [
+     "3 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "4.35000%"
+    ],
+    [
+     "3 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "7.36000%"
+    ],
+    [
+     "3 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "5.52000%"
+    ],
+    [
+     "3 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "3.68000%"
+    ],
+    [
+     "3 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "1.84000%"
+    ],
+    [
+     "3 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "1.91928%"
+    ],
+    [
+     "3 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "1.43946%"
+    ],
+    [
+     "3 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "0.95964%"
+    ],
+    [
+     "3 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "0.47982%"
+    ],
+    [
+     "3 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.08000%"
+    ],
+    [
+     "3 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.06000%"
+    ],
+    [
+     "3 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.04000%"
+    ],
+    [
+     "3 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.02000%"
+    ],
+    [
+     "3 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.00072%"
+    ],
+    [
+     "3 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.00054%"
+    ],
+    [
+     "3 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.00036%"
+    ],
+    [
+     "3 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00018%"
+    ],
+    [
+     "4 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "4.22400%"
+    ],
+    [
+     "4 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "3.16800%"
+    ],
+    [
+     "4 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "2.11200%"
+    ],
+    [
+     "4 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "1.05600%"
+    ],
+    [
+     "4 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "22.33600%"
+    ],
+    [
+     "4 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "16.75200%"
+    ],
+    [
+     "4 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "11.16800%"
+    ],
+    [
+     "4 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "5.58400%"
+    ],
+    [
+     "4 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "9.40000%"
+    ],
+    [
+     "4 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "7.05000%"
+    ],
+    [
+     "4 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "4.70000%"
+    ],
+    [
+     "4 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "2.35000%"
+    ],
+    [
+     "4 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "3.83600%"
+    ],
+    [
+     "4 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "2.87700%"
+    ],
+    [
+     "4 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "1.91800%"
+    ],
+    [
+     "4 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "0.95900%"
+    ],
+    [
+     "4 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.20000%"
+    ],
+    [
+     "4 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.15000%"
+    ],
+    [
+     "4 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.10000%"
+    ],
+    [
+     "4 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.05000%"
+    ],
+    [
+     "4 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.00400%"
+    ],
+    [
+     "4 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.00300%"
+    ],
+    [
+     "4 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.00200%"
+    ],
+    [
+     "4 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00100%"
+    ],
+    [
+     "5 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "2.88000%"
+    ],
+    [
+     "5 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "2.16000%"
+    ],
+    [
+     "5 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "1.44000%"
+    ],
+    [
+     "5 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "0.72000%"
+    ],
+    [
+     "5 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "18.00000%"
+    ],
+    [
+     "5 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "13.50000%"
+    ],
+    [
+     "5 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "9.00000%"
+    ],
+    [
+     "5 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "4.50000%"
+    ],
+    [
+     "5 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "11.40000%"
+    ],
+    [
+     "5 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "8.55000%"
+    ],
+    [
+     "5 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "5.70000%"
+    ],
+    [
+     "5 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "2.85000%"
+    ],
+    [
+     "5 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "7.43000%"
+    ],
+    [
+     "5 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "5.57250%"
+    ],
+    [
+     "5 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "3.71500%"
+    ],
+    [
+     "5 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "1.85750%"
+    ],
+    [
+     "5 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.28000%"
+    ],
+    [
+     "5 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.21000%"
+    ],
+    [
+     "5 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.14000%"
+    ],
+    [
+     "5 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.07000%"
+    ],
+    [
+     "5 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.01000%"
+    ],
+    [
+     "5 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.00750%"
+    ],
+    [
+     "5 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.00500%"
+    ],
+    [
+     "5 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00250%"
+    ],
+    [
+     "6 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "2.03200%"
+    ],
+    [
+     "6 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "1.52400%"
+    ],
+    [
+     "6 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "1.01600%"
+    ],
+    [
+     "6 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "0.50800%"
+    ],
+    [
+     "6 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "12.48000%"
+    ],
+    [
+     "6 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "9.36000%"
+    ],
+    [
+     "6 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "6.24000%"
+    ],
+    [
+     "6 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "3.12000%"
+    ],
+    [
+     "6 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "16.02000%"
+    ],
+    [
+     "6 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "12.01500%"
+    ],
+    [
+     "6 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "8.01000%"
+    ],
+    [
+     "6 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "4.00500%"
+    ],
+    [
+     "6 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "9.04720%"
+    ],
+    [
+     "6 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "6.78540%"
+    ],
+    [
+     "6 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "4.52360%"
+    ],
+    [
+     "6 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "2.26180%"
+    ],
+    [
+     "6 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.40800%"
+    ],
+    [
+     "6 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.30600%"
+    ],
+    [
+     "6 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.20400%"
+    ],
+    [
+     "6 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.10200%"
+    ],
+    [
+     "6 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.01280%"
+    ],
+    [
+     "6 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.00960%"
+    ],
+    [
+     "6 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.00640%"
+    ],
+    [
+     "6 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00320%"
+    ],
+    [
+     "7 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "1.76400%"
+    ],
+    [
+     "7 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "1.32300%"
+    ],
+    [
+     "7 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "0.88200%"
+    ],
+    [
+     "7 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "0.44100%"
+    ],
+    [
+     "7 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "8.40000%"
+    ],
+    [
+     "7 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "6.30000%"
+    ],
+    [
+     "7 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "4.20000%"
+    ],
+    [
+     "7 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "2.10000%"
+    ],
+    [
+     "7 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "14.60000%"
+    ],
+    [
+     "7 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "10.95000%"
+    ],
+    [
+     "7 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "7.30000%"
+    ],
+    [
+     "7 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "3.65000%"
+    ],
+    [
+     "7 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "14.60000%"
+    ],
+    [
+     "7 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "10.95000%"
+    ],
+    [
+     "7 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "7.30000%"
+    ],
+    [
+     "7 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "3.65000%"
+    ],
+    [
+     "7 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.61600%"
+    ],
+    [
+     "7 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.46200%"
+    ],
+    [
+     "7 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.30800%"
+    ],
+    [
+     "7 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.15400%"
+    ],
+    [
+     "7 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.02000%"
+    ],
+    [
+     "7 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.01500%"
+    ],
+    [
+     "7 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.01000%"
+    ],
+    [
+     "7 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00500%"
+    ],
+    [
+     "8 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "1.07200%"
+    ],
+    [
+     "8 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "0.80400%"
+    ],
+    [
+     "8 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "0.53600%"
+    ],
+    [
+     "8 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "0.26800%"
+    ],
+    [
+     "8 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "7.20000%"
+    ],
+    [
+     "8 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "5.40000%"
+    ],
+    [
+     "8 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "3.60000%"
+    ],
+    [
+     "8 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "1.80000%"
+    ],
+    [
+     "8 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "11.60000%"
+    ],
+    [
+     "8 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "8.70000%"
+    ],
+    [
+     "8 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "5.80000%"
+    ],
+    [
+     "8 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "2.90000%"
+    ],
+    [
+     "8 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "19.28000%"
+    ],
+    [
+     "8 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "14.46000%"
+    ],
+    [
+     "8 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "9.64000%"
+    ],
+    [
+     "8 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "4.82000%"
+    ],
+    [
+     "8 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "0.82000%"
+    ],
+    [
+     "8 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "0.61500%"
+    ],
+    [
+     "8 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.41000%"
+    ],
+    [
+     "8 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.20500%"
+    ],
+    [
+     "8 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.02800%"
+    ],
+    [
+     "8 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.02100%"
+    ],
+    [
+     "8 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.01400%"
+    ],
+    [
+     "8 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.00700%"
+    ],
+    [
+     "9 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "0.04400%"
+    ],
+    [
+     "9 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "0.03300%"
+    ],
+    [
+     "9 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "0.02200%"
+    ],
+    [
+     "9 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "0.01100%"
+    ],
+    [
+     "9 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "1.68000%"
+    ],
+    [
+     "9 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "1.26000%"
+    ],
+    [
+     "9 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "0.84000%"
+    ],
+    [
+     "9 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "0.42000%"
+    ],
+    [
+     "9 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "7.20000%"
+    ],
+    [
+     "9 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "5.40000%"
+    ],
+    [
+     "9 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "3.60000%"
+    ],
+    [
+     "9 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "1.80000%"
+    ],
+    [
+     "9 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "29.42800%"
+    ],
+    [
+     "9 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "22.07100%"
+    ],
+    [
+     "9 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "14.71400%"
+    ],
+    [
+     "9 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "7.35700%"
+    ],
+    [
+     "9 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "1.60800%"
+    ],
+    [
+     "9 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "1.20600%"
+    ],
+    [
+     "9 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "0.80400%"
+    ],
+    [
+     "9 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.40200%"
+    ],
+    [
+     "9 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.04000%"
+    ],
+    [
+     "9 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.03000%"
+    ],
+    [
+     "9 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.02000%"
+    ],
+    [
+     "9 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.01000%"
+    ],
+    [
+     "10 grade",
+     "Common",
+     "Grade 4",
+     "Rusty sword",
+     "Rusty Bracelet",
+     "0.00400%"
+    ],
+    [
+     "10 grade",
+     "Common",
+     "Grade 3",
+     "Wide sword",
+     "Earring of Sloth",
+     "0.00300%"
+    ],
+    [
+     "10 grade",
+     "Common",
+     "Grade 2",
+     "Long sword",
+     "Ring of Irritation",
+     "0.00200%"
+    ],
+    [
+     "10 grade",
+     "Common",
+     "Grade 1",
+     "Steel sword",
+     "Antique Pendant",
+     "0.00100%"
+    ],
+    [
+     "10 grade",
+     "Great",
+     "Grade 4",
+     "Silver sword",
+     "Bracelet of Innocence",
+     "0.20000%"
+    ],
+    [
+     "10 grade",
+     "Great",
+     "Grade 3",
+     "Ornamental sword",
+     "Earring of Sailing",
+     "0.15000%"
+    ],
+    [
+     "10 grade",
+     "Great",
+     "Grade 2",
+     "Cursed Sawblade",
+     "Ring of Sacrifice",
+     "0.10000%"
+    ],
+    [
+     "10 grade",
+     "Great",
+     "Grade 1",
+     "Saber",
+     "Pendant of Expectation",
+     "0.05000%"
+    ],
+    [
+     "10 grade",
+     "Rare",
+     "Grade 4",
+     "Vine Rapier",
+     "Bracelt of Wish",
+     "3.79600%"
+    ],
+    [
+     "10 grade",
+     "Rare",
+     "Grade 3",
+     "Pirate's Guandao",
+     "Pumpkin Earrings",
+     "2.84700%"
+    ],
+    [
+     "10 grade",
+     "Rare",
+     "Grade 2",
+     "Bone Blade",
+     "Ring of Patience",
+     "1.89800%"
+    ],
+    [
+     "10 grade",
+     "Rare",
+     "Grade 1",
+     "Elven Longsword",
+     "Pendant of Desire",
+     "0.94900%"
+    ],
+    [
+     "10 grade",
+     "Epic",
+     "Grade 4",
+     "Blade of madness",
+     "Bracelet of Discipline",
+     "33.14000%"
+    ],
+    [
+     "10 grade",
+     "Epic",
+     "Grade 3",
+     "Black Knight Long Sword",
+     "Earring of Maturity",
+     "24.85500%"
+    ],
+    [
+     "10 grade",
+     "Epic",
+     "Grade 2",
+     "Elf King's Sword",
+     "Ring of Alchemist",
+     "16.57000%"
+    ],
+    [
+     "10 grade",
+     "Epic",
+     "Grade 1",
+     "Burning Faith",
+     "Pendant of Wisdom",
+     "8.28500%"
+    ],
+    [
+     "10 grade",
+     "Legendary",
+     "Grade 4",
+     "Cold Blade",
+     "Bracelet of Ambition",
+     "2.80000%"
+    ],
+    [
+     "10 grade",
+     "Legendary",
+     "Grade 3",
+     "Royal Sword - Excalibur",
+     "Cross earring",
+     "2.10000%"
+    ],
+    [
+     "10 grade",
+     "Legendary",
+     "Grade 2",
+     "Sealed Demon - Xellos",
+     "Demon King's Ring",
+     "1.40000%"
+    ],
+    [
+     "10 grade",
+     "Legendary",
+     "Grade 1",
+     "Magic Sword - Styx",
+     "Pendant of Courage",
+     "0.70000%"
+    ],
+    [
+     "10 grade",
+     "Mythic",
+     "Grade 4",
+     "Sword of Destruction - Ruin",
+     "Warrior's Bracelet",
+     "0.06000%"
+    ],
+    [
+     "10 grade",
+     "Mythic",
+     "Grade 3",
+     "Ancient Dragon Sword - Freinture",
+     "Earring of Silence",
+     "0.04500%"
+    ],
+    [
+     "10 grade",
+     "Mythic",
+     "Grade 2",
+     "Blade of Silence - Doom",
+     "Ring of Fantasy",
+     "0.03000%"
+    ],
+    [
+     "10 grade",
+     "Mythic",
+     "Grade 1",
+     "Blade of Slaughter - Demon Slayer",
+     "Pendant of Chaos",
+     "0.01500%"
+    ]
+   ]
+  },
+  "mvhs0auq": {
+   "title": "Random Ticket Summon Rates",
+   "url": "https://pages.gear-2.io/gsl/page-mvhs0auq/en/",
+   "intro": [
+    "Use Ctrl+F to search for the data you need.",
+    "Probabilities are rounded at the Nth decimal place.",
+    "Due to rounding, the probabilities may not add up to 100%."
+   ],
+   "cols": [
+    "Random Tome / Scroll",
+    "Skill / Spirit Name",
+    "Chance upon Use"
+   ],
+   "rows": [
+    [
+     "Random Skill Tome [Common]",
+     "Fire Slash",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Common]",
+     "Fire Sword",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Common]",
+     "Ice Stone",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Common]",
+     "Mana's Blessing",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Common]",
+     "Lightning Slash",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Common]",
+     "Stone Strike",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Common]",
+     "Ground's Blessing",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Great]",
+     "Hot Blast",
+     "16.66667%"
+    ],
+    [
+     "Random Skill Tome [Great]",
+     "Ice Shower",
+     "16.66667%"
+    ],
+    [
+     "Random Skill Tome [Great]",
+     "Lightning Stroke",
+     "16.66667%"
+    ],
+    [
+     "Random Skill Tome [Great]",
+     "Agile",
+     "16.66667%"
+    ],
+    [
+     "Random Skill Tome [Great]",
+     "Power Strike",
+     "16.66667%"
+    ],
+    [
+     "Random Skill Tome [Great]",
+     "Power Impact",
+     "16.66667%"
+    ],
+    [
+     "Random Skill Tome [Rare]",
+     "Flame Slash",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Rare]",
+     "Burning Sword",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Rare]",
+     "Water Slash",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Rare]",
+     "Flowing Blade",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Rare]",
+     "Thunder Slash",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Rare]",
+     "Speed Sword",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Rare]",
+     "Earth's will",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Epic]",
+     "Flame Wave",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Epic]",
+     "Curved Blade",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Epic]",
+     "Dancing Waves",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Epic]",
+     "Fulgurous",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Epic]",
+     "Wind Sword",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Epic]",
+     "Iron Will",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Epic]",
+     "Life Mana",
+     "14.28571%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Hellfire Slash",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Fire Blast",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Rage",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Ice Time",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Meditation",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Thunderbolt Slash",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Red Lightning",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Giga Strike",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Legendary]",
+     "Giga Impact",
+     "11.11111%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Pillar of Fire",
+     "12.50000%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Warrior Burn",
+     "12.50000%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Blizzard",
+     "12.50000%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Strong Current",
+     "12.50000%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Supersonic",
+     "12.50000%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Lightning Body",
+     "12.50000%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Demon Hunt",
+     "12.50000%"
+    ],
+    [
+     "Random Skill Tome [Mythic]",
+     "Wrath of Gods",
+     "12.50000%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Sala",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Ark",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Herh",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Loar",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Mum",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Todd",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Zappy",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Radon",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Bo",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Luga",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Kart",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Common]",
+     "Noah",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Sala",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Ark",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Herh",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Loar",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Mum",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Todd",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Zappy",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Radon",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Bo",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Luga",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Kart",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Great]",
+     "Noah",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Sala",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Ark",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Herh",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Loar",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Mum",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Todd",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Zappy",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Radon",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Bo",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Luga",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Kart",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Rare]",
+     "Noah",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Sala",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Ark",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Herh",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Loar",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Mum",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Todd",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Zappy",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Radon",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Bo",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Luga",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Kart",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Epic]",
+     "Noah",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Sala",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Ark",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Herh",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Loar",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Mum",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Todd",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Zappy",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Radon",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Bo",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Luga",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Kart",
+     "8.33333%"
+    ],
+    [
+     "Random Spirit Scroll [Legendary]",
+     "Noah",
+     "8.33333%"
+    ]
+   ]
+  },
+  "mwiu6006": {
+   "title": "Class Summon Probability",
+   "url": "https://pages.gear-2.io/gsl/page-mwiu6006/en/",
+   "intro": [
+    "Use Ctrl+F to search for the data you need.",
+    "Probabilities are rounded at the Nth decimal place.",
+    "Due to rounding, the probabilities may not add up to 100%."
+   ],
+   "cols": [
+    "Grade",
+    "Summon Probability"
+   ],
+   "rows": [
+    [
+     "1 grade",
+     "8.76%"
+    ],
+    [
+     "2 grade",
+     "12.3%"
+    ],
+    [
+     "3 grade",
+     "13.5%"
+    ],
+    [
+     "4 grade",
+     "12.4%"
+    ],
+    [
+     "5 grade",
+     "11.3%"
+    ],
+    [
+     "6 grade",
+     "10.2%"
+    ],
+    [
+     "7 grade",
+     "9.1%"
+    ],
+    [
+     "8 grade",
+     "7.5%"
+    ],
+    [
+     "9 grade",
+     "5.4%"
+    ],
+    [
+     "10 grade",
+     "3.4%"
+    ],
+    [
+     "11 grade",
+     "2.8%"
+    ],
+    [
+     "12 grade",
+     "1.9%"
+    ],
+    [
+     "13 grade",
+     "0.8%"
+    ],
+    [
+     "14 grade",
+     "0.3%"
+    ],
+    [
+     "15 grade",
+     "0.15%"
+    ],
+    [
+     "16 grade",
+     "0.12%"
+    ],
+    [
+     "17 grade",
+     "0.04%"
+    ],
+    [
+     "18 grade",
+     "0.02%"
+    ],
+    [
+     "19 grade",
+     "0.01%"
+    ],
+    [
+     "20 grade",
+     "0%"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "orbOfHope": 24,
+ "blackMana": 30,
+ "feather": 31,
+ "ownBonus": 2,
+ "summonCounts": [
+  1,
+  10,
+  30
+ ],
+ "bigSummonLevel": 10,
+ "dailyFree": 1,
+ "dailyAd": 2,
+ "refundPct": 10,
+ "optionGradeBase": 2,
+ "levelUpLastRowFromEnd": 3,
+ "fragmentsNoCopies": 4,
+ "catchUpPast": 23,
+ "catchUpBonus": 4
+}

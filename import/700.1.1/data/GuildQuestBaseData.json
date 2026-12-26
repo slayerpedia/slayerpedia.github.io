@@ -1,0 +1,1 @@
+{"cols":["Id","MaxClearCount","MonsterHpFactor","MonsterAtkFactor","BonusPoint"],"types":["int","int","float","float","int"],"key":0,"rows":[[1,4,1.0,1.0,5000],[2,5,2.3,2.3,7500],[3,5,5.28,5.28,7500],[4,5,12.12,12.12,7500],[5,5,27.86,27.86,7500],[6,6,64.0,64.0,10000]]}

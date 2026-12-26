@@ -1,0 +1,79 @@
+{
+ "perRange": 1.5,
+ "offset": -1,
+ "forest": 0.5,
+ "modes": [
+  {
+   "what": "Stages, Adventure, Closed Mine",
+   "keys": [
+    "stage-farm",
+    "adventure",
+    "closed-mine"
+   ],
+   "reach": 1.8
+  },
+  {
+   "what": "Companion battles",
+   "keys": [
+    "companions"
+   ],
+   "reach": 2.8
+  },
+  {
+   "what": "Training Cave, Forest of Circulation",
+   "keys": [
+    "training-cave",
+    "forest-of-circulation"
+   ],
+   "reach": 3.0
+  },
+  {
+   "what": "Season ranking battles",
+   "keys": [],
+   "reach": 4.0
+  },
+  {
+   "what": "Training Diary",
+   "keys": [
+    "training-diary"
+   ],
+   "reach": 4.3
+  },
+  {
+   "what": "Latent Power trials",
+   "keys": [
+    "latent-power"
+   ],
+   "reach": 6.0
+  },
+  {
+   "what": "Dimensional Rift",
+   "keys": [
+    "dimensional-rift"
+   ],
+   "reach": 8.0
+  },
+  {
+   "what": "Dragon Valley hunts",
+   "keys": [
+    "dragon-valley"
+   ],
+   "reach": 8.4
+  }
+ ],
+ "bossAdd": "+2 or +3 against some promotion bosses",
+ "chainGap": 0.1,
+ "chainGapFast": 0.05,
+ "randomFrom": 0.36,
+ "bodyWidth": 1.4,
+ "waveAhead": 35,
+ "enemyGap": 1.5,
+ "extraGap": 1.5,
+ "patterns": 5,
+ "sizeLow": 1.0,
+ "sizeHigh": 2.5,
+ "sizeCommon": [
+  1.4,
+  1.6
+ ]
+}

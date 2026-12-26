@@ -1,0 +1,21 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/605_wing/11_DemonBoss DemonBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "appearsTime": 40,
+  "drain": 3,
+  "drainStep": 0.1,
+  "charge": 2
+ },
+ "percents": {
+  "drainHeal": 5
+ },
+ "numbers": {
+  "nextWave": 20,
+  "appearsAt": 30,
+  "drainBars": 1.5
+ }
+}

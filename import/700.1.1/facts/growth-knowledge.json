@@ -1,0 +1,32 @@
+{
+ "promotion": 4,
+ "types": {
+  "0": {
+   "title": "KNOWLEDGE_TITLE_000",
+   "stat": "UPGRADE_NAME_ATK",
+   "pic": "datapack/monsters/monstersprite/897.png"
+  },
+  "1": {
+   "title": "KNOWLEDGE_TITLE_001",
+   "stat": "UPGRADE_NAME_HP",
+   "pic": "datapack/monsters/monstersprite/898.png"
+  },
+  "2": {
+   "title": "KNOWLEDGE_TITLE_002",
+   "stat": "UPGRADE_NAME_HEAL",
+   "pic": "datapack/monsters/monstersprite/899.png"
+  },
+  "5": {
+   "title": "KNOWLEDGE_TITLE_003",
+   "stat": "UPGRADE_NAME_SUPERCRIT",
+   "pic": "datapack/monsters/monstersprite/896.png"
+  }
+ },
+ "bonusPercent": 60,
+ "bonusBoss": {
+  "every": 5,
+  "shield": 3,
+  "heal": 30
+ },
+ "dsBase": 4000
+}

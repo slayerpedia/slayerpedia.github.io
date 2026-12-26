@@ -1,0 +1,62 @@
+{
+ "factor": 0.7,
+ "base": 100,
+ "presetBase": 135,
+ "step": 0.02,
+ "rate": 0.01,
+ "clips": {
+  "short": 0.4166667,
+  "long": 0.4666667,
+  "hit": 0.1833333
+ },
+ "mix": {
+  "short": 19,
+  "long": 8
+ },
+ "buffs": [
+  {
+   "what": "Sandstorm battles",
+   "bonus": "+5 % per enemy defeated",
+   "when": "until the battle ends"
+  },
+  {
+   "what": "Lord battles (an item's buff)",
+   "bonus": "+300 %",
+   "when": "for 5 seconds, every 20 seconds"
+  },
+  {
+   "what": "Dimensional Rift",
+   "key": "dimensional-rift",
+   "bonus": "+300 %",
+   "when": "for 5 seconds when you break a boss's wind shield"
+  },
+  {
+   "what": "Dragon Valley: Etherobo",
+   "key": "dragon-valley-season-4",
+   "bonus": "+300 %",
+   "when": "for 6 seconds, from the fully upgraded Etherobo's skill"
+  }
+ ],
+ "slows": [
+  {
+   "what": "Lord battles and the Dimensional Rift (a penalty)",
+   "key": "dimensional-rift",
+   "factor": 0.8
+  },
+  {
+   "what": "Guild quests (a penalty)",
+   "key": "guild",
+   "factor": 0.4
+  },
+  {
+   "what": "Cruel Knight (a boss's attack, 5 seconds)",
+   "factor": 0.3
+  },
+  {
+   "what": "Dimensional Rift: a boss's water shield",
+   "key": "dimensional-rift",
+   "factor": 0
+  }
+ ],
+ "stageBoss": 0.7
+}

@@ -1,0 +1,1 @@
+{"cols":["Id","TotalHp","LightProb","PlayMissionRoundWhenQuit","WinStreakScoreConst","GaugeAddAmount"],"types":["int","int","int","int","int","float"],"key":0,"rows":[[1,6,5,2,10,7.5]]}

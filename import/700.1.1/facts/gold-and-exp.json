@@ -1,0 +1,20 @@
+{
+ "roll": [
+  90,
+  110
+ ],
+ "ad": 3,
+ "event": 2,
+ "hotTime": [
+  2,
+  4,
+  5
+ ],
+ "scrolls": [
+  50,
+  51,
+  52
+ ],
+ "scrollTime": 3600,
+ "scrollMax": 72000
+}

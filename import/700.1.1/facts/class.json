@@ -1,0 +1,50 @@
+{
+ "havePower": 0.3,
+ "valueScale": 100000,
+ "priceScale": 1800,
+ "maxBase": 200,
+ "maxPerAwaken": 50,
+ "combine": 5,
+ "fuseAllStage": 120,
+ "summon": {
+  "one": 300,
+  "big": 3000,
+  "bigBase": 10,
+  "ticketsOne": 1,
+  "ticketsBig": 10,
+  "levelNeed": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   700,
+   1000,
+   1500,
+   2000,
+   6000
+  ],
+  "stackEvery": 3000
+ },
+ "top": 19,
+ "looks": {
+  "0": 19,
+  "6": 20,
+  "12": 21,
+  "18": 22
+ },
+ "opens": {
+  "500": [
+   "IMMORTAL_TREE_TITLE",
+   "the {0} button appears"
+  ],
+  "501": [
+   "IMMORTAL_TREE_TITLE",
+   "the {0} opens"
+  ],
+  "502": [
+   "STAR_TITLE",
+   "the {0} opens"
+  ]
+ }
+}

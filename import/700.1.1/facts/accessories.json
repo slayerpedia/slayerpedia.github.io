@@ -1,0 +1,61 @@
+{
+ "havePower": 0.3,
+ "expPerLevel": 0.1,
+ "valueScale": 100000,
+ "priceScale": 1800,
+ "maxBase": 200,
+ "maxPerAwaken": 50,
+ "top": 24,
+ "material": 23,
+ "looks": {
+  "0": 24,
+  "6": 25,
+  "12": 26,
+  "18": 27,
+  "24": 28,
+  "30": 29
+ },
+ "ancientFrom": 24,
+ "combine": 5,
+ "batchMax": 19,
+ "summon": {
+  "counts": [
+   1,
+   11,
+   33
+  ],
+  "diamonds": [
+   50,
+   500,
+   1500
+  ],
+  "tickets": [
+   1,
+   10,
+   30
+  ]
+ },
+ "rewardLevels": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "7.5",
+  "8"
+ ],
+ "stackFrom": 7,
+ "stackEvery": 10000,
+ "stageEvery": 5,
+ "stageAt": 4,
+ "adDrop": 2,
+ "skill": 11,
+ "refineType": 2,
+ "shardStepBlack": 4,
+ "refineOpen": {
+  "class": 12,
+  "equip": 18,
+  "spirit": 5
+ }
+}

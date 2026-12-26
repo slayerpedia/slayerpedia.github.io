@@ -1,0 +1,176 @@
+{
+ "statues": [
+  {
+   "key": "Chaos",
+   "pic": "popup/Prefabs/Popup/PopupWish/PopupWish/Wish_Statue_0.png",
+   "size": [
+    512,
+    1024
+   ],
+   "box": [
+    108,
+    267,
+    404,
+    690
+   ]
+  },
+  {
+   "key": "Cosmic",
+   "pic": "popup/Prefabs/Popup/PopupWish/PopupWish/Wish_Statue_1.png",
+   "size": [
+    512,
+    1024
+   ],
+   "box": [
+    71,
+    283,
+    463,
+    704
+   ]
+  },
+  {
+   "key": "Demon",
+   "pic": "popup/Prefabs/Popup/PopupWish/PopupWish/Wish_Statue_2.png",
+   "size": [
+    512,
+    1024
+   ],
+   "box": [
+    42,
+    201,
+    502,
+    747
+   ]
+  },
+  {
+   "key": "Dragon",
+   "pic": "popup/Prefabs/Popup/PopupWish/PopupWish/Wish_Statue_3.png",
+   "size": [
+    1024,
+    512
+   ],
+   "box": [
+    117,
+    40,
+    926,
+    454
+   ]
+  }
+ ],
+ "lobby": "popup/Prefabs/Popup/PopupWish/PopupWish/Wish_Lobby.png",
+ "options": {
+  "1": {
+   "text": "OPTION_CHARACTER_ATK",
+   "feeds": "atk"
+  },
+  "2": {
+   "text": "OPTION_CHARACTER_HP",
+   "feeds": "hp"
+  },
+  "3": {
+   "text": "SOUL_WEAPON_IMPRINT_ATK",
+   "suffix": "%",
+   "feeds": "soulweapon"
+  },
+  "4": {
+   "text": "ATTRIBUE_DMG_AMPLIFY_FIRE",
+   "el": 1,
+   "feeds": "element"
+  },
+  "5": {
+   "text": "ATTRIBUE_DMG_AMPLIFY_WATER",
+   "el": 2,
+   "feeds": "element"
+  },
+  "6": {
+   "text": "ATTRIBUE_DMG_AMPLIFY_WIND",
+   "el": 3,
+   "feeds": "element"
+  },
+  "7": {
+   "text": "ATTRIBUE_DMG_AMPLIFY_EARTH",
+   "el": 4,
+   "feeds": "element"
+  },
+  "8": {
+   "text": "ATTRIBUE_DMG_AMPLIFY_ALL",
+   "feeds": "element"
+  },
+  "9": {
+   "text": "DEMON_ALTAR_SKILL_DMG_BONUS",
+   "feeds": "skill"
+  },
+  "10": {
+   "text": "WISH_DRAGON_STAT",
+   "args": [
+    "STAT_TITLE_STR",
+    "STAT_NAME_000"
+   ],
+   "feeds": "latentpower"
+  },
+  "11": {
+   "text": "WISH_DRAGON_STAT",
+   "args": [
+    "STAT_TITLE_HP",
+    "STAT_NAME_001"
+   ],
+   "feeds": "latentpower"
+  },
+  "12": {
+   "text": "WISH_DRAGON_STAT",
+   "args": [
+    "STAT_TITLE_VIT",
+    "STAT_NAME_002"
+   ],
+   "feeds": "latentpower"
+  },
+  "13": {
+   "text": "WISH_DRAGON_STAT",
+   "args": [
+    "STAT_TITLE_CRI",
+    "STAT_NAME_003"
+   ],
+   "feeds": "latentpower"
+  },
+  "14": {
+   "text": "WISH_DRAGON_STAT",
+   "args": [
+    "STAT_TITLE_LUK",
+    "STAT_NAME_004"
+   ],
+   "feeds": "latentpower"
+  }
+ },
+ "conditions": {
+  "5": {
+   "text": "WISH_CONTENT_CONDITION_CHAOS",
+   "link": "soul-weapon-engraving#chaos-level",
+   "max": [
+    "SoulWeaponSoulGemLevelData",
+    "Level"
+   ]
+  },
+  "6": {
+   "text": "WISH_CONTENT_CONDITION_COSMIC",
+   "link": "black-orb",
+   "max": [
+    "BlackOrbGachaData",
+    "GachaLevel"
+   ]
+  },
+  "7": {
+   "text": "WISH_CONTENT_CONDITION_DEMON",
+   "link": "familiars"
+  },
+  "8": {
+   "text": "WISH_CONTENT_CONDITION_DRAGON",
+   "link": "latent-power",
+   "max": [
+    "DragonEmblemUpgradeInfoData",
+    "Grade"
+   ]
+  }
+ },
+ "costScale": 10,
+ "startLevel": 1
+}

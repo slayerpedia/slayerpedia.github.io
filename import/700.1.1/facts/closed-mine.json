@@ -1,0 +1,65 @@
+{
+ "listed": 5,
+ "capRow": 0,
+ "areas": 5,
+ "waves": 5,
+ "time": 60,
+ "bossHp": 20,
+ "bossAtk": 4,
+ "bossSpecial": [
+  2,
+  25,
+  10
+ ],
+ "gold": [
+  90,
+  110
+ ],
+ "boxChance": 2,
+ "boxMax": 20,
+ "cubeChance": 10,
+ "cubeAd": 3,
+ "stone": [
+  1,
+  10
+ ],
+ "stones": [
+  5,
+  11,
+  3,
+  12
+ ],
+ "feathers": {
+  "min": 1,
+  "max": 3,
+  "currency": 10
+ },
+ "factors": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  10,
+  15,
+  20,
+  50
+ ],
+ "auto": [
+  10,
+  30,
+  50
+ ],
+ "autoWait": 3,
+ "box": 900,
+ "boxItems": [
+  8,
+  24,
+  6,
+  "stone",
+  7,
+  1
+ ],
+ "background": "map/Map_Preview/Mine.png"
+}

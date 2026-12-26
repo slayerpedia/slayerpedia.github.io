@@ -1,0 +1,38 @@
+{
+ "page": {
+  "upTo": true,
+  "look": [
+   "_anims/datapack/monsters/monstercut/615/21_CruelKnightBoss 21_CruelKnightBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "slowStep": 1.5,
+  "slowTime": 6,
+  "attackSlowTime": 5,
+  "chaseTime": 20
+ },
+ "percents": {
+  "slowSpeed": 30,
+  "attackSlow": 30,
+  "healOne": 0.5,
+  "healTwo": 1,
+  "healThree": 1.5,
+  "healFour": 2,
+  "finalHit": 150,
+  "speedStep": 7.5,
+  "speedMax": 250,
+  "atkStep": 2
+ },
+ "numbers": {
+  "chaseStart": 1000,
+  "bigHits": 14,
+  "bars": 4,
+  "specials": 3,
+  "atkHits": 10,
+  "near": 7,
+  "knightKnock": 4,
+  "arrivalKnock": 20,
+  "chargeKnock": 20,
+  "finalKnock": 25
+ }
+}

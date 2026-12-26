@@ -1,0 +1,207 @@
+/* The skill tables, the previews their rows open into and their colours, for every page that shows them
+   (builder/groups/skills.mjs, skills.js): the Skills group's articles and the Familiars and Spirits articles. */
+/* a table of skills: one row each, every cell to the top; its header kept in view */
+/* sized to the content, not the pane: the text-heavy columns are capped below */
+table.sk { border-collapse: separate; border-spacing: 0; margin-bottom: 6px; line-height: 1.4; }
+table.sk th { position: sticky; top: -4px; z-index: 1; background: #1d1d1d; color: #bbb; text-align: left;
+  font-weight: 600; padding: 4px 6px; border-bottom: 1px solid var(--border); white-space: nowrap; cursor: help; }
+table.sk td { padding: 4px 6px; border-bottom: 1px solid #262626; vertical-align: top; }
+table.sk tr:hover td { background: var(--field); }
+table.sk tr.passive td { color: #999; }
+table.sk td.ic { width: 36px; padding: 3px 4px 3px 8px; }
+table.sk td.ic a, table.sk td.ic span { display: block; width: 36px; height: 36px; }
+table.sk td.ic img { width: 36px; height: 36px; object-fit: contain; }
+/* a skill's grade outline over its icon (index.html: EDGES) */
+table.sk td.ic a, table.sk td.ic span { position: relative; }
+/* the icon's corners rounded to the outline's, so they do not show past it */
+table.sk td.ic a:has(img.edge) img:not(.edge), table.sk td.ic span:has(img.edge) img:not(.edge) { border-radius: 6px; }
+table.sk td.ic img.edge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); object-fit: fill;
+  pointer-events: none; image-rendering: pixelated; }
+table.sk td.name { white-space: nowrap; }  /* as wide as its longest name, no wider */
+table.sk td.des { min-width: 220px; max-width: 340px; color: #bbb; font-size: 12px; }
+/* a total, to its column's right edge, so that the sizes compare at a glance */
+table.sk th.r, table.sk td.r { text-align: right; padding-right: 18px; }
+table.sk td.r .val { font-weight: 600; }
+/* a value filled into a game text (skills().fill), on the skills page and the systems wiki alike.
+   (The game's own highlight for skill values is #FFA800, SkillSpecificDesSetting; the site uses one blue instead.) */
+.val { color: #9cf; }
+table.sk td.name b { font-size: 13px; }
+table.sk td .sub { display: block; color: #888; font-size: 11px; }
+table.sk td .sub.mp { color: #00A5FF; }
+table.sk td .free { color: #8c8; }
+table.sk td .press { color: var(--dim); }
+table.sk td.n { white-space: nowrap; }
+table.sk td.hits { min-width: 120px; max-width: 240px; }
+table.sk td.notes { color: #aaa; min-width: 160px; max-width: 280px; font-size: 12px; }
+table.sk td .st { display: block; color: #777; font-size: 11px; }
+table.sk td.stop { min-width: 90px; }
+table.sk td .dim { color: #666; }
+table.sk td .warn { color: #db8; font-size: 11px; display: block; }
+/* after a time or a distance: the attack speed it is for, or what it is made of */
+.at { color: var(--dim); }
+.tag { font-size: 10px; padding: 0 4px; border-radius: 3px; background: #2a2a2a; color: #aaa; white-space: nowrap;
+  margin-left: 4px; font-weight: normal; vertical-align: 1px; }
+.tag.now { background: #5a3a10; color: #ffc46b; }
+/* the game's grades (MAIN_GRADE_n), in the colours of the "[grade]" text in the skill, familiar, spirit and
+   equipment popups (slot images have a darker set) */
+.g0 { color: #FFFFFF; } .g1 { color: #00C562; } .g2 { color: #FF9200; } .g3 { color: #CD00FF; }
+.g4 { color: #FF0000; } .g5 { color: #00FFFF; } .g6 { color: #FFFF00; } .g7 { color: #54FFE5; }
+/* the elements (DmgType) in the game's text colours */
+.e1 { color: #FF0000; } .e2 { color: #00A6FF; } .e3 { color: #00FFE0; } .e4 { color: #D46B00; } .e0 { color: #bbb; }
+/* an element's name: the game's own symbol before it (the Black Orb screen's type icons), in its colour */
+.el::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  margin-right: .2em;
+  vertical-align: -.22em;
+  background: center / contain no-repeat;
+}
+.el.e1::before {
+  background-image: url("/images/popup/Prefabs/Popup/PopupBlackOrb/PopupBlackOrb/typeicon_fire.webp");
+}
+.el.e2::before {
+  background-image: url("/images/popup/Prefabs/Popup/PopupBlackOrb/PopupBlackOrb/typeicon_water.webp");
+}
+.el.e3::before {
+  background-image: url("/images/popup/Prefabs/Popup/PopupBlackOrb/PopupBlackOrb/typeicon_wind.webp");
+}
+.el.e4::before {
+  background-image: url("/images/popup/Prefabs/Popup/PopupBlackOrb/PopupBlackOrb/typeicon_earth%20s.webp");
+}
+/* the rules' small tables */
+table.rules { border-collapse: collapse; margin: 4px 0 10px; line-height: 1.4; }
+table.rules th, table.rules td {
+  border: 1px solid var(--line);
+  padding: 3px 8px;
+  vertical-align: top;
+  text-align: left;
+}
+table.rules th { background: #1d1d1d; color: #bbb; }
+table.rules td.y { color: #8c8; } table.rules td.no { color: #d88; } table.rules td.m { color: #db8; }
+/* the Range view: a distance computed for the reach in the bar (with what it is made of), and each skill's
+   diagram: the player at left, a tight wave of enemies (grey), the cast check (dashed), what it hits in colour */
+/* mana: the MP bar's fill colour in game (Mp/fill Image, #00A5FF) */
+.mp { color: #00A5FF; }
+table.sk td.rt { min-width: 150px; max-width: 300px; }
+/* a preview's pictures: the skill playing with its hitboxes over it, and its timeline under them */
+.preview svg.stage, .preview svg.tpic { display: block; width: 100%; height: auto;
+  background: #161616; }
+.preview > svg:first-child { border-radius: 3px 3px 0 0; }
+.preview > svg + svg { border-top: 1px solid #262626; }
+svg.stage .en { fill: #222; } svg.stage .gnd { stroke: #444; }
+/* a frozen and a burning enemy */
+svg.stage .ice { fill: #6cf; fill-opacity: .45; } svg.stage .fire { fill: #f63; fill-opacity: .35; }
+/* the after-images of a running Slayer: the same picture in one grey, since the game's black would not show here
+   (its opacity: skill-play.mjs) */
+svg.stage svg.fx[data-role=ghost] { filter: brightness(0) invert(.45); }
+svg.stage svg.fx { overflow: hidden; }
+/* light alone (additive in the game): added to what is behind it */
+svg.stage { isolation: isolate; }
+svg.stage svg.fx.light { mix-blend-mode: plus-lighter; }
+svg.stage svg.fx[data-role=idle] image, svg.stage svg.fx[data-role=act] image { image-rendering: pixelated; }
+.dt.loading svg.stage { opacity: .5; }
+/* the bodies' outlines, over the animation; no fill, but a hover anywhere in them shows their title */
+svg.stage .eb { fill: none; stroke: #777; pointer-events: all; }
+svg.stage .ax { fill: #161616; }
+svg.stage .pl { fill: none; stroke: #8ab; pointer-events: all; } svg.stage .plc { stroke: #8ab; stroke-dasharray: 2 3; }
+svg.stage .gate { stroke: #db7; stroke-dasharray: 3 2; }
+svg.stage .ray { fill: #6cf; opacity: .55; } svg.stage .rayend { stroke: #6cf; stroke-width: 2; }
+svg.stage .sp1 { fill: #f96; opacity: .45; } svg.stage .sp2 { fill: #f96; opacity: .18; }
+svg.stage .ci { fill: #f96; fill-opacity: .2; stroke: #f96; }
+svg.stage .swp { fill: #c8f; opacity: .15; } svg.stage .sw { fill: #c8f; fill-opacity: .25; stroke: #c8f; }
+svg.stage .bx { fill: #db7; fill-opacity: .35; stroke: #db7; }
+svg.stage .tg { stroke: #8e8; stroke-width: 2; }
+/* a row opens (▸) into its drop-down: the preview (the skill playing with its hitboxes, its timeline; lanes: animation,
+   time stop, lock; red: hits) and its facts beside it */
+table.sk tr.sr { cursor: pointer; }
+table.sk tr.detail.hide { display: none; }
+table.sk td.tog { color: var(--dim); width: 12px; padding-right: 0; }
+table.sk tr.detail > td { background: #141414; padding: 8px 12px 12px; }
+table.sk tr.detail:hover > td { background: #141414; }
+/* width 0 + min-width 100%: the drop-down fills its cell but never sizes the table's columns (fitTables does) */
+.dt { display: flex; flex-wrap: wrap; gap: 28px; width: 0; min-width: 100%; }
+/* PREVIEW_WIDTH; no wider than the window, though the table may be */
+.dt .preview { width: 680px; max-width: min(100%, calc(100vw - 48px)); }
+.dt .facts { flex: 1 1 300px; max-width: 520px; font-size: 12px; line-height: 1.6; }
+/* a fact a line, its name in a column of its own, under the title of its group */
+.dt .facts > div { display: grid; grid-template-columns: 104px 1fr; gap: 0 8px; }
+.dt .facts > div.dim { display: block; }
+.dt .facts b { color: #999; font-weight: 600; }
+.dt .facts > .group { margin-top: 10px; border-bottom: 1px solid #262626; }
+.dt .facts > .group:first-child { margin-top: 0; }
+.dt .facts > .group b { color: #ddd; }
+.legend { display: flex; flex-wrap: wrap; gap: 2px 12px; color: var(--dim); font-size: 11px; margin-top: 4px; }
+.legend > span { white-space: nowrap; }
+.key { display: inline-block; width: 14px; height: 8px; margin-right: 4px; vertical-align: 0; }
+.k-anim { background: #4a8fc0; } .k-wait { background: #4a8fc066; } .k-dash { background: #7a9a6a; }
+.k-stop {
+  background: #e0a040;
+  } .k-lock { background: #9a7fc0;
+  } .k-slock { background: #777;
+  } .k-hit { background: #f33;
+  width: 3px;
+  } .k-hit.many { width: 14px;
+  opacity: .5;
+}
+.k-pl {
+  background: #2a3540;
+  border: 1px solid #8ab;
+  } .k-en { background: #2b2b2b;
+  border: 1px solid #555;
+  } .k-ice { background: #6cf; } .k-fire { background: #f63; } .k-gate { border-left: 2px dashed #db7;
+  width: 0;
+}
+.k-ray {
+  background: #6cf8;
+  height: 8px;
+  vertical-align: 0;
+  } .k-sp { background: #f96a;
+  } .k-sw { background: #c8f;
+  height: 8px;
+  vertical-align: 0;
+}
+.k-bx { background: #db7; }
+.k-tg { background: #8e8; height: 2px; vertical-align: 3px; }
+.k-ci {
+  background: #f963;
+  border: 1px solid #f96;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  box-sizing: border-box;
+}
+svg.tpic .s-anim { fill: #4a8fc0; } svg.tpic .s-wait { fill: #4a8fc0; opacity: .4; }
+svg.tpic .s-dash, svg.tpic .s-charge { fill: #7a9a6a; opacity: .7; }
+svg.tpic .s-stop { fill: #e0a040; } svg.tpic .s-skillLock { fill: #9a7fc0; } svg.tpic .s-slayerLock { fill: #777; }
+svg.tpic .s-hits { fill: #f33; opacity: .35; }
+table.sk tr.sel td { background: #1d261d; }
+svg.tpic .hit { stroke: #f33; stroke-width: 2; } svg.tpic .hit.maybe { stroke-dasharray: 3 2; opacity: .6; }
+svg.tpic .ln { fill: var(--dim); font-size: 10px; } svg.tpic .tk { stroke: var(--border); }
+svg.tpic .tl, svg.stage .tl { fill: #777; font-size: 9px; text-anchor: middle; }
+/* the range numbers, under the picture: outlined in the background colour */
+svg.stage .tl.rn {
+  fill: #bbb;
+  font-size: 10px;
+  paint-order: stroke;
+  stroke: #161616;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+svg.stage .tl.far { text-anchor: end; fill: #fc8; }
+svg.stage .tk { stroke: var(--dim); }
+/* the play (skill-play.mjs): the shapes faint, each lit at its hits and fading; a spread's hits
+   as circles; the boxes of the enemies hit, red; the line on the timeline */
+svg.stage .ghost { opacity: .4; } svg.stage .spc { fill: #f96; fill-opacity: .35; stroke: #f96; }
+svg.stage .eh { fill: #f33; fill-opacity: .4; stroke: #f33; stroke-width: 2; pointer-events: none; }
+svg.stage .chain { fill: #6cf; fill-opacity: .12; stroke: #6cf; stroke-dasharray: 4 3; }
+.k-ch { background: none; border: 1px dashed #6cf; height: 6px; vertical-align: 0; }
+svg.tpic .ph { stroke: #fff; stroke-width: 1; opacity: .7; }
+
+/* phones (site.css): an open row's drop-down is as wide as the page and stays in view as the table scrolls sideways
+   (100cqw: #view's width, within its padding; 24px: the cell's own) */
+@media (max-width: 760px) {
+  .dt { position: sticky; left: 12px; width: calc(100cqw - 24px); min-width: 0; gap: 14px; }
+  .dt .preview { max-width: 100%; }
+}

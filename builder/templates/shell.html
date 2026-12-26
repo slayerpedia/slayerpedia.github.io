@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Slayerpedia - {title}</title>
+<meta name="description" content="{description}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Slayerpedia - {title}">
+<meta property="og:description" content="{description}">
+{meta}
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/skills.css">
+<link rel="stylesheet" href="/assets/wiki.css">
+<script src="/assets/site.js"></script>
+<script src="/assets/search.js" defer></script>{scripts}
+</head>
+<body>
+<header id="top">
+  <button id="menu" type="button" popovertarget="side" aria-label="All articles"></button>
+  <a id="brand" href="/">Slayerpedia</a>
+  <form id="search" role="search" action="/search">
+    <input type="search" name="q" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off"
+      spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions">
+    <div id="suggestions" role="listbox" aria-label="Suggestions" hidden></div>
+  </form>
+  <div id="about">
+    <div>{version}</div>
+    <div>Fan-made. Not affiliated with GEAR2 or Slayer Legend.</div>
+  </div>
+</header>
+<aside id="side" popover><nav id="pages">{list}</nav></aside>
+<script>restoreSidebar()</script>
+<main id="main">
+  <div id="crumbs">{crumbs}</div>
+  <div id="view">{article}</div>
+</main>
+</body>
+</html>

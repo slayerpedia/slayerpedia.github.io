@@ -1,0 +1,155 @@
+{
+ "daily": [
+  {
+   "title": "QUEST_TITLE_001",
+   "need": 5,
+   "currency": 1,
+   "amount": 3000
+  },
+  {
+   "title": "QUEST_TITLE_002",
+   "need": 1800,
+   "currency": 10,
+   "amount": 1,
+   "time": true
+  },
+  {
+   "title": "QUEST_TITLE_003",
+   "need": 3,
+   "currency": 10,
+   "amount": 1
+  },
+  {
+   "title": "QUEST_TITLE_004",
+   "need": 1,
+   "currency": 10,
+   "amount": 1
+  },
+  {
+   "title": "QUEST_TITLE_005",
+   "need": 5,
+   "currency": 10,
+   "amount": 1
+  },
+  {
+   "title": "QUEST_TITLE_006",
+   "need": 10,
+   "currency": 10,
+   "amount": 1
+  }
+ ],
+ "featherCapRow": 3,
+ "featherFallback": 100,
+ "repeat": [
+  {
+   "title": "REQUEST_TITLE_001",
+   "step": 1,
+   "amount": 100
+  },
+  {
+   "title": "REQUEST_TITLE_002",
+   "step": 3600,
+   "amount": 100,
+   "time": true
+  },
+  {
+   "title": "REQUEST_TITLE_003",
+   "step": 500,
+   "amount": 10
+  },
+  {
+   "title": "REQUEST_TITLE_004",
+   "step": 10,
+   "amount": 100
+  },
+  {
+   "title": "REQUEST_TITLE_005",
+   "step": 1,
+   "amount": 100
+  },
+  {
+   "title": "REQUEST_TITLE_006",
+   "step": 30,
+   "amount": 100
+  },
+  {
+   "title": "REQUEST_TITLE_007",
+   "step": 100,
+   "amount": 100
+  },
+  {
+   "title": "REQUEST_TITLE_008",
+   "step": 100,
+   "amount": 100
+  },
+  {
+   "title": "REQUEST_TITLE_009",
+   "step": 100,
+   "amount": 100
+  },
+  {
+   "title": "REQUEST_TITLE_010",
+   "step": 100,
+   "amount": 100
+  }
+ ],
+ "repeatCurrency": 1,
+ "achievements": [
+  {
+   "title": "ACHIEVE_TITLE_001",
+   "step": 5,
+   "amount": 10
+  },
+  {
+   "title": "ACHIEVE_TITLE_002",
+   "step": 10,
+   "amount": 10
+  },
+  {
+   "title": "ACHIEVE_TITLE_003",
+   "step": 5,
+   "amount": 10
+  },
+  {
+   "title": "ACHIEVE_TITLE_004",
+   "step": 5,
+   "amount": 10
+  },
+  {
+   "title": "ACHIEVE_TITLE_005",
+   "step": 50,
+   "amount": 10
+  },
+  {
+   "title": "ACHIEVE_TITLE_006",
+   "step": 1,
+   "amount": 100
+  }
+ ],
+ "achievementCurrency": 7,
+ "guide": {
+  "currency": 1,
+  "shop": 5,
+  "equipment": 6,
+  "skills": 9,
+  "quests": 18,
+  "adventure": 21,
+  "diary": 24
+ },
+ "diaries": {
+  "middleStage": 250,
+  "highStage": 420,
+  "gapHours": 24
+ },
+ "login": {
+  "currency": 1
+ },
+ "welcomeOpenLevel": {
+  "7": 220,
+  "10": 150
+ },
+ "chest": {
+  "hp": 100,
+  "damage": 10
+ }
+}

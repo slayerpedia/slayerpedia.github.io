@@ -1,0 +1,38 @@
+{
+ "page": {
+  "time": 120,
+  "look": [
+   "_anims/datapack/monsters/monstercut/616/24_SandStormBoss 24_SandStormBoss_Idle.webp",
+   [
+    506,
+    171
+   ],
+   [
+    195,
+    0,
+    350,
+    106
+   ]
+  ]
+ },
+ "seconds": {
+  "arrives": 18,
+  "charge": 2,
+  "maxControl": 0.5,
+  "missFrom": 2.2,
+  "missTime": 1.3
+ },
+ "percents": {
+  "atkBuff": 200,
+  "shield": 10
+ },
+ "numbers": {
+  "stormSpeed": 2.5,
+  "speedBuff": 50,
+  "crystalEnd": 4,
+  "crystalMiddle": 6,
+  "normals": 2,
+  "near": 7,
+  "smallKnock": 5
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "page": {
+  "look": [
+   "_anims/datapack/monsters/monstercut/rhinomightboss_0/26_RhinoMightBoss 26_RhinoMightBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "evolveTime": 15,
+  "rampageGap": 0.5,
+  "warning": 1,
+  "darkAt": 5,
+  "strikesAt": 10,
+  "smashAt": 18
+ },
+ "percents": {
+  "crackDamage": 20,
+  "bigHit": 300,
+  "changeDamage": 1000,
+  "flurryAtk": 10,
+  "flurryHp": 1,
+  "flurryStart": 60,
+  "flurryStep": 25,
+  "flurryMax": 400
+ },
+ "numbers": {
+  "firstBars": 100,
+  "secondBars": 200,
+  "thirdBars": 300,
+  "flurryHits": 4,
+  "rampageHits": 5,
+  "knock": 5,
+  "changeKnock": 8
+ }
+}

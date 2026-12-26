@@ -1,0 +1,1 @@
+{"cols":["Id","Awaken","NeedFriendGrade","NeedLevel","LevelValueAdd","AtkHpFactor"],"types":["int","int","int","int","int","float"],"key":0,"rows":[[0,0,28,50,1,1.0],[1,1,35,100,2,1.4],[2,2,42,150,4,2.2],[3,3,49,200,8,3.6],[4,4,56,250,12,7.3],[5,5,0,300,20,22.1]]}

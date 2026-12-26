@@ -1,0 +1,199 @@
+/* The page shell (builder/templates/shell.html): the header (title, search, game version), the list of articles at the
+   left as boxes, the article on a card. The page itself never scrolls: the header stays at the top, the list scrolls
+   on its own, and the article scrolls inside its card (#view), under the crumbs. On a phone the article has the whole
+   width and the list is a drawer the header's button opens. The article's own look is wiki.css. */
+/* the site's colours: every stylesheet uses these, never their values */
+:root {
+  --bg: #111; /* the page */
+  --panel: #151515; /* the header, the list */
+  --card: #181818; /* boxes on the page: contents, infobox, cards */
+  --field: #1c1c1c; /* inputs, buttons, tiles */
+  --hover: #262320; /* a row or button under the pointer */
+  --line: #333; /* rules and box edges */
+  --border: #3a3631; /* control and pane borders */
+  --text: #ddd;
+  --bright: #eee; /* headings, bold */
+  --dim: #888; /* secondary text */
+  --accent: #f0a030; /* Slayer Legend orange: the current article, its group, focus, bars */
+  --accent-dim: #b97a26;
+  --accent-bg: #f0a03014;
+  --link: #8bd;
+  --good: #7c7;
+  --bad: #e77;
+  --side: 210px; /* the list's width */
+}
+* { box-sizing: border-box; }
+body { display: grid; grid-template: auto minmax(0, 1fr) / var(--side) minmax(0, 1fr); height: 100vh; height: 100dvh;
+  overflow: hidden; margin: 0; background: #0c0c0c; color: var(--text);
+  font: 13px/1.45 "Segoe UI", system-ui, sans-serif; }
+a { color: var(--link); }
+button {
+  background: var(--field);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font: inherit;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+button:hover { background: var(--hover); }
+.checker { background: repeating-conic-gradient(#2a2a2a 0 25%, var(--line) 0 50%) 0 0 / 16px 16px; }
+.note { color: var(--dim); line-height: 1.45; }
+
+/* ----------------------------------------------------------------------------------------------- the header */
+/* equal columns at both sides keep the search in the middle of the page */
+#top { grid-column: 1 / -1; display: grid; align-items: center; gap: 24px; padding: 14px 18px 0;
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, 560px) minmax(max-content, 1fr); }
+#brand {
+  width: calc(var(--side) - 20px);
+  margin-left: -8px;
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .03em;
+}
+
+#menu { display: none; }
+
+#search { position: relative; }
+#search input { width: 100%; padding: 6px 10px; background: var(--field); color: var(--text);
+  border: 1px solid var(--border); border-radius: 4px; font: inherit; }
+#search input:focus { outline: none; border-color: var(--accent); }
+/* the suggestions under the box (search.js), over the article */
+#suggestions { position: absolute; z-index: 900; inset: calc(100% + 4px) 0 auto; max-height: 70vh; overflow: auto;
+  padding: 4px 0; background: var(--panel); border: 1px solid var(--border); border-radius: 4px;
+  box-shadow: 0 6px 20px #000a; }
+#suggestions a { display: block; padding: 5px 10px; color: var(--text); text-decoration: none;
+  border-left: 3px solid transparent; }
+#suggestions a:hover { background: var(--hover); }
+#suggestions a[aria-selected="true"] { background: var(--accent-bg); border-left-color: var(--accent);
+  color: var(--bright); }
+/* a suggestion's path: its group of the wiki (General, Combat) orange, the rest white */
+#suggestions .group { color: var(--accent); }
+/* the words searched for, in the suggestions and the results: white and bold, but a result's link stays one colour */
+mark { background: none; color: var(--bright); font-weight: 700; }
+.result .path mark { color: inherit; font-weight: inherit; }
+/* the game version and the disclaimer, a line each */
+#about {
+  justify-self: end;
+  color: var(--dim);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------------------------- the list of articles */
+#side { min-height: 0; overflow: auto; padding: 14px 10px 40px; }
+#pages details { margin: 0 0 8px; padding-bottom: 4px; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 4px; }
+#pages summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 8px 10px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent-dim);
+}
+#pages summary::-webkit-details-marker { display: none; }
+#pages summary::before { content: "▸"; font-size: 10px; color: var(--dim); transition: transform .1s; }
+#pages details[open] > summary::before { transform: rotate(90deg); }
+#pages summary small { margin-left: auto; font-weight: 400; letter-spacing: 0; color: #666; }
+#pages details.on > summary { color: var(--accent); }
+#pages ul { list-style: none; margin: 0; padding: 0; }
+/* Home and the articles of no named group: a panel like a group's, with no title */
+#pages > ul { margin: 0 0 8px; padding: 4px 0; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 4px; }
+#pages li a { display: flex; align-items: baseline; gap: 8px; padding: 3px 10px 3px 12px; color: var(--text);
+  text-decoration: none; border-left: 3px solid transparent; }
+#pages li a:hover { background: var(--hover); color: var(--bright); }
+#pages li a small { display: none; }
+#pages li.on a {
+  border-left-color: var(--accent);
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------------------------------------ the article's top */
+#main { display: flex; flex-direction: column; min-height: 0; margin: 14px 18px 18px 4px; background: var(--panel); border: 1px solid var(--line);
+  border-top: 3px solid var(--accent); border-radius: 4px; }
+#crumbs { display: flex; align-items: center; gap: 6px; padding: 8px 24px; color: var(--dim); font-size: 12px;
+  border-bottom: 1px solid var(--line); }
+#view { padding: 6px 24px 40px; }
+
+/* ------------------------------------------------------------------------------------------- narrow windows */
+/* no room for three columns: the search gets a line of its own */
+@media (max-width: 1000px) {
+  #top { grid-template-columns: auto 1fr; gap: 10px 24px; }
+  #search { grid-column: 1 / -1; grid-row: 2; }
+}
+/* the list is a popover (shell.html), which the browser hides until its button opens it: beside the article it is a
+   plain box that always shows */
+@media (min-width: 761px) {
+  #side { display: block; position: static; width: auto; height: auto; margin: 0; border: 0; background: none;
+    color: inherit; }
+}
+/* phones (the same width in wiki.css, skills.css and site.js): the article alone, edge to edge, and the list a drawer
+   over it */
+@media (max-width: 760px) {
+  body { grid-template-columns: minmax(0, 1fr); }
+  #top { grid-template-columns: auto auto minmax(0, 1fr); gap: 8px 12px; padding: 8px 12px 0; }
+  #menu { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; }
+  /* its three bars */
+  #menu::before { content: ""; width: 18px; height: 2px; background: currentColor;
+    box-shadow: 0 -6px currentColor, 0 6px currentColor; }
+  #brand { width: auto; margin: 0; font-size: 21px; }
+  #about { font-size: 10px; line-height: 1.3; white-space: normal; }
+  /* under 16 px an iPhone zooms the page in when the box is tapped */
+  #search input { font-size: 16px; }
+  #suggestions a { padding: 9px 10px; }
+
+  #side { position: fixed; inset: 0 auto 0 0; width: min(300px, 85vw); height: 100%; max-height: none; margin: 0;
+    padding: 12px 10px 40px; border: 0; border-right: 1px solid var(--border); background: var(--bg);
+    color: var(--text); overscroll-behavior: contain; }
+  #side::backdrop { background: #000a; }
+  #pages summary { padding: 11px 10px 9px; font-size: 12px; }
+  #pages li a { padding-block: 8px; font-size: 15px; }
+
+  #main { margin: 10px 0 0; border-width: 3px 0 0; border-radius: 0; }
+  #crumbs { padding: 7px 14px; }
+}
+/* the drawer slides in from the left and back out as the page behind it dims; display and overlay (its place above the
+   page) wait for the slide out to end. Not for a reader whose device asks for less motion */
+@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  #side, #side::backdrop { transition: .22s ease-out allow-discrete; transition-property: transform, opacity, display,
+    overlay; }
+  #side:not(:popover-open) { transform: translateX(-100%); }
+  #side:not(:popover-open)::backdrop { opacity: 0; }
+  @starting-style {
+    #side:popover-open { transform: translateX(-100%); }
+    #side:popover-open::backdrop { opacity: 0; }
+  }
+}
+/* a jump within the page scrolls there (site.js: only after a click, so a page opened at a section starts at it) */
+@media (prefers-reduced-motion: no-preference) {
+  #view.jump { scroll-behavior: smooth; }
+}
+
+/* the picture under the pointer at its full resolution (site.js: zoomBox) */
+#zoom { position: fixed; z-index: 1000; pointer-events: none; overflow: hidden; box-sizing: content-box;
+  background: var(--panel);
+  border: 6px solid var(--panel);
+  outline: 1px solid var(--border);
+  box-shadow: 0 4px 16px #000a;
+}
+#zoom img { display: block; max-width: none; }
+/* a picture that failed to load (site.js): hidden, keeping its space; an <img data-gone> takes none */
+img.missing { visibility: hidden !important; }
+img.gone { display: none !important; }

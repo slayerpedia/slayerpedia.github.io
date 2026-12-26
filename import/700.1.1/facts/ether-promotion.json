@@ -1,0 +1,15 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/603/09_EtherBoss EtherBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "seal": 5,
+  "charge": 2
+ },
+ "numbers": {
+  "normals": 2,
+  "knock": 10
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "bossAtk": 4,
+ "bossHp": 20,
+ "modes": [
+  {
+   "what": "Stages",
+   "key": "stage-farm",
+   "tables": [
+    "StageInfoBaseData",
+    "StageInfoBase1000Data",
+    "StageInfoBase2000Data"
+   ],
+   "hp": "Hp",
+   "atkIs": "0 (they never attack)",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss",
+   "element": "none"
+  },
+  {
+   "what": "Stage bosses",
+   "key": "stage-boss",
+   "tables": [
+    "StageInfoBaseData",
+    "StageInfoBase1000Data",
+    "StageInfoBase2000Data"
+   ],
+   "hp": "BossHp",
+   "atk": "BossAtk",
+   "atkNote": "× 4",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss",
+   "element": "none"
+  },
+  {
+   "what": "Adventure",
+   "key": "adventure",
+   "tables": [
+    "AdventureInfoBaseData"
+   ],
+   "hp": "Hp",
+   "hpNote": "× the wave's scale; bosses × 20",
+   "atk": "Atk",
+   "atkNote": "bosses × 4",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss"
+  },
+  {
+   "what": "Closed Mine",
+   "key": "closed-mine",
+   "tables": [
+    "MineInfoBaseData"
+   ],
+   "hp": "Hp",
+   "hpNote": "× the wave's scale; bosses × 20",
+   "atk": "Atk",
+   "atkNote": "bosses × 4",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss",
+   "element": "a random one"
+  },
+  {
+   "what": "Training Cave",
+   "key": "training-cave",
+   "tables": [
+    "CaveInfoBaseData"
+   ],
+   "hp": "Hp",
+   "hpNote": "× 3",
+   "atk": "Atk",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss",
+   "element": "each area's own"
+  },
+  {
+   "what": "Forest of Circulation",
+   "key": "forest-of-circulation",
+   "tables": [
+    "SpiritForestData"
+   ],
+   "hp": "Hp",
+   "hpNote": "× 1.15 each wave",
+   "atkIs": "0 (they never attack)",
+   "element": "none"
+  },
+  {
+   "what": "Story",
+   "key": "story",
+   "tables": [
+    "CampaignInfoBaseData",
+    "CampaignInfoSubData"
+   ],
+   "hp": "EnemyHp",
+   "hpNote": "bosses × the battle's boss factor",
+   "atk": "EnemyAtk",
+   "atkNote": "bosses × the battle's boss factor",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss"
+  },
+  {
+   "what": "Growth Knowledge",
+   "key": "growth-knowledge",
+   "tables": [
+    "KnowledgeInfoBaseData"
+   ],
+   "hp": "EnemyHp",
+   "hpNote": "bosses × the battle's boss factor",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss",
+   "atkIs": "0 (they never attack)"
+  },
+  {
+   "what": "Companion battles",
+   "key": "companions",
+   "tables": [
+    "FriendBattleInfoData"
+   ],
+   "hp": "EnemyHp",
+   "atk": "EnemyAtk",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss",
+   "element": "each battle's own"
+  },
+  {
+   "what": "Promotion battles",
+   "key": "promotions",
+   "tables": [
+    "PlayerClassBaseData"
+   ],
+   "hp": "EnemyHp",
+   "hpNote": "bosses × the battle's boss factor",
+   "atk": "EnemyAtk",
+   "atkNote": "bosses × the battle's boss factor",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss"
+  },
+  {
+   "what": "Skill Mastery trials",
+   "key": "skill-mastery",
+   "tables": [
+    "SkillMasterySkillEnforceBattleData"
+   ],
+   "hp": "EnemyHp",
+   "hpNote": "bosses × the battle's boss factor",
+   "atk": "EnemyAtk",
+   "atkNote": "bosses × the battle's boss factor",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss"
+  },
+  {
+   "what": "Skin battles",
+   "key": "skins",
+   "tables": [
+    "SkinBattleBaseData"
+   ],
+   "hp": "EnemyHp",
+   "hpNote": "bosses × the battle's boss factor",
+   "atk": "EnemyAtk",
+   "atkNote": "bosses × the battle's boss factor",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss"
+  },
+  {
+   "what": "Guild quests",
+   "key": "guild",
+   "tables": [
+    "GuildQuestBattleInfoData"
+   ],
+   "hpIs": "a stage's",
+   "atkIs": "a stage boss's",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss",
+   "element": "set by the quest"
+  },
+  {
+   "what": "Dragon Valley searches",
+   "key": "dragon-valley",
+   "tables": [
+    "DragonValleySeason5SearchBattleData"
+   ],
+   "hpIs": "a stage's",
+   "atkIs": "a stage boss's",
+   "wait": "AttackSpeed",
+   "acc": "Accuracy",
+   "dodge": "Miss"
+  },
+  {
+   "what": "Dragon Emblem",
+   "key": "dragon-valley",
+   "tables": [
+    "DragonEmblemBattleInfoData"
+   ],
+   "hp": "Hp",
+   "atk": "ATK",
+   "atkNote": "× 3 a hit"
+  }
+ ]
+}

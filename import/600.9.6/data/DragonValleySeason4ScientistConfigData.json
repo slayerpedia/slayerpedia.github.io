@@ -1,0 +1,29 @@
+{
+ "cols": [
+  "Id",
+  "ConnectNutCost",
+  "ConnectPoint",
+  "MaxDispatchCount",
+  "DispatchNutCost",
+  "DispatchSuperNutCost"
+ ],
+ "types": [
+  "int",
+  "int",
+  "int",
+  "int",
+  "int",
+  "int"
+ ],
+ "key": 0,
+ "rows": [
+  [
+   0,
+   5,
+   2000,
+   5,
+   5,
+   5
+  ]
+ ]
+}

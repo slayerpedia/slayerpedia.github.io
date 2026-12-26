@@ -1,0 +1,78 @@
+{
+ "stats": [
+  {
+   "name": "STAT_NAME_000",
+   "short": "STAT_TITLE_STR",
+   "growth": 5,
+   "perPoint": 0.001,
+   "icon": "popup/Prefabs/Popup/PopupDragonEmblem/DragonStat 1.png"
+  },
+  {
+   "name": "STAT_NAME_001",
+   "short": "STAT_TITLE_HP",
+   "growth": 30,
+   "perPoint": 0.001,
+   "icon": "popup/Prefabs/Popup/PopupDragonEmblem/DragonStat 2.png"
+  },
+  {
+   "name": "STAT_NAME_002",
+   "short": "STAT_TITLE_VIT",
+   "growth": 5,
+   "perPoint": 0.001,
+   "icon": "popup/Prefabs/Popup/PopupDragonEmblem/DragonStat 3.png"
+  },
+  {
+   "name": "STAT_NAME_003",
+   "short": "STAT_TITLE_CRI",
+   "growth": 3,
+   "perPoint": 0.0001,
+   "icon": "popup/Prefabs/Popup/PopupDragonEmblem/DragonStat 4.png"
+  },
+  {
+   "name": "STAT_NAME_004",
+   "short": "STAT_TITLE_LUK",
+   "growth": 0.5,
+   "perPoint": 5e-05,
+   "icon": "popup/Prefabs/Popup/PopupDragonEmblem/DragonStat 5.png"
+  }
+ ],
+ "base": 250,
+ "slots": 5,
+ "opens": 4,
+ "open": 500,
+ "openAll": 2000,
+ "reset": 1000,
+ "advanced": {
+  "level": 500,
+  "power": 3000,
+  "price": 3000
+ },
+ "auto": {
+  "level": 1000,
+  "atLeast": 10
+ },
+ "slotGrades": [
+  15,
+  20,
+  25,
+  35,
+  45
+ ],
+ "valueGrades": [
+  3,
+  4,
+  5,
+  7,
+  9
+ ],
+ "awaken": {
+  "sparks": 20,
+  "levels": 5
+ },
+ "shelter": {
+  "share": 0.3,
+  "from": 100
+ },
+ "treeType": 6,
+ "treeMode": 2
+}

@@ -1,0 +1,172 @@
+{
+ "build": "700.1.1",
+ "F": 70,
+ "states": {
+  "2": [
+   "Move (dash)",
+   "1.0"
+  ],
+  "10": [
+   "Attack",
+   "0.01 × F"
+  ],
+  "11": [
+   "Attack2",
+   "0.01 × F"
+  ],
+  "12": [
+   "Attack3",
+   "0.01 × F"
+  ],
+  "20": [
+   "SkillAttack0",
+   "0.01 × F"
+  ],
+  "21": [
+   "SkillAttack1",
+   "0.01 × F"
+  ],
+  "24": [
+   "SkillAttack4",
+   "1.0"
+  ],
+  "25": [
+   "SkillAttack_Delay",
+   "0.01 × F"
+  ],
+  "26": [
+   "SkillAttack_Delay1",
+   "0.01 × F"
+  ],
+  "27": [
+   "SkillAttack_Delay2",
+   "1.0"
+  ],
+  "32": [
+   "SkillCombo2",
+   "0.01 × F"
+  ],
+  "33": [
+   "SkillCombo3",
+   "0.01 × F"
+  ],
+  "35": [
+   "SkillCombo5",
+   "0.5"
+  ],
+  "37": [
+   "SkillCombo7",
+   "SkillActionSpeed (1.0, or 5.0 at Water Slash awakening 2+)"
+  ],
+  "40": [
+   "FastThrust",
+   "2.0"
+  ],
+  "50": [
+   "BuffSkill",
+   "1.0 (the cut-in's coroutine times it)"
+  ],
+  "51": [
+   "SkillWait",
+   "0.3 (the cut-in's coroutine times it)"
+  ]
+ },
+ "familiars": {
+  "styles": {
+   "1": {
+    "style": "Instant",
+    "appear": "1.333",
+    "hits": "0.15 s, then N hits, each followed by 0.175 s (N ≤ 10) or 0.12 s (N 11–20)",
+    "stop": "the whole skill",
+    "total": "1.333 s + 0.15 s + N × that",
+    "during": "waits until no player skill runs",
+    "notes": "Needs an enemy in range (player reach + 3.0 when Range > 2). The awaken (Immortal) allows a second cast 20 s of game time later."
+   },
+   "2": {
+    "style": "Duration",
+    "appear": "1.333",
+    "hits": "0.1 s, release, then a tick every 1 s (0.9 s at Immortal); each enemy hit at most once a tick",
+    "stop": "the appear + 0.1 s",
+    "total": "1.433 s + N × 1 s (N × 0.9 s at Immortal)",
+    "during": "waits until no player skill runs"
+   },
+   "3": {
+    "style": "Random",
+    "appear": "1.333",
+    "hits": "release, then N strikes 0.1 s apart",
+    "stop": "none (the player is held and the screen dark for the appear, but game time runs)",
+    "total": "1.333 s + N × 0.1 s",
+    "during": "waits until no player skill runs",
+    "notes": "Needs an enemy in range."
+   },
+   "4": {
+    "style": "Delay",
+    "appear": "none",
+    "hits": "waits for an enemy in range, then 2.0 s, then until no player skill runs; then holds: 1.0 s wind-up, then N hits in 0.5 s (N < 25) or one a frame, at least 0.025 s apart (N ≥ 25)",
+    "stop": "the 1.0 s wind-up + the hits",
+    "total": "the hits + a 0.325 s finish effect",
+    "during": "waits for the player's skill to end, then holds",
+    "notes": "Casts on its own whatever the auto toggle. The PO awaken fires 15 more hits with 4.0 s of battle time left."
+   }
+  },
+  "rules": [
+   "A familiar casts once: it comes back when a stage starts or restarts, a boss appears, a mode starts, or the battle or preset changes. There is no cooldown.",
+   "Holding your Slayer stops game time (KU, PE, PO) and also freezes your Slayer, so a swing stops mid-way. SHA holds you without stopping time.",
+   "A familiar counts its waits in real time: a running familiar skill keeps hitting through every time stop, its own hold included. Enemies frozen by a stop take the hits standing still.",
+   "Auto tries the familiar first, then the skill slots in order.",
+   "Full Moon's 3 s charge blocks the familiar."
+  ]
+ },
+ "spirits": {
+  "types": {
+   "1": {
+    "first": "12 s",
+    "repeats": "every 12 s",
+    "stop": "0.3 s each",
+    "notes": "Also waits for a boss."
+   },
+   "2": {
+    "first": "8 s",
+    "repeats": "once",
+    "stop": "0.3 s, then the Time Freeze",
+    "freeze": true
+   },
+   "3": {
+    "first": "10 s",
+    "repeats": "every 10 s",
+    "stop": "0.3 s each"
+   },
+   "4": {
+    "first": "0.9 s",
+    "repeats": "once",
+    "stop": "0.3 s"
+   },
+   "12": {
+    "first": "battle timer < 5 s",
+    "repeats": "once",
+    "stop": "0.3 s"
+   }
+  },
+  "freeze": "Time Freeze pauses only the battle timer, for SkillValues[spirit skill level] seconds (× PartnerEffect 1.1 in the partner slot, × the Ether Ark upgrade in Dragon Valley): enemies, skills, cooldowns and familiars all keep going."
+ },
+ "swings": [
+  {
+   "state": 10,
+   "s": 0.41667,
+   "hit": 0.18333,
+   "slash": 1
+  },
+  {
+   "state": 11,
+   "s": 0.41667,
+   "hit": 0.18333,
+   "slash": 2
+  },
+  {
+   "state": 12,
+   "s": 0.46667,
+   "hit": 0.18333,
+   "slash": 3
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/608/14_WhiteBoss WhiteBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "freeze": 3,
+  "charge": 2
+ },
+ "numbers": {
+  "roarOne": 50,
+  "roarTwo": 10,
+  "shuffles": 3,
+  "normals": 2
+ }
+}

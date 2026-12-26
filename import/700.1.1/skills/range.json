@@ -1,0 +1,401 @@
+{
+ "build": "700.1.1",
+ "S": 0.36,
+ "camera": {
+  "x": 1.0,
+  "y": -3.0037,
+  "size": 14.7872,
+  "aspect": 0.4615
+ },
+ "player": {
+  "dx": -0.0587,
+  "dy": 0.6172,
+  "w": 1.3627,
+  "h": 2.2343
+ },
+ "scenarios": [
+  {
+   "name": "Stage Farm, scale 1.4 @ 18 MPW",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 2.78,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 4.88,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 6.98,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 9.08,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 11.18,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    }
+   ],
+   "wave": 18
+  },
+  {
+   "name": "Stage Farm, scale 1.4 @ 16 MPW",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 2.78,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 4.88,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 6.98,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 9.08,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 11.18,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    }
+   ],
+   "wave": 16
+  },
+  {
+   "name": "Stage Farm, scale 1.4 @ 12 MPW",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 2.78,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 4.88,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 6.98,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 9.08,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 11.18,
+     "w": 1.96,
+     "h": 3.678,
+     "dy": 1.4,
+     "dx": 0.0,
+     "label": "Monster"
+    }
+   ],
+   "wave": 12
+  },
+  {
+   "name": "Stage Farm, scale 1.6 @ 4 MPW",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 2.92,
+     "w": 2.24,
+     "h": 4.203,
+     "dy": 1.6,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 5.32,
+     "w": 2.24,
+     "h": 4.203,
+     "dy": 1.6,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 7.72,
+     "w": 2.24,
+     "h": 4.203,
+     "dy": 1.6,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 10.12,
+     "w": 2.24,
+     "h": 4.203,
+     "dy": 1.6,
+     "dx": 0.0,
+     "label": "Monster"
+    }
+   ],
+   "wave": 4
+  },
+  {
+   "name": "Boss Monster, BossScale 2.0",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 3.151,
+     "w": 3.029,
+     "h": 6.683,
+     "dy": 2.3416,
+     "dx": 0.163,
+     "label": "Stage boss"
+    }
+   ]
+  },
+  {
+   "name": "Boss Monster, BossScale 3.0",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 3.828,
+     "w": 4.543,
+     "h": 10.024,
+     "dy": 3.5119,
+     "dx": 0.244,
+     "label": "Stage boss"
+    }
+   ]
+  },
+  {
+   "name": "Boss Monster, BossScale 4.0",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 4.503,
+     "w": 6.058,
+     "h": 13.366,
+     "dy": 4.6831,
+     "dx": 0.326,
+     "label": "Stage boss"
+    }
+   ]
+  },
+  {
+   "name": "Closed Mine, 10 MPW",
+   "AD": 1.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 3.34,
+     "w": 3.08,
+     "h": 5.779,
+     "dy": 2.2,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 6.64,
+     "w": 3.08,
+     "h": 5.779,
+     "dy": 2.2,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 9.94,
+     "w": 3.08,
+     "h": 5.779,
+     "dy": 2.2,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 13.24,
+     "w": 3.08,
+     "h": 5.779,
+     "dy": 2.2,
+     "dx": 0.0,
+     "label": "Monster"
+    },
+    {
+     "x": 16.54,
+     "w": 3.08,
+     "h": 5.779,
+     "dy": 2.2,
+     "dx": 0.0,
+     "label": "Monster"
+    }
+   ],
+   "wave": 10
+  },
+  {
+   "name": "Companion Battle",
+   "AD": 2.8,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 3.76,
+     "w": 1.653,
+     "h": 2.749,
+     "dy": 1.2856,
+     "dx": -0.133,
+     "label": "Friend"
+    }
+   ]
+  },
+  {
+   "name": "Training Cave",
+   "AD": 3.0,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 5.1,
+     "w": 4.2,
+     "h": 7.881,
+     "dy": 3.0,
+     "dx": 0.0,
+     "label": "Cave monster"
+    }
+   ]
+  },
+  {
+   "name": "Forest of Circulation",
+   "AD": 3.0,
+   "SF": 0.5,
+   "enemies": [
+    {
+     "x": 5.31,
+     "w": 4.62,
+     "h": 8.669,
+     "dy": 3.3,
+     "dx": 0.0,
+     "label": "Crystal"
+    },
+    {
+     "x": 10.26,
+     "w": 4.62,
+     "h": 8.669,
+     "dy": 3.3,
+     "dx": 0.0,
+     "label": "Crystal"
+    },
+    {
+     "x": 15.21,
+     "w": 4.62,
+     "h": 8.669,
+     "dy": 3.3,
+     "dx": 0.0,
+     "label": "Crystal"
+    }
+   ]
+  },
+  {
+   "name": "Ancient Dragon",
+   "AD": 6.0,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 10.527,
+     "w": 5.503,
+     "h": 14.796,
+     "dy": 7.347,
+     "dx": -1.776,
+     "label": "Dragon Punch Machine"
+    }
+   ]
+  },
+  {
+   "name": "Destructionist",
+   "AD": 8.0,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 10.703,
+     "w": 6.058,
+     "h": 13.366,
+     "dy": 4.6831,
+     "dx": 0.326,
+     "label": "Ranking monster"
+    }
+   ]
+  },
+  {
+   "name": "Dragon Valley : Raid",
+   "AD": 8.4,
+   "SF": 0,
+   "enemies": [
+    {
+     "x": 14.286,
+     "w": 7.154,
+     "h": 19.234,
+     "dy": 9.5512,
+     "dx": -2.309,
+     "label": "Wyvern"
+    }
+   ]
+  }
+ ]
+}

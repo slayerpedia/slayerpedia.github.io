@@ -1,0 +1,3502 @@
+{
+ "skills": {
+  "1": {
+   "fx": [
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 3.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "show": [
+      "CriticalEffect"
+     ],
+     "mmax": 1
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 3.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 3.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "CriticalEffect (1)"
+     ],
+     "show": [
+      "Additional_2",
+      "CriticalEffect"
+     ],
+     "m": 3
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 3.4,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "show": [
+      "CriticalEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 3.4,
+     "life": 1.5,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 3.4,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "show": [
+      "Additional_2",
+      "CriticalEffect (1)"
+     ],
+     "m": 3
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "2": {
+   "fx": [
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 4.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "show": [
+      "CriticalEffect"
+     ],
+     "mmax": 1
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 4.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 4.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "CriticalEffect (1)"
+     ],
+     "show": [
+      "Additional_2",
+      "CriticalEffect"
+     ],
+     "m": 3
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 4.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "show": [
+      "CriticalEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 4.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 4.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "show": [
+      "Additional_2",
+      "CriticalEffect (1)"
+     ],
+     "m": 3
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "3": {
+   "fx": [
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 6.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "show": [
+      "CriticalEffect"
+     ],
+     "mmax": 1
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 6.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 6.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "CriticalEffect (1)"
+     ],
+     "show": [
+      "Additional_2",
+      "CriticalEffect"
+     ],
+     "m": 3
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 6.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "show": [
+      "CriticalEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 6.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "flameskilleffect",
+     "on": 1,
+     "at": "S+1",
+     "y": 0,
+     "scale": 6.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "CriticalEffect"
+     ],
+     "show": [
+      "Additional_2",
+      "CriticalEffect (1)"
+     ],
+     "m": 3
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "4": {
+   "fx": [
+    {
+     "p": "fireslash",
+     "on": "cast",
+     "t": "{0.262}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.0,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "mmax": 1
+    },
+    {
+     "p": "fireslash",
+     "on": "cast",
+     "t": "{0.262}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.0,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "fireslash",
+     "on": "cast",
+     "t": "{0.262}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.0,
+     "hide": [
+      "Additional_1"
+     ],
+     "show": [
+      "Additional_2"
+     ],
+     "m": 3
+    },
+    {
+     "p": "flamewind",
+     "on": 0,
+     "at": 1.0,
+     "y": 0,
+     "scale": 2.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ]
+    },
+    {
+     "p": "flamewind",
+     "on": 1,
+     "at": 1.25,
+     "y": 0,
+     "scale": 2.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "m": 1
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "5": {
+   "tall": true,
+   "fx": [
+    {
+     "p": "fireslash",
+     "on": "cast",
+     "t": "{0.262}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 2.2,
+     "life": 1.0,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "mmax": 1
+    },
+    {
+     "p": "fireslash",
+     "on": "cast",
+     "t": "{0.262}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 2.2,
+     "life": 1.0,
+     "hide": [
+      "Additional_2"
+     ],
+     "show": [
+      "Additional_1"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "fireslash",
+     "on": "cast",
+     "t": "{0.262}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 2.2,
+     "life": 1.0,
+     "hide": [
+      "Additional_1"
+     ],
+     "show": [
+      "Additional_2"
+     ],
+     "m": 3
+    },
+    {
+     "p": "flamewind",
+     "on": 0,
+     "at": 1.0,
+     "y": 0,
+     "scale": 3.5,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ]
+    },
+    {
+     "p": "flamewind",
+     "on": 1,
+     "at": 1.4,
+     "y": 0,
+     "scale": 4.0,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "m": 1
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "6": {
+   "fx": [
+    {
+     "p": "blazewave",
+     "on": 0,
+     "at": 1.0,
+     "y": 0,
+     "scale": 1.5,
+     "vx": 15,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "blazewave",
+     "on": 0,
+     "at": 1.0,
+     "y": 0,
+     "scale": 2.4,
+     "vx": 15,
+     "life": 1.5,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "blazewave",
+     "on": 0,
+     "at": 1.0,
+     "y": 0,
+     "scale": 2.4,
+     "vx": 25,
+     "life": 1.2,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "m": 2
+    },
+    {
+     "p": "blazewave",
+     "on": 1,
+     "at": 1.0,
+     "y": 0,
+     "scale": 2.4,
+     "vx": 25,
+     "life": 1.2,
+     "hide": [
+      "Additional_1",
+      "Additional_2"
+     ],
+     "m": 3
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "7": {
+   "fx": [
+    {
+     "p": "fire_firepillarready",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 2.25,
+     "life": 1.0
+    },
+    {
+     "p": "prominenceskilleffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 5.0,
+     "life": 1.6,
+     "hide": [
+      "Additional"
+     ]
+    },
+    {
+     "p": "prominenceskilleffect",
+     "on": 1,
+     "at": "S+3",
+     "y": 0,
+     "scale": 10.0,
+     "life": 1.6,
+     "hide": [
+      "Additional"
+     ]
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "8": {
+   "fx": [
+    {
+     "p": "burningweapon",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "9": {
+   "fx": [
+    {
+     "p": "fireburningsword",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": 1.0
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "10": {
+   "fx": [
+    {
+     "p": "firerageeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "11": {
+   "fx": [
+    {
+     "p": "warriorburn",
+     "on": "cast",
+     "t": 0.4,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "12": {
+   "fx": [
+    {
+     "p": "icestoneskilleffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.4167,
+     "mmax": 1
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.4167,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "13": {
+   "fx": [
+    {
+     "p": "icestoneskilleffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 3.0,
+     "mmax": 1
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 3.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 3.0,
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 3.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "14": {
+   "fx": [
+    {
+     "p": "icestoneskilleffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 4.0,
+     "mmax": 1
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 4.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 4.0,
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "icestoneskilleffect",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 4.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "15": {
+   "fx": [
+    {
+     "p": "waterwaveslash",
+     "on": "cast",
+     "t": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 1.98,
+     "life": 1.0,
+     "mmax": 0
+    },
+    {
+     "p": "waterwaveslash",
+     "on": "cast",
+     "t": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 2.574,
+     "life": 1.0,
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "waterwaveslash",
+     "on": "cast",
+     "t": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 2.574,
+     "life": 1.0,
+     "show": [
+      "AditionalEffect"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "16": {
+   "fx": [
+    {
+     "p": "watermpchargeeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 2.5,
+     "life": 1.0
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "17": {
+   "fx": [
+    {
+     "p": "watercooltimechargeeffect",
+     "on": "cast",
+     "t": 0.3,
+     "at": 0,
+     "y": 2.0,
+     "scale": 0.5,
+     "life": 0.6
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "18": {
+   "fx": [
+    {
+     "p": "blizardskillready",
+     "on": "cast",
+     "t": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 2.25,
+     "life": 1.0,
+     "mmax": 1
+    },
+    {
+     "p": "blizardskillready",
+     "on": "cast",
+     "t": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 2.25,
+     "life": 1.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    },
+    {
+     "p": "blizardskilleffect",
+     "on": "cast",
+     "t": 0.25,
+     "at": 0,
+     "y": 0,
+     "scale": 2.0,
+     "life": null,
+     "mmax": 0
+    },
+    {
+     "p": "blizardskilleffect",
+     "on": "cast",
+     "t": 0.25,
+     "at": 0,
+     "y": 0,
+     "scale": 2.0,
+     "life": null,
+     "hide": [
+      "BlizardSkillEffect"
+     ],
+     "show": [
+      "BlizardSkillEffect_Mastery"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "blizardskilleffect",
+     "on": "cast",
+     "t": 0.25,
+     "at": 0,
+     "y": 0,
+     "scale": 2.0,
+     "life": null,
+     "hide": [
+      "BlizardSkillEffect_Mastery"
+     ],
+     "show": [
+      "AdditionalEffect",
+      "BlizardSkillEffect"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "blizardskilleffect",
+     "on": "cast",
+     "t": 0.25,
+     "at": 0,
+     "y": 0,
+     "scale": 2.0,
+     "life": null,
+     "hide": [
+      "BlizardSkillEffect",
+      "BlizardSkillEffect_Mastery"
+     ],
+     "show": [
+      "AdditionalEffect"
+     ],
+     "m": 3
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "19": {
+   "fx": [
+    {
+     "p": "water_passivebuffeffect",
+     "on": "cast",
+     "at": 0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff",
+     "t": 0
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "20": {
+   "fx": [
+    {
+     "p": "waterbuffeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "21": {
+   "fx": [
+    {
+     "p": "waterspeedsword",
+     "on": "cast",
+     "at": 0,
+     "y": 0,
+     "scale": 1.8,
+     "life": 1.0,
+     "t": 0
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "22": {
+   "fx": [
+    {
+     "p": "watershieldeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "23": {
+   "fx": [
+    {
+     "p": "windslash",
+     "on": "cast",
+     "t": "{0.119}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 1,
+     "life": 1.0
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "life": 1.5,
+     "mmax": 0
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.5,
+     "hide": [
+      "Additional"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.5,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "24": {
+   "fx": [
+    {
+     "p": "windslash",
+     "on": "cast",
+     "t": "{0.119}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 1,
+     "life": 1.0
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "life": 1.5,
+     "mmax": 0
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.5,
+     "hide": [
+      "Additional"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.5,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "25": {
+   "fx": [
+    {
+     "p": "windslash",
+     "on": "cast",
+     "t": "{0.119}",
+     "at": 1.0,
+     "y": 0,
+     "scale": 1,
+     "life": 1.0
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "life": 1.5,
+     "mmax": 0
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.5,
+     "hide": [
+      "Additional"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "lightningeffect",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1.5,
+     "life": 1.5,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "26": {
+   "fx": [
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "show": [
+      "Flash"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "show": [
+      "Flash"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "thunderstrike",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "show": [
+      "Flash"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Flash"
+     ],
+     "show": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "thunderstrike",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Flash"
+     ],
+     "show": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "show": [
+      "Additional"
+     ],
+     "m": 3
+    },
+    {
+     "p": "thunderstrike",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "show": [
+      "Additional"
+     ],
+     "m": 3
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "27": {
+   "fx": [
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "show": [
+      "Flash"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "show": [
+      "Flash"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "thunderstrike",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "show": [
+      "Flash"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Flash"
+     ],
+     "show": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "thunderstrike",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "hide": [
+      "Flash"
+     ],
+     "show": [
+      "Additional",
+      "RainSplash",
+      "Thunder (1)",
+      "Thunder (2)",
+      "Thunder (3)",
+      "Thunder (4)",
+      "Thunder (6)"
+     ],
+     "m": 2,
+     "mmax": 2
+    },
+    {
+     "p": "thunderstrike",
+     "on": 0,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "show": [
+      "Additional"
+     ],
+     "m": 3
+    },
+    {
+     "p": "thunderstrike",
+     "on": 1,
+     "at": "hit",
+     "y": 0,
+     "scale": 1,
+     "show": [
+      "Additional"
+     ],
+     "m": 3
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "28": {
+   "fx": [
+    {
+     "p": "dasheffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 3,
+     "hide": [
+      "Additional"
+     ],
+     "mmax": 1
+    },
+    {
+     "p": "dasheffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 3,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "29": {
+   "fx": [
+    {
+     "p": "supersonicready",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 2.25,
+     "life": 1.0
+    },
+    {
+     "p": "dasheffect",
+     "on": 0,
+     "lead": 0.242,
+     "at": 0.0,
+     "y": 0,
+     "scale": 3,
+     "hide": [
+      "Additional"
+     ],
+     "mmax": 1
+    },
+    {
+     "p": "dasheffect",
+     "on": 0,
+     "lead": 0.242,
+     "at": 0.0,
+     "y": 0,
+     "scale": 3,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "30": {
+   "fx": [
+    {
+     "p": "windspeedsword",
+     "on": "cast",
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": 1.0,
+     "t": 0
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "31": {
+   "fx": [],
+   "src": "skillfx.md §3"
+  },
+  "32": {
+   "fx": [],
+   "src": "skillfx.md §3",
+   "trail": {
+    "speed": 18,
+    "step": 0.0833
+   }
+  },
+  "33": {
+   "fx": [
+    {
+     "p": "wind_electricitydragon",
+     "on": "cast",
+     "t": 0.4,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "34": {
+   "fx": [
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 0.6,
+     "life": 1.5,
+     "mmax": 0
+    },
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 0.6,
+     "life": 1.5,
+     "hide": [
+      "Additional_1"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 0.6,
+     "life": 1.5,
+     "show": [
+      "Additional_1"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "35": {
+   "fx": [
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 0.9,
+     "life": 1.5,
+     "mmax": 0
+    },
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 0.9,
+     "life": 1.5,
+     "hide": [
+      "Additional_1"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 0.9,
+     "life": 1.5,
+     "show": [
+      "Additional_1"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "36": {
+   "fx": [
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 1.25,
+     "life": 1.5,
+     "mmax": 0
+    },
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 1.25,
+     "life": 1.5,
+     "hide": [
+      "Additional_1"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "earthstrikeeffect",
+     "on": 0,
+     "at": "E1",
+     "y": 0.0,
+     "scale": 1.25,
+     "life": 1.5,
+     "show": [
+      "Additional_1"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "37": {
+   "fx": [
+    {
+     "p": "earthwaveskilleffect",
+     "on": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 1.5,
+     "life": 1.0,
+     "hide": [
+      "Additional"
+     ],
+     "mmax": 1,
+     "once": true
+    },
+    {
+     "p": "earthwaveskilleffect",
+     "on": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 1.5,
+     "life": 1.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2,
+     "once": true
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "38": {
+   "fx": [
+    {
+     "p": "earthwaveskilleffect",
+     "on": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.0,
+     "life": 1.0,
+     "hide": [
+      "Additional"
+     ],
+     "mmax": 1,
+     "once": true
+    },
+    {
+     "p": "earthwaveskilleffect",
+     "on": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.0,
+     "life": 1.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2,
+     "once": true
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "39": {
+   "tall": true,
+   "fx": [
+    {
+     "p": "demonhuntready",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.25,
+     "life": 1.0,
+     "mmax": 1
+    },
+    {
+     "p": "demonhuntready",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.25,
+     "life": 1.0,
+     "show": [
+      "Additional"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      1,
+      5
+     ],
+     "ry": [
+      -1,
+      4
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      1,
+      5
+     ],
+     "ry": [
+      -1,
+      4
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      1,
+      5
+     ],
+     "ry": [
+      -1,
+      4
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.07,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      1,
+      5
+     ],
+     "ry": [
+      -1,
+      4
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.07,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      1,
+      5
+     ],
+     "ry": [
+      -1,
+      4
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.07,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      1,
+      5
+     ],
+     "ry": [
+      -1,
+      4
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.06,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.06,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.06,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.05,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.05,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.05,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.04,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.04,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.04,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.03,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.03,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.03,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.02,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.02,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.02,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.01,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.01,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "lead": 0.01,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "mmax": 0
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "hide": [
+      "AdditionalEffect"
+     ],
+     "show": [
+      "MasteryEffect"
+     ],
+     "m": 1,
+     "mmax": 1
+    },
+    {
+     "p": "demonhunteffect",
+     "on": 1,
+     "at": 0.0,
+     "y": 0.0,
+     "rx": [
+      -4,
+      8
+     ],
+     "ry": [
+      -1,
+      12
+     ],
+     "scale": 4.0,
+     "life": 1.0,
+     "show": [
+      "AdditionalEffect",
+      "MasteryEffect"
+     ],
+     "m": 2
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "40": {
+   "fx": [
+    {
+     "p": "earth_superpower",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "41": {
+   "fx": [],
+   "src": "skillfx.md §4"
+  },
+  "42": {
+   "fx": [
+    {
+     "p": "earthwill",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 1.8,
+     "life": 1.0
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "43": {
+   "fx": [
+    {
+     "p": "earthhealeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.5,
+     "life": 1.0
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "44": {
+   "fx": [
+    {
+     "p": "earthhealeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.5,
+     "life": 1.0
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "45": {
+   "fx": [
+    {
+     "p": "energybombcharge",
+     "on": "cast",
+     "t": 0.4,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.25,
+     "life": 1.0,
+     "karma": false
+    },
+    {
+     "p": "energybombcharge_light",
+     "on": "cast",
+     "t": 0.4,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.25,
+     "life": 1.0,
+     "karma": true
+    },
+    {
+     "p": "energybombready",
+     "on": "cast",
+     "t": 0.183,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 2.25,
+     "life": 1.0,
+     "then": true
+    },
+    {
+     "p": "energybombeffect",
+     "on": 0,
+     "at": "AD",
+     "y": 0.0,
+     "scale": 2.5,
+     "life": null,
+     "once": true,
+     "level": 1,
+     "then": true
+    },
+    {
+     "p": "energybombeffect",
+     "on": 0,
+     "at": "AD",
+     "y": 0.0,
+     "scale": 3.5,
+     "life": null,
+     "once": true,
+     "level": 2,
+     "then": true
+    },
+    {
+     "p": "energybombeffect",
+     "on": 0,
+     "at": "AD",
+     "y": 0.0,
+     "scale": 4.0,
+     "life": null,
+     "once": true,
+     "level": 3,
+     "then": true
+    },
+    {
+     "p": "energybombeffect",
+     "on": 0,
+     "at": "AD",
+     "y": 0.0,
+     "scale": 4.5,
+     "life": null,
+     "once": true,
+     "level": 4,
+     "then": true
+    },
+    {
+     "p": "energybombeffect",
+     "on": 0,
+     "at": "AD",
+     "y": 0.0,
+     "scale": 5.5,
+     "life": null,
+     "once": true,
+     "level": 5,
+     "then": true
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "46": {
+   "fx": [
+    {
+     "p": "mantraeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "always",
+     "karma": false
+    },
+    {
+     "p": "mantraeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "always",
+     "karma": true,
+     "paint": {
+      "orbGlow": "7A2BFF"
+     }
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "1001": {
+   "fx": [
+    {
+     "p": "wavebreathbuffeffect",
+     "on": "cast",
+     "t": 0.4,
+     "at": 0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "1002": {
+   "fx": [],
+   "src": "skillfx.md §1"
+  },
+  "1003": {
+   "fx": [],
+   "src": "skillfx.md §3"
+  },
+  "1004": {
+   "fx": [],
+   "src": "skillfx.md §4"
+  },
+  "1005": {
+   "fx": [
+    {
+     "p": "wind_attackactivethunderready",
+     "on": "cast",
+     "t": 0.4,
+     "at": 0.0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff"
+    },
+    {
+     "p": "wind_attackactivethunder",
+     "on": 0,
+     "at": "hit",
+     "rx": [
+      -0.85,
+      0.825
+     ],
+     "y": 0,
+     "scale": 1,
+     "sr": [
+      0.85,
+      1.175
+     ],
+     "life": 1.5
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "1006": {
+   "fx": [
+    {
+     "p": "waterspearskill",
+     "on": 0,
+     "hide": [
+      "hitEffectScaler"
+     ],
+     "scale": 1.2,
+     "t": 0,
+     "dart": {
+      "s": 0.225,
+      "turn": [
+       0.225,
+       0.3
+      ],
+      "bow": 1.125,
+      "to": [
+       "E1",
+       "0.4*H1+0.8"
+      ],
+      "rx": [
+       0.98,
+       1.0175
+      ],
+      "ry": [
+       -0.895,
+       1.125
+      ],
+      "starts": [
+       [
+        [
+         0.0,
+         -5.0,
+         3.75,
+         2.1,
+         0.074
+        ],
+        [
+         0.05,
+         -3.64,
+         3.91,
+         1.4,
+         1.367
+        ],
+        [
+         0.1,
+         -3.54,
+         3.69,
+         -1.4,
+         1.609
+        ],
+        [
+         0.2,
+         -3.85,
+         3.15,
+         -3.5,
+         1.609
+        ],
+        [
+         0.3,
+         -3.96,
+         3.12,
+         -3.6,
+         1.609
+        ],
+        [
+         0.5,
+         -4.06,
+         3.11,
+         -3.6,
+         1.609
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.0,
+         3.75,
+         5.1,
+         0.072
+        ],
+        [
+         0.05,
+         -3.52,
+         4.04,
+         4.3,
+         1.337
+        ],
+        [
+         0.1,
+         -3.19,
+         4.27,
+         0.7,
+         1.571
+        ],
+        [
+         0.2,
+         -3.08,
+         4.3,
+         -5.1,
+         1.571
+        ],
+        [
+         0.3,
+         -3.12,
+         4.34,
+         -5.1,
+         1.571
+        ],
+        [
+         0.5,
+         -3.33,
+         4.44,
+         -5.1,
+         1.571
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.03,
+         3.74,
+         -4.4,
+         0.057
+        ],
+        [
+         0.05,
+         -4.15,
+         3.6,
+         -5.3,
+         1.066
+        ],
+        [
+         0.1,
+         -4.11,
+         3.06,
+         -8.4,
+         1.279
+        ],
+        [
+         0.2,
+         -4.45,
+         2.23,
+         -2.5,
+         1.279
+        ],
+        [
+         0.3,
+         -4.61,
+         1.98,
+         -1.4,
+         1.279
+        ],
+        [
+         0.5,
+         -4.74,
+         1.85,
+         -1.4,
+         1.279
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.04,
+         3.75,
+         9.6,
+         0.06
+        ],
+        [
+         0.05,
+         -4.14,
+         4.1,
+         8.2,
+         1.127
+        ],
+        [
+         0.1,
+         -3.46,
+         4.83,
+         2.2,
+         1.331
+        ],
+        [
+         0.2,
+         -2.86,
+         5.44,
+         -7.8,
+         1.331
+        ],
+        [
+         0.3,
+         -2.92,
+         5.61,
+         -7.8,
+         1.331
+        ],
+        [
+         0.5,
+         -3.06,
+         5.73,
+         -7.8,
+         1.331
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.04,
+         3.73,
+         -11.3,
+         0.051
+        ],
+        [
+         0.05,
+         -4.39,
+         3.3,
+         -12.4,
+         0.968
+        ],
+        [
+         0.1,
+         -4.26,
+         2.32,
+         -16.1,
+         1.213
+        ],
+        [
+         0.2,
+         -4.29,
+         1.1,
+         -3.1,
+         1.213
+        ],
+        [
+         0.3,
+         -4.31,
+         0.67,
+         -0.6,
+         1.213
+        ],
+        [
+         0.5,
+         -4.33,
+         0.42,
+         -0.6,
+         1.213
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.04,
+         3.75,
+         12.7,
+         0.055
+        ],
+        [
+         0.05,
+         -3.97,
+         4.15,
+         10.2,
+         1.052
+        ],
+        [
+         0.1,
+         -2.81,
+         5.39,
+         0.7,
+         1.25
+        ],
+        [
+         0.2,
+         -1.97,
+         6.41,
+         -10.8,
+         1.25
+        ],
+        [
+         0.3,
+         -1.93,
+         6.69,
+         -11.2,
+         1.25
+        ],
+        [
+         0.5,
+         -1.91,
+         6.88,
+         -11.4,
+         1.25
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.05,
+         3.72,
+         -17.2,
+         0.043
+        ],
+        [
+         0.05,
+         -4.52,
+         3.14,
+         -18.7,
+         0.83
+        ],
+        [
+         0.1,
+         -4.25,
+         1.92,
+         -23.7,
+         1.095
+        ],
+        [
+         0.2,
+         -3.91,
+         0.31,
+         -5.8,
+         1.095
+        ],
+        [
+         0.3,
+         -3.75,
+         -0.62,
+         1.9,
+         1.095
+        ],
+        [
+         0.5,
+         -3.78,
+         -1.14,
+         2.5,
+         1.095
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.03,
+         3.74,
+         -4.4,
+         0.049
+        ],
+        [
+         0.05,
+         -4.07,
+         3.49,
+         -5.5,
+         0.911
+        ],
+        [
+         0.1,
+         -3.79,
+         2.28,
+         -9.4,
+         1.095
+        ],
+        [
+         0.2,
+         -3.53,
+         -0.24,
+         -3.5,
+         1.095
+        ],
+        [
+         0.3,
+         -3.35,
+         -1.98,
+         1.4,
+         1.095
+        ],
+        [
+         0.5,
+         -3.31,
+         -2.3,
+         4.8,
+         1.095
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.05,
+         3.72,
+         -17.2,
+         0.043
+        ],
+        [
+         0.05,
+         -4.41,
+         3.41,
+         -20.5,
+         0.818
+        ],
+        [
+         0.1,
+         -3.83,
+         3.78,
+         -31.6,
+         1.095
+        ],
+        [
+         0.2,
+         -2.58,
+         5.86,
+         -27.0,
+         1.095
+        ],
+        [
+         0.3,
+         -1.54,
+         7.61,
+         -22.9,
+         1.095
+        ],
+        [
+         0.5,
+         -1.35,
+         8.01,
+         -20.2,
+         1.095
+        ]
+       ],
+       [
+        [
+         0.0,
+         -5.04,
+         3.73,
+         -11.3,
+         0.046
+        ],
+        [
+         0.05,
+         -4.18,
+         3.59,
+         -14.6,
+         0.86
+        ],
+        [
+         0.1,
+         -3.44,
+         4.29,
+         -26.6,
+         1.095
+        ],
+        [
+         0.2,
+         -1.83,
+         6.76,
+         -30.8,
+         1.095
+        ],
+        [
+         0.3,
+         -0.54,
+         8.63,
+         -34.0,
+         1.095
+        ],
+        [
+         0.5,
+         -0.13,
+         8.84,
+         -34.3,
+         1.095
+        ]
+       ]
+      ]
+     },
+     "lands": {
+      "p": "waterspearskill",
+      "hide": [
+       "spear",
+       "Trail"
+      ],
+      "scale": 1.2,
+      "life": 0.5
+     }
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "1007": {
+   "fx": [],
+   "src": "skillfx.md §1"
+  },
+  "1008": {
+   "fx": [
+    {
+     "p": "earthshieldeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "1009": {
+   "fx": [],
+   "src": "skillfx.md §2"
+  },
+  "1010": {
+   "tall": true,
+   "fx": [
+    {
+     "p": "earthmooneffect",
+     "on": "cast",
+     "t": 0.4,
+     "at": 0.01,
+     "y": 0.0,
+     "scale": 1.0,
+     "life": null
+    },
+    {
+     "p": "earthmoonbuffeffect",
+     "on": "cast",
+     "t": 3.4,
+     "at": 0.0,
+     "y": 0.0,
+     "scale": 1.8,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "1011": {
+   "fx": [],
+   "src": "skillfx.md §3",
+   "trail": {
+    "speed": 18,
+    "step": 0.0833
+   }
+  },
+  "1012": {
+   "fx": [
+    {
+     "p": "flameaxeready",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": 0,
+     "scale": 2.25,
+     "life": 1.0
+    },
+    {
+     "p": "flameaxe",
+     "on": "cast",
+     "t": 0,
+     "at": "R/2",
+     "y": 0,
+     "scale": 1.5,
+     "life": 4.0
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "1013": {
+   "fx": [
+    {
+     "p": "fenfirestackeffectobject",
+     "on": 0,
+     "n": 0,
+     "lead": 0.475,
+     "at": -2.17,
+     "y": 0.78,
+     "scale": 0.569,
+     "life": 0.475,
+     "fly": [
+      0.35,
+      "E1-0.1",
+      "0.4*H1-0.35"
+     ],
+     "hide": [
+      "HitEffect"
+     ]
+    },
+    {
+     "p": "fenfirestackeffectobject",
+     "on": 0,
+     "n": 0,
+     "at": "E1-0.1",
+     "y": "0.4*H1-0.35",
+     "scale": 0.569,
+     "life": 0.35,
+     "hide": [
+      "Effect"
+     ]
+    },
+    {
+     "p": "fenfirestackeffectobject",
+     "on": 0,
+     "n": 1,
+     "lead": 0.6,
+     "at": 0.18,
+     "y": 2.71,
+     "scale": 0.72,
+     "life": 0.6,
+     "fly": [
+      0.35,
+      "E1-0.1",
+      "0.4*H1-0.35"
+     ],
+     "hide": [
+      "HitEffect"
+     ]
+    },
+    {
+     "p": "fenfirestackeffectobject",
+     "on": 0,
+     "n": 1,
+     "at": "E1-0.1",
+     "y": "0.4*H1-0.35",
+     "scale": 0.72,
+     "life": 0.35,
+     "hide": [
+      "Effect"
+     ]
+    },
+    {
+     "p": "fenfirestackeffectobject",
+     "on": 0,
+     "n": 2,
+     "lead": 0.725,
+     "at": 1.75,
+     "y": -1.0,
+     "scale": 0.605,
+     "life": 0.725,
+     "fly": [
+      0.35,
+      "E1-0.1",
+      "0.4*H1-0.35"
+     ],
+     "hide": [
+      "HitEffect"
+     ]
+    },
+    {
+     "p": "fenfirestackeffectobject",
+     "on": 0,
+     "n": 2,
+     "at": "E1-0.1",
+     "y": "0.4*H1-0.35",
+     "scale": 0.605,
+     "life": 0.35,
+     "hide": [
+      "Effect"
+     ]
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "1014": {
+   "fx": [
+    {
+     "p": "watersproutshieldeffect",
+     "on": "cast",
+     "t": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 1.8,
+     "life": "buff",
+     "cut": 0.5
+    },
+    {
+     "p": "watersproutattackeffect",
+     "on": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 1,
+     "life": 3.0
+    }
+   ],
+   "src": "skillfx.md §2"
+  },
+  "1015": {
+   "fx": [],
+   "src": "skillfx.md §4"
+  },
+  "1016": {
+   "fx": [
+    {
+     "p": "circleslasheffect",
+     "on": "cast",
+     "t": 0,
+     "at": "S",
+     "y": 0,
+     "scale": 5.4,
+     "life": 1.0
+    }
+   ],
+   "src": "skillfx.md §3"
+  },
+  "1017": {
+   "fx": [],
+   "src": "skillfx.md §3"
+  },
+  "1018": {
+   "fx": [
+    {
+     "p": "reborn",
+     "on": "cast",
+     "t": 2.0,
+     "at": 0.0,
+     "y": 2.5,
+     "scale": [
+      3,
+      3
+     ],
+     "life": 1.0
+    }
+   ],
+   "src": "skillfx.md §1"
+  },
+  "1019": {
+   "fx": [
+    {
+     "p": "starsandaura",
+     "on": "cast",
+     "t": 0,
+     "at": 0.0,
+     "y": -1.5973,
+     "scale": 3.631,
+     "life": "always",
+     "fade": 0.8
+    }
+   ],
+   "src": "skillfx.md §4"
+  },
+  "1020": {
+   "fx": [
+    {
+     "p": "nightfogaura",
+     "on": "cast",
+     "t": 0,
+     "at": 0,
+     "y": 0,
+     "scale": 1.2,
+     "life": "buff"
+    }
+   ],
+   "src": "skillfx.md §2"
+  }
+ },
+ "familiars": {
+  "KU": {
+   "fx": [
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "InstantAppear",
+     "on": "cast",
+     "t": 0,
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "root animator State=4, AttackStyle=1; clip holds its last frame (no caller ever sets State=10, so InstantAttack never plays); child spriteScaler plays DemonSpriteAttackReady_<WeaponType> <WeaponLevel> (trigger AttackReady), then DemonSpriteAttack_<WeaponType> <WeaponLevel> at t_KU0-0.15 (trigger Attack)"
+    },
+    {
+     "obj": "DemonSkill_Instant_{El}",
+     "clip": "DemonSkill_Instant_Fire",
+     "on": "hit",
+     "lead": 0,
+     "at": "S + L/2 + rand(-0.25,0.15)",
+     "y": "S.y + rand(0.5,1.25)",
+     "scale": [
+      "(Range/7)*2.75",
+      1.5
+     ],
+     "rot": "randInt(Range-30, 30-Range) (max exclusive)",
+     "note": "hit k at t_KU0 + k*d_KU, k=0..N-1; one object per hit, damage (ray of L) the same frame; clip 0.533 s, ActiveFalse event at 0.533 hides it (DestroyScript 1.5 s backstop); all 4 elements use controller clip DemonSkill_Instant_Fire"
+    },
+    {
+     "obj": "DemonSkill_Instant_{El}",
+     "clip": "DemonSkill_Instant_Fire",
+     "on": "hit",
+     "lead": 0,
+     "at": "E1",
+     "y": "E1.y + E1.Height*0.75",
+     "scale": "clamp(E1.scaler.localScale.x*0.875+0.3, 1.5, 3.5)",
+     "rot": "randInt(65,110)",
+     "note": "Range == 1 only: replaces the row above"
+    },
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "InstantDisAppear",
+     "on": "cast",
+     "t": "t_KU0 + N*d_KU",
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "State=3 (DoSkillEndAction); 0.833 s; scaler y 4.5 -> 0.88, spriteScaler scale -> 0 by 0.517"
+    }
+   ],
+   "src": "map_fam.md §2 Figure, §3 KU"
+  },
+  "PE": {
+   "fx": [
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "InstantAppear",
+     "on": "cast",
+     "t": 0,
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "AttackStyle=2 sits in the Instant state group; held on the last frame; spriteScaler Attack trigger at 1.3333"
+    },
+    {
+     "obj": "DemonSkill_Duration_{El}",
+     "clip": "DemonSkill_Duration_Fire",
+     "on": "tick",
+     "lead": 0,
+     "at": "S",
+     "y": "S.y",
+     "scale": 2,
+     "note": "root of the tick object (Fire/Wind/Water root Animator, 1.0 s clip with no decoded curves; Earth root has none); ticks at 1.3333+0.1 + j*1.0 (2*tickInterval, tickInterval 0.5 times (1-awaken%)); DestroyScript 2.0 s"
+    },
+    {
+     "obj": "Effect ({El}=Water|Earth)",
+     "clip": "DemonSkill_Duration_{El} | DemonSkill_Duration_{El} 1",
+     "on": "tick",
+     "lead": 0,
+     "at": "S + 3*i",
+     "y": "S.y",
+     "scale": "2*(0.8 + 0.4*(i+1)/T)",
+     "note": "sub-effect i = 0..T-1, T = max(1, floor(Range/2)), one per rendered frame after the tick (damage at each the same frame); clip picked by SetInteger Random = randInt(0,2) -> 0 or 1 (the 'Water 2' clip is unreachable); Effect local y 0.65 is overwritten to 0; inner effectScaler Water (0,0.35) scale (1.804,1.443), Earth (0,0.61) scale 2; Water 0.667 s, Earth 0.917/0.783 s. Fire and Wind sub-effects are ParticleSystems only (no sprite clip)"
+    },
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "InstantDisAppear",
+     "on": "cast",
+     "t": "after last tick wait",
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "State=3"
+    }
+   ],
+   "src": "map_fam.md §2 Figure, §4 PE"
+  },
+  "SHA": {
+   "fx": [
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "RandomAppear",
+     "on": "cast",
+     "t": 0,
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "State=4, AttackStyle=3; held on last frame (RandomAttack never played); scaler y -> 4.5 (1.217) -> 4.0 (1.333)"
+    },
+    {
+     "obj": "DemonSkill_Random_{El}",
+     "clip": "DemonSkill_Random_Fire",
+     "on": "hit",
+     "lead": 0.0833,
+     "at": "S + rand(AD, L)",
+     "y": "S.y",
+     "scale": 1.5,
+     "rot": "child RotateObject world z = rand(-75, 5)",
+     "note": "strike k spawned at 1.3333 + k*0.1; the damage is the clip's SkillDmg_Func event at 0.0833 (r = 0.3); clip 1.633 s non-loop; DestroyScript 2.0 s; all elements use controller clip DemonSkill_Random_Fire"
+    },
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "RandomDisAppear",
+     "on": "cast",
+     "t": "1.3333 + N*0.1",
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "State=3"
+    }
+   ],
+   "src": "map_fam.md §2 Figure, §5 SHA"
+  },
+  "PO": {
+   "fx": [
+    {
+     "obj": "DemonSkill_Delay_{El}",
+     "clip": "DemonSkill_Delay_Idle",
+     "on": "cast",
+     "t": 0,
+     "at": "-3.58",
+     "y": 10.76,
+     "scale": 1,
+     "note": "t=0 here is the first frame an enemy is inside the ray of L (the coroutine polls each frame). Placed at the figure's eyeEffectPos (computed, see md §6.2), parented to effectPos; loops 2.017 s; EnergyCharging on, Square (x60.449 black, alpha 0->0.7) dims the screen. The figure stays hidden (spriteScaler Idle) until t=2.0"
+    },
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "DelayAppear",
+     "on": "cast",
+     "t": 2.0,
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "after the 2.0 s wait (and once no other skill is casting): State=4, AttackStyle=4; orb object hidden; 1.0 s wind-up"
+    },
+    {
+     "obj": "DemonSkill_Delay_{El}",
+     "clip": "DemonSkill_Delay_Fire (state, 0 s)",
+     "on": "cast",
+     "t": 3.0,
+     "at": "-5.53",
+     "y": 8.45,
+     "scale": 1,
+     "note": "re-shown at localPosition 0 under effectPos (computed world point, md §6.2); LineEffects + FloorEffect on, EnergyCharging off"
+    },
+    {
+     "obj": "DemonSkill_Delay_{El}/FloorEffect",
+     "clip": "-",
+     "on": "hit",
+     "lead": 0,
+     "at": "hit(k-1); hit(0) for k=0",
+     "y": "S.y",
+     "scale": 1,
+     "note": "moved each hit to the PREVIOUS hit point; hit k (k=0..N-1) at x = A + (B-A)*k/N, A/B in md §6.4; hits 0.5/N apart (N<25) or 0.025 (N>=25) from t=3.0"
+    },
+    {
+     "obj": "energyLine (LineRenderer, LineRenderer_{El} material)",
+     "clip": "-",
+     "on": "hit",
+     "lead": 0,
+     "at": "from orb position to hit(k)",
+     "y": "S.y at the far end",
+     "scale": "width = lineWidth (1.25 if L<=20, 0.8 if 20<L<=30, 0.5 if L>30; times serialized width 1.0) x widthMultiplier 2.0 x widthCurve 1.0",
+     "note": "texture-shader line (Gradation_Long_VerticalRect 1), not sprites; RotateObject faces the far end: z = atan2(dy, dx)"
+    },
+    {
+     "obj": "DemonSkill_Delay_{El}",
+     "clip": "DemonSkill_Delay_Dead",
+     "on": "cast",
+     "t": "3.0 + N*0.5/N (=3.5) or 3.0 + N*0.025",
+     "at": "-5.53",
+     "y": 8.45,
+     "scale": 1,
+     "note": "State=3: LineEffects/FloorEffect scale 1->0, ActiveFalse at 0.583; line width -> 0 linearly over finishEffectTime 0.325"
+    },
+    {
+     "obj": "DemonSkillActionObject_{El}",
+     "clip": "DelayDisAppear",
+     "on": "cast",
+     "t": "Dead start + 0.325",
+     "at": "-2.0",
+     "y": 4.5,
+     "scale": 1,
+     "note": "DoSkillEndAction after the finish coroutine"
+    }
+   ],
+   "src": "map_fam.md §2 Figure, §6 PO"
+  }
+ }
+}

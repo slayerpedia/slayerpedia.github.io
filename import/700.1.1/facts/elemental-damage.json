@@ -1,0 +1,25 @@
+{
+ "beats": {
+  "1": 4,
+  "4": 3,
+  "3": 2,
+  "2": 1
+ },
+ "strong": 2,
+ "weak": 0.7,
+ "proficiency": {
+  "base": 1.07,
+  "every": 5,
+  "per": 5
+ },
+ "relicElement": {
+  "8": 1,
+  "9": 2,
+  "10": 4,
+  "11": 3
+ },
+ "orbLineMatch": 2,
+ "blizzard": 50,
+ "lordFire": 30,
+ "valleyRune": 300
+}

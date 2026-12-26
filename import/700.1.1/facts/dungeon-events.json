@@ -1,0 +1,26 @@
+{
+ "unlockLevel": 100,
+ "multipliers": [
+  1,
+  2,
+  3
+ ],
+ "boostMultiplier": 10,
+ "bossGrowthStart": 6,
+ "tricks": {
+  "2001": "summon",
+  "2002": "summon",
+  "2003": "steal",
+  "2004": "sleep"
+ },
+ "trick": {
+  "sleepSkills": 5,
+  "sleepTime": 3,
+  "sleepCooldown": 3,
+  "steal": 30,
+  "steals": 4,
+  "shotsFirst": 3,
+  "shotsMore": 2,
+  "shotHits": 2
+ }
+}

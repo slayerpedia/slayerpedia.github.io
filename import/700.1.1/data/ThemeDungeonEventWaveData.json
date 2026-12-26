@@ -1,0 +1,1 @@
+{"cols":["Id","BattleIndex","WaveNumber","MonsterCount","RepeatCount","DistanceIndex","monster","scale"],"types":["int","int","int","int","int","int","list","list"],"key":0,"rows":[[100,1,0,10,1,0,[3008,3008,3008,3008,3008,3008,3008,3008,3008,3008],[1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2]]]}

@@ -1,0 +1,1 @@
+{"cols":["Id","EventType","RerunEventType","RerunSetDiscount","RewardTypes","RewardIndexes","SkinCoinCosts"],"types":["int","int","int","int","list","list","list"],"key":0,"rows":[[1,513,502,10,[61,63],[181,1125],[50,10]],[2,513,508,10,[61,63,68,69,67],[210,1202,52,42,47],[50,10,40,20,30]]]}

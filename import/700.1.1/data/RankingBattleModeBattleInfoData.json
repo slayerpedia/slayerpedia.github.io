@@ -1,0 +1,1 @@
+{"cols":["Id","BaseHp","BossHpLevelBonus","BossScale"],"types":["int","int","int","float"],"key":0,"rows":[[0,2000000000,0,4.0],[1,2000000000,6,3.5],[2,2000000000,7,4.0]]}

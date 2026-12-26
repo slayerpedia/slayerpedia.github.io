@@ -1,0 +1,46 @@
+{
+ "hatchRank": 3,
+ "changeRank": 3,
+ "eggAnim": "_anims/popup/Prefabs/Popup/PopupGuild/PopupGuildBeast/DivineBeast_000_{n}.webp",
+ "beastAnim": "_anims/datapack/_sharedassets1.assets/DivineBeast_{t}_{n}.webp",
+ "missionSlots": 3,
+ "duel": {
+  "hpPerHeart": 2,
+  "tapTime": 20
+ },
+ "bridge": {
+  "time": 40,
+  "winTime": 0.6,
+  "hiddenTime": 1.4,
+  "dotoTime": 3,
+  "hearts": 3,
+  "hiddenAfter": 10,
+  "hidden": 20,
+  "fever": 20,
+  "feverDoto": 3,
+  "feverTime": 5,
+  "feverKills": 50,
+  "dotoAfter": [
+   25,
+   30
+  ],
+  "dotoElements": 4,
+  "scoreWin": 100,
+  "scoreCombo": 10,
+  "rageTimes": 4,
+  "rageTime": 5,
+  "blizzard": 16,
+  "manaTime": 10,
+  "thunder": 5
+ },
+ "games": {
+  "1": "GUILD_MINIGAME_SWORDSPARRING",
+  "2": "GUILD_MINIGAME_QUIZ",
+  "3": "GUILD_MINIGAME_RELAYBATTLE"
+ },
+ "lobby": "popup/Prefabs/Popup/PopupGuild/PopupGuild/GuildLobby.png",
+ "doto": [
+  "_anims/popup/Prefabs/Popup/PopupGuild/PopupGuild/QuizDoto.webp",
+  "_anims/popup/Prefabs/Popup/PopupGuild/PopupGuildMiniGame/PopupGuildMiniGame_RelayBattle/GuildMiniGame_RelayDoto_1.webp"
+ ]
+}

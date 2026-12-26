@@ -1,0 +1,96 @@
+{
+ "daily": 3,
+ "bulk": 3,
+ "tpMax": 10000,
+ "spStep": 2000,
+ "barGrowth": 1.0001,
+ "time": 60,
+ "knocks": [
+  11.5,
+  21.5,
+  31.5,
+  46.5
+ ],
+ "dummyHurt": 0.1,
+ "blocked": [
+  [
+   3,
+   8
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   5,
+   10
+  ]
+ ],
+ "resetCost": 5000,
+ "levelSP": 3,
+ "maxRow": 6,
+ "sepir": 903,
+ "dummy": 10000,
+ "maps": [
+  "map/Map_Preview/Forest.png",
+  "map/Map_Preview/Frozen Mist Forest.png"
+ ],
+ "stats": [
+  {
+   "title": "STAT_TITLE_STR",
+   "name": "STAT_NAME_000",
+   "base": 1000,
+   "perStage": 50,
+   "cost": 5,
+   "perLevel": 25
+  },
+  {
+   "title": "STAT_TITLE_HP",
+   "name": "STAT_NAME_001",
+   "base": 1000,
+   "perStage": 50,
+   "cost": 5,
+   "perLevel": 25
+  },
+  {
+   "title": "STAT_TITLE_VIT",
+   "name": "STAT_NAME_002",
+   "base": 1000,
+   "perStage": 50,
+   "cost": 5,
+   "perLevel": 25
+  },
+  {
+   "title": "STAT_TITLE_CRI",
+   "name": "STAT_NAME_003",
+   "base": 200,
+   "perStage": 10,
+   "cost": 1,
+   "perLevel": 5
+  },
+  {
+   "title": "STAT_TITLE_LUK",
+   "name": "STAT_NAME_004",
+   "base": 1000,
+   "perStage": 50,
+   "cost": 5,
+   "perLevel": 25
+  },
+  {
+   "title": "STAT_TITLE_ACC",
+   "name": "STAT_NAME_005",
+   "base": 200,
+   "perStage": 10,
+   "cost": 1,
+   "perLevel": 5
+  },
+  {
+   "title": "STAT_TITLE_DODGE",
+   "name": "STAT_NAME_006",
+   "base": 200,
+   "perStage": 10,
+   "cost": 1,
+   "perLevel": 5
+  }
+ ]
+}

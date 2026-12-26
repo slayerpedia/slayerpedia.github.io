@@ -1,0 +1,14 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/609/15_DarkBoss 15_DarkBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "statueDark": 3,
+  "early": 5,
+  "cover": 3,
+  "dark": 5,
+  "charge": 1
+ }
+}

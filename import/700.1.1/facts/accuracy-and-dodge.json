@@ -1,0 +1,77 @@
+{
+ "base": {
+  "acc": 30,
+  "dodge": 10
+ },
+ "perPoint": {
+  "acc": 3,
+  "dodge": 1
+ },
+ "statMax": 200,
+ "statPerGrade": 10,
+ "statPerTraining": 5,
+ "costumeFactor": [
+  [
+   7,
+   2
+  ],
+  [
+   14,
+   3
+  ],
+  [
+   21,
+   4
+  ]
+ ],
+ "friendAwaken": [
+  1.5,
+  2,
+  2.5,
+  3,
+  3.5,
+  4,
+  4.5
+ ],
+ "grindPassive": [
+  [
+   3,
+   1
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   5,
+   3
+  ]
+ ],
+ "grindOptionDivisor": 10,
+ "fixedEnemies": [
+  {
+   "what": "Training Diary",
+   "key": "training-diary",
+   "acc": 2000,
+   "dodge": 1
+  },
+  {
+   "what": "Dimensional Rift",
+   "key": "dimensional-rift",
+   "acc": 2000,
+   "dodge": 100
+  },
+  {
+   "what": "Latent Power trials",
+   "key": "latent-power",
+   "acc": 2000,
+   "dodge": 100
+  },
+  {
+   "what": "Forest of Circulation",
+   "key": "forest-of-circulation",
+   "acc": 0,
+   "dodge": 0
+  }
+ ]
+}

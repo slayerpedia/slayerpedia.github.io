@@ -1,0 +1,11 @@
+{
+ "base": 100,
+ "recovery": 10,
+ "perSecond": 1.225,
+ "topAccessory": 24,
+ "lifeMana": 30,
+ "fulgurous": {
+  "saves": 5,
+  "awakening": 2
+ }
+}

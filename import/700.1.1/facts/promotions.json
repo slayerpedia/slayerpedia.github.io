@@ -1,0 +1,131 @@
+{
+ "opens": {
+  "301": [
+   "SKILL_MASTERY",
+   "skill-mastery"
+  ],
+  "303": [
+   "BLACKORB_KEY",
+   "black-orb"
+  ],
+  "305": [
+   "DRAGON_AWAKEN",
+   "latent-power"
+  ],
+  "307": [
+   "DEMON_TITLE",
+   "familiars"
+  ],
+  "308": [
+   "DRAGON_VALLEY",
+   "dragon-valley"
+  ],
+  "309": [
+   "GUILD",
+   "guild"
+  ],
+  "311": [
+   "WISH_CONTENT_TITLE",
+   "sealed-shrine"
+  ],
+  "313": [
+   "BEAST",
+   "beast"
+  ],
+  "315": [
+   "KARMA_TITLE",
+   "karma"
+  ]
+ },
+ "options": {
+  "content": 200,
+  "gradeProbs": [
+   23,
+   20,
+   30,
+   20,
+   5,
+   2
+  ],
+  "types": {
+   "1": [
+    "OPTION_TYPE_ATK",
+    "%"
+   ],
+   "2": [
+    "OPTION_TYPE_CRIT",
+    "%"
+   ],
+   "3": [
+    "OPTION_TYPE_HP",
+    "%"
+   ],
+   "4": [
+    "OPTION_TYPE_HEAL",
+    "%"
+   ],
+   "5": [
+    "OPTION_TYPE_MP",
+    "%"
+   ],
+   "6": [
+    "OPTION_TYPE_MP_CHARGE",
+    "%"
+   ],
+   "7": [
+    "OPTION_TYPE_GOLD",
+    "%"
+   ],
+   "8": [
+    "OPTION_TYPE_ACCURACY",
+    ""
+   ],
+   "9": [
+    "OPTION_TYPE_MISS",
+    ""
+   ],
+   "10": [
+    "OPTION_TYPE_EXP",
+    "%"
+   ],
+   "11": [
+    "OPTION_TYPE_RESISTANCE",
+    ""
+   ]
+  },
+  "price": 5,
+  "currency": 4,
+  "factors": [
+   [
+    7,
+    2
+   ],
+   [
+    14,
+    3
+   ],
+   [
+    21,
+    4
+   ]
+  ],
+  "slots": 7,
+  "warnGrade": 5
+ },
+ "lateBosses": [
+  24
+ ],
+ "hpPerBar": [
+  11
+ ],
+ "plainEnemies": [
+  521
+ ],
+ "hitEnemies": [
+  523
+ ],
+ "costumeGet": {
+  "2": "yours to claim once you reach their promotion",
+  "4": "won in a costume battle, which opens at their promotion"
+ }
+}

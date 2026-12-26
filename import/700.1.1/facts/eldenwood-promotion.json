@@ -1,0 +1,22 @@
+{
+ "page": {
+  "look": [
+   "_anims/datapack/monsters/monstercut/jadeite/23_JadeiteBoss 23_Jadeite_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "fireTime": 15,
+  "earthTime": 5,
+  "burn": 3,
+  "fireEvery": 4
+ },
+ "percents": {
+  "fireDamage": 50
+ },
+ "numbers": {
+  "lastFreeze": 10,
+  "windHits": 4,
+  "changeKnock": 7,
+  "windKnock": 8
+ }
+}

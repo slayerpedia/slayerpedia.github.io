@@ -1,0 +1,1 @@
+{"cols":["Id","LightShardLimit"],"types":["int","int"],"key":0,"rows":[[0,10000]],"art":{"refs":[["Goods_LightShard","datapack/icon/item_icon/Goods_LightShard.png","datapack/icon/item_icon/Goods_LightShard.png","datapack/icon/item_icon/Goods_LightShard.png",50,55,null]],"cols":{"LightShardLimit":{"10000":0}},"via":{}}}

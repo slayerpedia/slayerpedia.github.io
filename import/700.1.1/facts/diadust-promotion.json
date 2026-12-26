@@ -1,0 +1,30 @@
+{
+ "page": {
+  "look": [
+   "_anims/datapack/monsters/monstercut/diadust/22_DiaDustBoss 22_DiaDustBoss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "idle": 8,
+  "frost": 2,
+  "killTime": 12.5,
+  "lastStep": 2.5,
+  "stance": 3,
+  "huntCharge": 2,
+  "huntGap": 0.2
+ },
+ "numbers": {
+  "flames": 7,
+  "phaseBars": 75,
+  "shieldTimes": 10,
+  "counterHits": 5,
+  "huntHits": 12,
+  "counterOne": 50,
+  "counterTwo": 25,
+  "waveKnock": 22,
+  "lastKnock": 8
+ },
+ "percents": {
+  "hitBack": 1
+ }
+}

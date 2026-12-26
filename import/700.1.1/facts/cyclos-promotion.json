@@ -1,0 +1,18 @@
+{
+ "page": {
+  "look": [
+   "_anims/datapack/monsters/monstercut/612_1/18_Boss_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "locked": 4,
+  "charge": 2
+ },
+ "percents": {
+  "rewind": 50
+ },
+ "numbers": {
+  "fast": 2,
+  "knock": 3.5
+ }
+}

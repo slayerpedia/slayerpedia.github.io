@@ -1,0 +1,62 @@
+{
+ "havePower": 0.3,
+ "havePerLevel": 0.1,
+ "valueScale": 100000,
+ "priceScale": 1800,
+ "maxBase": 200,
+ "maxPerAwaken": 50,
+ "combine": 5,
+ "fuseAllTop": 19,
+ "top": 24,
+ "material": 23,
+ "ancientFrom": 24,
+ "looks": {
+  "0": 24,
+  "6": 25,
+  "12": 26,
+  "18": 27,
+  "24": 28,
+  "30": 29
+ },
+ "awakenSkill": 39,
+ "summon": {
+  "buttons": [
+   [
+    1,
+    50,
+    1
+   ],
+   [
+    11,
+    500,
+    10
+   ],
+   [
+    33,
+    1500,
+    30
+   ]
+  ],
+  "rewardLevels": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "7.5",
+   "8"
+  ],
+  "rewardHalfCount": 70649,
+  "stackFrom": 7,
+  "stackEvery": 10000
+ },
+ "dropAccessoryEvery": 5,
+ "adDropMult": 2,
+ "refineOpen": {
+  "class": 12,
+  "weapon": 18,
+  "accessory": 18,
+  "spirit": 5
+ }
+}

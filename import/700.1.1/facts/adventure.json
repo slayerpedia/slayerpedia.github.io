@@ -1,0 +1,66 @@
+{
+ "quests": 10,
+ "waves": 4,
+ "cost": [
+  10,
+  1
+ ],
+ "bossHp": 20,
+ "bossAtk": 4,
+ "bossSpecial": [
+  2,
+  25
+ ],
+ "reach": 1.8,
+ "autoWait": 5,
+ "unlocks": {
+  "0": [
+   1,
+   2
+  ],
+  "1": [
+   3,
+   4
+  ],
+  "2": [
+   4,
+   5
+  ],
+  "3": [
+   6
+  ],
+  "4": [
+   6,
+   7
+  ],
+  "5": [
+   7
+  ],
+  "6": [
+   8
+  ],
+  "7": [
+   8
+  ]
+ },
+ "maps": [
+  "Forest",
+  "Forest Night",
+  "Field",
+  "Field Night",
+  "Hills",
+  "Hills Night",
+  "Mysterious",
+  "Mysterious Night",
+  "Snow",
+  "Snow Night",
+  "Desert",
+  "Desert Night",
+  "Volcano",
+  "Volcano Night",
+  "City",
+  "City Night"
+ ],
+ "previewStep": 20,
+ "tutorial": 21
+}

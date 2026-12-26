@@ -1,0 +1,18 @@
+{
+ "probStep": 0.1,
+ "probCap": 1000,
+ "critUpgradeStep": 1,
+ "critUpgradeCap": 10000,
+ "deathStep": 1,
+ "deathCap": 4000,
+ "knowledgeShare": 60,
+ "statPerPoint": 3,
+ "statFromLevel": 265,
+ "statMax": 200,
+ "statPerGrade": 10,
+ "statPerTraining": 5,
+ "costumeFactorMax": 4,
+ "friendAwakenMax": 4.5,
+ "grindPassiveMax": 3,
+ "runeSet": 5000
+}

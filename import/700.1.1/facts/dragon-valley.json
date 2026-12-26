@@ -1,0 +1,148 @@
+{
+ "raidTime": 70,
+ "raid": {
+  "growthEvery": 1,
+  "wait": 2,
+  "attackGrowthFrom": 6,
+  "roarChance": 33,
+  "scratches": 3,
+  "scratchLeast": 10,
+  "roarKnock": 5,
+  "roarAir": 3,
+  "roarBan": 3,
+  "roarPop": 2,
+  "roarSand": 3,
+  "breaths": 6,
+  "breathLeast": 10,
+  "flightAt": 37,
+  "earthFlightAt": 60,
+  "catchAt": 13,
+  "bar": 3,
+  "windBar": 1.5,
+  "flightStun": 6,
+  "flight": 5,
+  "flightHits": 6,
+  "flightLeast": 20,
+  "strike": {
+   "hit": 500,
+   "ticksFrom": 4,
+   "ticks": 10,
+   "tickEvery": 1,
+   "tick": 50,
+   "tickStep": 5,
+   "buffFrom": 5,
+   "buffTime": 10
+  }
+ },
+ "allyEvery": 15,
+ "allyMax": 4,
+ "difficultyRow": 3,
+ "runeChoices": 3,
+ "dishLevels": 20,
+ "days": 3,
+ "specialAdds": [
+  3,
+  5
+ ],
+ "wyverns": [
+  [
+   "Fire",
+   "popup/Prefabs/Popup/PopupDragonValley/PopupDragonValley/DragonValleyWyvernFound_1.png"
+  ],
+  [
+   "Water",
+   "popup/Prefabs/Popup/PopupDragonValley/PopupDragonValley/DragonValleyWyvernFound_2.png"
+  ],
+  [
+   "Wind",
+   "popup/Prefabs/Popup/PopupDragonValley/PopupDragonValley/DragonValleyWyvernFound_3.png"
+  ],
+  [
+   "Earth",
+   "popup/Prefabs/Popup/PopupDragonValley/PopupDragonValley/DragonValleyWyvernFound_4.png"
+  ]
+ ],
+ "map": "popup/Prefabs/Popup/PopupDragonValley/PopupDragonValleySearch/DragonValleyMap 3.png",
+ "seasonLooks": {
+  "1": "goods/Goods_DragonValleyBasecamp.png",
+  "2": "popup/Prefabs/Popup/PopupDragonValley/Icon_TradeNpc1.png",
+  "3": "goods/Goods_DragonValleyFossilStone.png",
+  "4": "popup/Prefabs/Popup/PopupDragonValley/PopupDragonValleySearch/Icon_Scientist.png",
+  "5": "popup/Prefabs/Popup/PopupDragonValley/PopupDragonValley/SpecialCook_Npc_0_0.png"
+ },
+ "robots": "monster/DragonValley/Etherobo{n}/DragonValley_Ether_Display_{display}.png",
+ "dishEffects": {
+  "6100": "DRAGON_VALLEY_BUFF_DISH_6100",
+  "6101": "DRAGON_VALLEY_BUFF_DISH_6101",
+  "6102": "DRAGON_VALLEY_BUFF_DISH_6102",
+  "6103": "DRAGON_VALLEY_BUFF_4",
+  "6104": "DRAGON_VALLEY_BUFF_5",
+  "6105": "DRAGON_VALLEY_BUFF_6",
+  "6106": "DRAGON_VALLEY_BUFF_7",
+  "6107": "DRAGON_VALLEY_BUFF_8",
+  "6108": "DRAGON_VALLEY_BUFF_9",
+  "6109": "DRAGON_VALLEY_BUFF_DISH_6109",
+  "6110": "DRAGON_VALLEY_BUFF_DISH_6110",
+  "6111": "DRAGON_VALLEY_BUFF_DISH_6111",
+  "6112": "DRAGON_VALLEY_BUFF_DISH_6112",
+  "6113": "DRAGON_VALLEY_BUFF_1",
+  "6114": "DRAGON_VALLEY_BUFF_DISH_6114",
+  "6115": "Exploration Progress +{0}",
+  "6116": "ATK SPD +{0} for each 1 % of HP you have lost",
+  "6117": "DRAGON_VALLEY_BUFF_DISH_6117",
+  "6118": "DRAGON_VALLEY_BUFF_DISH_6118",
+  "6119": "DRAGON_VALLEY_BUFF_2",
+  "6120": "DRAGON_VALLEY_BUFF_3"
+ },
+ "freeze": {
+  "every": 4,
+  "waterEvery": 2,
+  "lasts": 10
+ },
+ "secondsDishes": [
+  6101
+ ],
+ "ownTerrainDishes": [
+  6108,
+  6114,
+  6115,
+  6118
+ ],
+ "hofTypes": {
+  "1": "GUILD_HALL_OF_FAME_TRACE_COUNT",
+  "2": "GUILD_HALL_OF_FAME_COOK_COUNT",
+  "3": "GUILD_HALL_OF_FAME_FIRE_COUNT",
+  "4": "fossils found",
+  "5": "Ether Robot enhancements",
+  "6": "Perfect dishes"
+ },
+ "specialSprite": "datapack/_sharedassets1.assets/DragonValleySpecialCook_{n}.png",
+ "stacking": "popup/Prefabs/Popup/PopupDragonValley/Minigame_Stacking.png",
+ "seasons": [
+  [
+   1,
+   "600.5.8",
+   ""
+  ],
+  [
+   2,
+   "600.6.6",
+   ""
+  ],
+  [
+   3,
+   "600.8.3",
+   "Season3"
+  ],
+  [
+   4,
+   "600.9.6",
+   "Season4"
+  ],
+  [
+   5,
+   "700.1.1",
+   "Season5"
+  ]
+ ]
+}

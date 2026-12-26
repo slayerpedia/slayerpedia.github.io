@@ -1,0 +1,60 @@
+{
+ "enterWait": 3,
+ "megaphoneLength": 50,
+ "luckyCoin": 48,
+ "loudspeaker": 47,
+ "snow": {
+  "event": 49,
+  "carry": 30,
+  "drop": 5,
+  "groundTime": 60,
+  "packTime": 0.15,
+  "sizes": [
+   {
+    "uses": 1,
+    "hit": 10
+   },
+   {
+    "uses": 3,
+    "hit": 30
+   },
+   {
+    "uses": 6,
+    "hit": 60
+   },
+   {
+    "uses": 10,
+    "hit": 100
+   }
+  ],
+  "stages": [
+   {
+    "from": 20,
+    "speed": 80
+   },
+   {
+    "from": 50,
+    "speed": 50
+   },
+   {
+    "from": 80,
+    "speed": 20
+   }
+  ],
+  "thaw": 2,
+  "thawTime": 1,
+  "bonfire": 12,
+  "shake": 2
+ },
+ "tarotEffect": {
+  "4": 1,
+  "5": 2,
+  "7": 3,
+  "9": 4,
+  "10": 5,
+  "14": 6,
+  "16": 7,
+  "17": 8,
+  "20": 9
+ }
+}

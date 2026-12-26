@@ -1,0 +1,111 @@
+{
+ "cols": [
+  "Id",
+  "StageName",
+  "MainNumber",
+  "SubNumber",
+  "BossName",
+  "BossNumber",
+  "CameraSetting",
+  "BossCameraSetting",
+  "BossScale",
+  "Monster",
+  "MonsterCount",
+  "Map",
+  "Type",
+  "Scale",
+  "Hp",
+  "BossHp",
+  "BossAtk",
+  "AttackSpeed",
+  "Miss",
+  "Accuracy",
+  "Gold",
+  "Cube",
+  "StoneProb",
+  "EquipmentProb",
+  "EquipmentIndex",
+  "Dice",
+  "Exp",
+  "GoldAuto",
+  "ExpAuto",
+  "CubeAuto",
+  "StoneAuto",
+  "ADsGold",
+  "DiceAuto",
+  "SoulAuto",
+  "DiamondAuto"
+ ],
+ "types": [
+  "int",
+  "str",
+  "int",
+  "int",
+  "str",
+  "int",
+  "float",
+  "float",
+  "float",
+  "list",
+  "int",
+  "int",
+  "int",
+  "float",
+  "int",
+  "int",
+  "int",
+  "float",
+  "float",
+  "float",
+  "int",
+  "int",
+  "float",
+  "float",
+  "int",
+  "int",
+  "int",
+  "int",
+  "int",
+  "int",
+  "float",
+  "int",
+  "int",
+  "int",
+  "int"
+ ],
+ "key": 0,
+ "rows": [],
+ "art": {
+  "refs": [
+   [
+    "sword_17",
+    "skin/Equipment/sword_17.png",
+    "skin/Equipment/sword_17.png",
+    "skin/Equipment/sword_17.png",
+    128,
+    128,
+    null
+   ],
+   [
+    "Goods_Dice",
+    "datapack/icon/item_icon/Goods_Dice.png",
+    "datapack/icon/item_icon/Goods_Dice.png",
+    "datapack/icon/item_icon/Goods_Dice.png",
+    49,
+    42,
+    null
+   ]
+  ],
+  "cols": {
+   "EquipmentIndex": {
+    "17": 0
+   },
+   "Dice": {
+    "20": 1
+   }
+  },
+  "via": {
+   "EquipmentIndex": "EquipmentBaseData"
+  }
+ }
+}

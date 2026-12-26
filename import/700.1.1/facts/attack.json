@@ -1,0 +1,82 @@
+{
+ "statPer": 5,
+ "statLatentLevel": 265,
+ "gems": 5,
+ "refineLines": 3,
+ "owned": 0.3,
+ "awaken": [
+  {
+   "skills": [
+    1,
+    2,
+    3
+   ],
+   "when": "on a burning enemy",
+   "bonus": 30,
+   "awk": 3
+  },
+  {
+   "skills": [
+    12,
+    13,
+    14
+   ],
+   "when": "on a frozen enemy",
+   "bonus": 50,
+   "awk": 2
+  },
+  {
+   "skills": [
+    29
+   ],
+   "when": "on normal monsters",
+   "bonus": 20,
+   "awk": 2
+  },
+  {
+   "skills": [
+    34,
+    35,
+    36
+   ],
+   "when": "on bosses",
+   "bonus": 20,
+   "awk": 2
+  }
+ ],
+ "familiarBonusLevel": 0.7,
+ "ru": [
+  150,
+  5
+ ],
+ "riftShield": [
+  300,
+  5
+ ],
+ "valley": [
+  {
+   "what": "Super Strength",
+   "bonus": 300
+  },
+  {
+   "what": "Explorer, on its terrain",
+   "bonus": 500
+  },
+  {
+   "what": "Dangerous Contract (and no healing)",
+   "bonus": 500
+  },
+  {
+   "what": "Preemptive Strike",
+   "bonus": "300 % per trace you found"
+  },
+  {
+   "what": "We came. We saw. We won!",
+   "bonus": "500 % per trace your guild found"
+  },
+  {
+   "what": "Crimson Beast",
+   "bonus": "2 % per % of HP you are missing"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "page": {
+  "look": [
+   "_anims/monster/PlayerClass/MonsterCut/607/13_RagnabloodBoss Ranablood_Idle.webp"
+  ]
+ },
+ "seconds": {
+  "shieldCharge": 5,
+  "shieldTime": 5,
+  "perHit": 0.03,
+  "seal": 3,
+  "strikeGap": 0.2
+ },
+ "numbers": {
+  "strikes": 3,
+  "knock": 5
+ }
+}
